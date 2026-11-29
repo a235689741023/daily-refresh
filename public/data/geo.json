@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-11-28T20:38:04.864Z",
-  "updatedLocal": "2026/11/29 04:38:04",
+  "updated": "2026-11-29T03:07:14.426Z",
+  "updatedLocal": "2026/11/29 11:07:14",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,18 +15,40 @@
       "group": "gis",
       "published": "2026-11-28T04:17:11.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
-      "title": "Warsaw set to host a landmark ISPRS Geospatial Week",
-      "summary": "From the seabed to the surface of other planets, and from laser scanners to AI foundation models, the geospatial world will converge in one city for a week next year.",
-      "url": "https://www.gim-international.com/news/warsaw-set-to-host-a-landmark-isprs-geospatial-week",
-      "source": "GIM International",
-      "tag": "研究",
+      "title": "Give the gift of geography with these map poster templates",
+      "summary": "Ah it’s that time of year when we geographers start to get a little anxious about what gifts we might give our friends and family for the holidays.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/give-the-gift-of-geography-with-these-map-poster-templates",
+      "source": "Esri",
+      "tag": "平台",
       "group": "gis",
-      "published": "2026-11-26T07:26:10.000Z",
+      "published": "2026-11-24T21:43:50.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
+    },
+    {
+      "title": "Introducing Databricks SQL Warehouse support in ArcGIS Pro 3.8",
+      "summary": "Organizations are using Databricks SQL warehouses to query, analyze, and visualize massive geospatial datasets alongside other company data.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/introducing-databricks-sql-warehouse-support-in-arcgis-pro-3-8",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-11-24T22:26:55.000Z",
+      "why": null,
+      "ago": "4 天前"
+    },
+    {
+      "title": "Mapping Holiday Races with the ArcGIS Static Maps Service",
+      "summary": "The ArcGIS Static Maps service is a location service that lets developers create and embed map images from ArcGIS Basemaps into any location-driven solution.",
+      "url": "https://www.esri.com/arcgis-blog/products/developers/mapping/mapping-holiday-races-with-the-arcgis-static-maps-service",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-11-24T16:47:03.000Z",
+      "why": null,
+      "ago": "4 天前"
     },
     {
       "title": "Mapping 25 Years of Cracks in Antarctica’s Ice Shelves",
@@ -51,17 +73,6 @@
       "ago": "3 天前"
     },
     {
-      "title": "Seasonal Snow Line in the Sierra Nevada",
-      "summary": "NASA’s Terra satellite captured this view of the Sierra Nevada on November 14, 2026, after a storm brought roughly a foot of snow to parts of the range.",
-      "url": "https://www.geographyrealm.com/seasonal-snow-line-sierra-nevada/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-11-24T06:44:32.000Z",
-      "why": null,
-      "ago": "5 天前"
-    },
-    {
       "title": "Co-Founders & Executives",
       "summary": "Dario Amodei has served as our Chief Executive Officer and a member of our Board of Directors since co-founding Anthropic in 2021.",
       "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
@@ -70,7 +81,18 @@
       "group": "ai",
       "published": "2026-11-28T14:06:51.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "13 小時前"
+    },
+    {
+      "title": "Letitia James forms AI safety unit with six New York laws to enforce",
+      "summary": null,
+      "url": "https://ppc.land/letitia-james-forms-ai-safety-unit-with-six-new-york-laws-to-enforce/",
+      "source": "PPC Land",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-11-28T21:15:45.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "EU AI Act: 2 December deadline for older generative systems",
@@ -81,7 +103,7 @@
       "group": "ai",
       "published": "2026-11-28T15:47:49.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Meta Whistleblower Urges UK to Expand NDA Rules for AI Safety",
@@ -91,17 +113,6 @@
       "tag": "政策",
       "group": "ai",
       "published": "2026-11-27T22:36:27.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
-      "summary": "CHICAGO (WLS) -- With a new year comes new laws. Here are some the new laws going into effect in Illinois in 2027.",
-      "url": "https://abc7chicago.com/post/new-2027-illinois-laws-address-bike-regulation-fair-ticket-access-school-emergency-response-ai-safety-healthcare-insurance/20060605/",
-      "source": "ABC7 Chicago",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-11-27T15:23:46.000Z",
       "why": null,
       "ago": "昨日"
     }
