@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-11-29T11:39:42.270Z",
-  "updatedLocal": "2026/11/29 19:39:42",
+  "updated": "2026-11-29T21:00:13.833Z",
+  "updatedLocal": "2026/11/30 05:00:13",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-11-28T16:34:12.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
       "title": "九合一選舉六都藍綠五五分 廢棄物、光電、都市林成新首長環境考題",
@@ -26,51 +26,18 @@
       "group": null,
       "published": "2026-11-28T16:34:12.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-      "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by the middle of the century, according to new research.",
-      "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-      "source": "Carbon Brief",
-      "tag": "氣候",
-      "group": null,
-      "published": "2026-11-27T19:00:00.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "MPs call for Heathrow expansion plans to be paused over climate and economic concerns",
-      "summary": "# MPs call for Heathrow expansion plans to be paused over climate and economic concerns The Government has failed to make the case for a third runway at Heathrow Airport, according to a new report from the Transport Committee, which has raised concerns over the proposed expansion’s compatibility with the UK’s legally binding climate targets and its projected economic benefits.",
-      "url": "https://www.edie.net/mps-call-for-heathrow-expansion-plans-to-be-paused-over-climate-and-economic-concerns/",
-      "source": "edie",
+      "title": "ESG Today: Week in Review",
+      "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address fossil fuels; BBVA launches transition finance framework to channel capital to decarbonize hard-to-abate sectors; Meta reconsiders net zero goals after emissions spike on AI buildout; European Commission simplifies EU Taxonomy criteria to classify sustainable activities; U.S. DOL proposed rule to shift $15 billion of retirement assets out of ESG funds; LEGO plans new €1 billion 100% renewables-powered factory; EU and UK agree to link carbon markets from 2028; CIP issues new instrument to enable investors to participate in suite of energy transition infrastructure funds, and more.",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-285/",
+      "source": "ESG Today",
       "tag": "國際",
       "group": null,
-      "published": "2026-11-27T13:37:43.000Z",
+      "published": "2026-11-29T09:02:06.000Z",
       "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Primark cuts Scope 3 emissions by 21% as supplier data improves accuracy of carbon reporting",
-      "summary": "# Primark cuts Scope 3 emissions by 21% as supplier data improves accuracy of carbon reporting Primark has reduced its Scope 3 greenhouse gas (GHG) emissions by 21% year on year in 2025/26, with improved access to factory-level data helping the retailer produce a more accurate picture of emissions across its supply chain.",
-      "url": "https://www.edie.net/primark-cuts-scope-3-emissions-by-21-as-supplier-data-improves-accuracy-of-carbon-reporting/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-11-27T12:35:59.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "COP31 was the darkest hour for climate diplomacy. It must also be a turning point.",
-      "summary": "# COP31 was the darkest hour for climate diplomacy. It must also be a turning point. COP31 in Antalya will be remembered as one of the darkest hours in the history of climate diplomacy.",
-      "url": "https://www.edie.net/cop31-was-the-darkest-hour-for-climate-diplomacy-it-must-also-be-a-turning-point/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-11-27T12:25:14.000Z",
-      "why": null,
-      "ago": "2 天前"
+      "ago": "12 小時前"
     },
     {
       "title": "CIP Closes EUR 1.7 Billion Rated Notes Programme Backed by Its Energy Transition Funds",
@@ -81,40 +48,7 @@
       "group": null,
       "published": "2026-11-28T18:32:22.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "實踐社會共好與淨零願景！施耐德電機攜手 Xpark、網寮國小 參與嘉義沿海海草復育",
-      "summary": "# 實踐社會共好與淨零願景！施耐德電機攜手 Xpark、網寮國小 參與嘉義沿海海草復育 發布：2026/11/27 21:02（台灣時間）資料更新：2026/11/27 21:17（台灣時間） 生態系保護與復育是永續轉型的重要課題，農業部《臺灣 2050 淨零轉型「自然碳匯」關鍵戰略行動計畫》註 將自然碳匯列為台灣 2050 淨零轉型十二項關鍵戰略之一，凸顯自然生態系在淨零願景中的重要角色。",
-      "url": "https://n.yam.com/Article/20261127886252",
-      "source": "蕃新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-11-27T13:02:00.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "EIB Backs UniCredit Wind Supply Chain Bonds With €100m",
-      "summary": "The European Investment Bank (EIB) will provide a €100m counter-guarantee on UniCredit trade finance products, backed by the EU’s InvestEU programme.",
-      "url": "https://esgnews.com/eib-unicredit-wind-guarantee-fincantieri/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-11-27T15:02:07.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Google Backs Hourly Clean Energy Market as PJM Certificate Trading Climbs 437%",
-      "summary": "Google said trading volume on the Granular Certificate Marketplace grew 437% in the year after its first auction.",
-      "url": "https://esgnews.com/google-granular-certificates-pjm-trading/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-11-27T14:47:04.000Z",
-      "why": null,
-      "ago": "2 天前"
+      "ago": "昨日"
     }
   ],
   "errors": []
