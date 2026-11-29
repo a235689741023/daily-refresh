@@ -1,22 +1,11 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-11-29T03:07:14.426Z",
-  "updatedLocal": "2026/11/29 11:07:14",
+  "updated": "2026-11-29T11:39:42.270Z",
+  "updatedLocal": "2026/11/29 19:39:42",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "summary": "Saudi Arabia's economic diversification strategy has moved from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economy Minister Faisal Alibrahim told CNBC on Friday.",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-11-28T06:00:01.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
     {
       "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
       "summary": null,
@@ -26,7 +15,7 @@
       "group": null,
       "published": "2026-11-28T22:30:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
@@ -37,7 +26,7 @@
       "group": null,
       "published": "2026-11-28T22:15:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
@@ -48,7 +37,7 @@
       "group": null,
       "published": "2026-11-28T18:15:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
@@ -59,7 +48,7 @@
       "group": null,
       "published": "2026-11-28T18:03:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
@@ -70,7 +59,7 @@
       "group": null,
       "published": "2026-11-28T16:00:00.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
@@ -81,7 +70,7 @@
       "group": null,
       "published": "2026-11-28T15:30:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -92,18 +81,18 @@
       "group": null,
       "published": "2026-11-28T15:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "What’s the most tax-efficient way to donate to charity?",
-      "summary": "## Here’s how to make your donations beneficial for both you and the recipient Choose MarketWatch as a preferred source of financial news I usually give to charity out of my IRA.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-11-28T14:27:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
@@ -114,7 +103,18 @@
       "group": null,
       "published": "2026-11-28T14:01:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-11-28T13:30:00.000Z",
+      "why": null,
+      "ago": "22 小時前"
     }
   ],
   "errors": [

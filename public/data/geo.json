@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-11-29T03:07:14.426Z",
-  "updatedLocal": "2026/11/29 11:07:14",
+  "updated": "2026-11-29T11:39:42.270Z",
+  "updatedLocal": "2026/11/29 19:39:42",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-11-28T04:17:11.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Give the gift of geography with these map poster templates",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-11-24T21:43:50.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Introducing Databricks SQL Warehouse support in ArcGIS Pro 3.8",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-11-24T22:26:55.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Mapping Holiday Races with the ArcGIS Static Maps Service",
@@ -48,7 +48,18 @@
       "group": "gis",
       "published": "2026-11-24T16:47:03.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
+    },
+    {
+      "title": "Warsaw set to host a landmark ISPRS Geospatial Week",
+      "summary": "From the seabed to the surface of other planets, and from laser scanners to AI foundation models, the geospatial world will converge in one city for a week next year.",
+      "url": "https://www.gim-international.com/news/warsaw-set-to-host-a-landmark-isprs-geospatial-week",
+      "source": "GIM International",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-11-26T07:26:10.000Z",
+      "why": null,
+      "ago": "3 天前"
     },
     {
       "title": "Mapping 25 Years of Cracks in Antarctica’s Ice Shelves",
@@ -59,18 +70,7 @@
       "group": "gis",
       "published": "2026-11-25T23:08:03.000Z",
       "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "What to Know About Absolute and Relative Location",
-      "summary": "In geography, location is a fundamental concept that helps us understand where places are situated on the Earth’s surface.",
-      "url": "https://www.geographyrealm.com/absolute-relative-location/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-11-25T19:38:39.000Z",
-      "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Co-Founders & Executives",
@@ -81,7 +81,7 @@
       "group": "ai",
       "published": "2026-11-28T14:06:51.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Letitia James forms AI safety unit with six New York laws to enforce",
@@ -92,7 +92,7 @@
       "group": "ai",
       "published": "2026-11-28T21:15:45.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "EU AI Act: 2 December deadline for older generative systems",
@@ -103,7 +103,7 @@
       "group": "ai",
       "published": "2026-11-28T15:47:49.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Meta Whistleblower Urges UK to Expand NDA Rules for AI Safety",
@@ -114,7 +114,29 @@
       "group": "ai",
       "published": "2026-11-27T22:36:27.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
+    },
+    {
+      "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+      "summary": "CHICAGO (WLS) -- With a new year comes new laws. Here are some the new laws going into effect in Illinois in 2027.",
+      "url": "https://abc7chicago.com/post/new-2027-illinois-laws-address-bike-regulation-fair-ticket-access-school-emergency-response-ai-safety-healthcare-insurance/20060605/",
+      "source": "ABC7 Chicago",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-11-27T15:23:46.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Taiwan’s economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
+      "summary": "TAIPEI, Nov 27 (Reuters) – Taiwan’s tech-reliant economy is expected to expand at its fastest rate in almost half a century this year thanks to continued strong AI demand, ​the government said on Friday, but US export controls ‌and AI regulation could cloud the outlook.",
+      "url": "https://kfgo.com/2026/11/27/taiwans-economy-expected-to-grow-at-its-fastest-rate-in-nearly-50-years-due-to-ai-demand/",
+      "source": "The Mighty 790 KFGO",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-11-27T14:15:29.000Z",
+      "why": null,
+      "ago": "2 天前"
     }
   ],
   "errors": []
