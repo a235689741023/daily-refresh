@@ -1,54 +1,65 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-11-29T21:00:13.833Z",
-  "updatedLocal": "2026/11/30 05:00:13",
+  "updated": "2026-11-30T03:35:06.053Z",
+  "updatedLocal": "2026/11/30 11:35:06",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "八年四次核電公投：「廢除非核家園」通過，同意票創歷年新高，後面能源政策怎麼走？",
-      "summary": "## 八年四次核電公投：「廢除非核家園」通過，同意票創歷年新高，後面能源政策怎麼走？「廢除非核家園」公投28日與九合一選舉同日投票，同意票高達743萬票，超過不同意票456萬，已過四分之一門檻，結果為「通過」。繼2018年「以核養綠」後，這是八年來四次核電公投中第二案通過者，同意票數更創四次公投新高。",
-      "url": "https://www.e-info.org.tw/node/244130",
+      "title": "台灣每年廢棄約450噸延繩釣尼龍繩 漁業署試辦回收再利用投入AI產業",
+      "summary": "台灣延繩釣漁業龐大，每年廢棄約450噸尼龍繩，如何進入循環再利用？漁業署23日啟動延繩釣漁具循環經濟示範計畫，選定南方澳與東港鹽埔漁港集中收購尼龍釣繩，交由民間企業邦泰複合材料公司開發複合材料，可以製成晶圓載盤、無人機葉片等高科技產業利用。",
+      "url": "https://e-info.org.tw/node/244137",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-11-28T16:34:12.000Z",
+      "published": "2026-11-30T03:16:37.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "18 分鐘前"
     },
     {
-      "title": "九合一選舉六都藍綠五五分 廢棄物、光電、都市林成新首長環境考題",
-      "summary": "2026年九合一選舉28日投開票結束，全台22縣市首長版圖揭曉。綜觀全台，國民黨拿下11個縣市，民進黨共10縣市當選。除了台中市翻轉，在新竹縣、彰化縣、雲林縣、宜蘭縣、嘉義市等地，都發生「藍天變綠地」的執政黨翻轉情形。僅有澎湖縣由綠營翻轉為藍營執政。",
-      "url": "https://www.e-info.org.tw/node/244129",
+      "title": "反焚化爐扛名間鄉長連任成功、全球首例日本成功人工繁殖瀕危企鵝、全球半導體出口首超越石油",
+      "summary": "## 反焚化爐扛名間鄉長連任成功、全球首例日本成功人工繁殖瀕危企鵝、全球半導體出口首超越石油 都市開發和生態保育如何取得平衡？桃園中路重劃區傳出生態危機，當地超過20公頃的大埤塘，因為開發陸續填平；棲地消失導致水鳥離去，烏龜被迫上岸遭「路殺」，其中包含瀕臨絕種的一級保育類柴棺龜。",
+      "url": "https://www.e-info.org.tw/node/244136",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-11-28T16:34:12.000Z",
+      "published": "2026-11-30T02:56:01.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "39 分鐘前"
     },
     {
-      "title": "ESG Today: Week in Review",
-      "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address fossil fuels; BBVA launches transition finance framework to channel capital to decarbonize hard-to-abate sectors; Meta reconsiders net zero goals after emissions spike on AI buildout; European Commission simplifies EU Taxonomy criteria to classify sustainable activities; U.S. DOL proposed rule to shift $15 billion of retirement assets out of ESG funds; LEGO plans new €1 billion 100% renewables-powered factory; EU and UK agree to link carbon markets from 2028; CIP issues new instrument to enable investors to participate in suite of energy transition infrastructure funds, and more.",
-      "url": "https://www.esgtoday.com/esg-today-week-in-review-285/",
-      "source": "ESG Today",
-      "tag": "國際",
+      "title": "氣候變遷是觀光紅利還是風險？土耳其海濱度假天堂的永續考題",
+      "summary": "「氣候變遷確實不好，但我也看到它帶來好的一面，旅遊季節變長了。」十年前，旅遊季節只有6到8月共三個月，現在則延伸到10月，對地中海沿岸的度假飯店而言，氣候變遷改變的並非旅遊需求，而是旅遊季節正在延長。「傳統的旅遊旺季正在轉移，我們正在適應變化。」",
+      "url": "https://www.e-info.org.tw/node/244134",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-11-29T09:02:06.000Z",
+      "published": "2026-11-30T01:25:54.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "2 小時前"
     },
     {
-      "title": "CIP Closes EUR 1.7 Billion Rated Notes Programme Backed by Its Energy Transition Funds",
-      "summary": "Copenhagen Infrastructure Partners (CIP) has closed its first rated, multi-fund Infrastructure Backed Notes (IBN) programme.",
-      "url": "https://esgnews.com/cip-infrastructure-backed-notes-programme/",
-      "source": "ESG News",
-      "tag": "國際",
+      "title": "FRC launches digital sustainability reporting platform",
+      "summary": "The Financial Reporting Council of Nigeria (FRC) is set to launch a National Digital Sustainability Reporting Platform on Monday, November 30, as part of efforts to strengthen corporate sustainability disclosures and improve regulatory compliance.",
+      "url": "https://dailytrust.com/frc-launches-digital-sustainability-reporting-platform/",
+      "source": "Daily Trust",
+      "tag": "法規",
       "group": null,
-      "published": "2026-11-28T18:32:22.000Z",
+      "published": "2026-11-30T02:42:07.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "53 分鐘前"
+    },
+    {
+      "title": "陳志鴻為多元人才搭舞台啟動永續醫療搭橋工程- 生活新聞",
+      "summary": null,
+      "url": "https://news.pchome.com.tw/living/focusnews/20261129/index-79594855466725302009.html",
+      "source": "PChome Online 新聞",
+      "tag": "人才",
+      "group": null,
+      "published": "2026-11-29T10:35:54.000Z",
+      "why": null,
+      "ago": "17 小時前"
     }
   ],
   "errors": []
