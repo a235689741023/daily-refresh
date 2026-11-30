@@ -1,21 +1,32 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-11-30T03:35:06.053Z",
-  "updatedLocal": "2026/11/30 11:35:06",
+  "updated": "2026-11-30T13:08:33.038Z",
+  "updatedLocal": "2026/11/30 21:08:33",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "A smarter way to explore Esri: What’s new with the AI Assistant (Beta)",
-      "summary": "Since launching the AI Assistant (Beta) on esri.com this summer, we’ve been learning how people use conversational AI to explore Esri products, capabilities, and resources.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis/announcements/whats-new-with-the-ai-assistant-beta",
+      "title": "How to draw a map",
+      "summary": "Welcome to Day 30 of the #30DayMapChallenge , where the theme is Pen & paper . The official prompt invites us to wrap up the challenge by “ closing your laptop for a while and going back to basics “.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/how-to-draw-a-map",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-11-23T18:45:58.000Z",
+      "published": "2026-11-30T09:50:12.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Unstable Ground at Midpen Open Space’s Bear Creek Stables: Landslides, Fire Hazards, and Unfinished Safety Repairs",
+      "summary": "Midpen Open Space’s own plan says most of the buildings at its dilapidated Bear Creek Stables in Los Gatos don’t meet code and need extensive upgrades for safety.",
+      "url": "https://www.geographyrealm.com/unstable-ground-bear-creek/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-11-30T05:23:56.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Why Top of Bank Matters and How to Verify It With GIS and Lidar",
@@ -37,7 +48,7 @@
       "group": "gis",
       "published": "2026-11-25T23:08:03.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "What to Know About Absolute and Relative Location",
@@ -48,18 +59,7 @@
       "group": "gis",
       "published": "2026-11-25T19:38:39.000Z",
       "why": null,
-      "ago": "4 天前"
-    },
-    {
-      "title": "Seasonal Snow Line in the Sierra Nevada",
-      "summary": "NASA’s Terra satellite captured this view of the Sierra Nevada on November 14, 2026, after a storm brought roughly a foot of snow to parts of the range.",
-      "url": "https://www.geographyrealm.com/seasonal-snow-line-sierra-nevada/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-11-24T06:44:32.000Z",
-      "why": null,
-      "ago": "6 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Co-Founders & Executives",
@@ -70,62 +70,51 @@
       "group": "ai",
       "published": "2026-11-29T19:28:55.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "Letitia James forms AI safety unit with six New York laws to enforce",
-      "summary": null,
-      "url": "https://ppc.land/letitia-james-forms-ai-safety-unit-with-six-new-york-laws-to-enforce/",
-      "source": "PPC Land",
-      "tag": "政策",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf.",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
       "group": "ai",
-      "published": "2026-11-28T21:15:45.000Z",
+      "published": "2026-11-30T13:00:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "9 分鐘前"
     },
     {
-      "title": "EU AI Act: 2 December deadline for older generative systems",
-      "summary": null,
-      "url": "https://ceo.com.pl/en/eu-ai-act-december-2026-content-marking-rules-26064/",
-      "source": "CEO Magazyn",
-      "tag": "政策",
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science.",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
       "group": "ai",
-      "published": "2026-11-28T15:47:49.000Z",
+      "published": "2026-11-30T10:00:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "3 小時前"
     },
     {
-      "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
-      "summary": "CHICAGO (WLS) -- With a new year comes new laws. Here are some the new laws going into effect in Illinois in 2027.",
-      "url": "https://abc7chicago.com/post/new-2027-illinois-laws-address-bike-regulation-fair-ticket-access-school-emergency-response-ai-safety-healthcare-insurance/20060605/",
-      "source": "ABC7 Chicago",
+      "title": "Regulated industries are already ahead of the AI Act",
+      "summary": "Keep exploring and earning more as a member.",
+      "url": "https://www.techradar.com/pro/regulated-industries-are-already-ahead-of-the-ai-act",
+      "source": "TechRadar",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-11-27T15:23:46.000Z",
+      "published": "2026-11-30T09:51:16.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "3 小時前"
     },
     {
-      "title": "Taiwan’s economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
-      "summary": "TAIPEI, Nov 27 (Reuters) – Taiwan’s tech-reliant economy is expected to expand at its fastest rate in almost half a century this year thanks to continued strong AI demand, ​the government said on Friday, but US export controls ‌and AI regulation could cloud the outlook.",
-      "url": "https://kfgo.com/2026/11/27/taiwans-economy-expected-to-grow-at-its-fastest-rate-in-nearly-50-years-due-to-ai-demand/",
-      "source": "The Mighty 790 KFGO",
+      "title": "Feijóo can form government in Spain + Praise for AI Act",
+      "summary": "# Feijóo can form government in Spain + Praise for AI Act ## Unlock Europe. Table and continue reading now By signing up, you accept our .",
+      "url": "https://table.media/en/europe/professional-briefing/1335-feijoo-can-form-government-in-spain-praise-for-ai-act",
+      "source": "Table.Briefings",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-11-27T14:15:29.000Z",
+      "published": "2026-11-29T22:31:10.000Z",
       "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "AI Act - Shaping Europe’s digital future",
-      "summary": "The AI Act is the first-ever legal framework on AI, which addresses the risks of AI and positions Europe to play a leading role globally.",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "source": "AI 政策",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-11-27T08:00:00.000Z",
-      "why": null,
-      "ago": "3 天前"
+      "ago": "15 小時前"
     }
   ],
   "errors": []
