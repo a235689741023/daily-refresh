@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-01T03:18:08.791Z",
-  "updatedLocal": "2026/12/1 11:18:08",
+  "updated": "2026-12-01T11:00:19.268Z",
+  "updatedLocal": "2026/12/1 19:00:19",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "summary": "BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-01T02:56:04.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
     {
       "title": "Bill Ackman sees a ‘bull run’ to end 2026",
       "summary": "Bill Ackman sees a bull run for stocks into year-end.",
@@ -15,18 +26,40 @@
       "group": null,
       "published": "2026-11-30T13:39:19.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "summary": "Inflation in the euro area eased to 3.7% in November from 4% in October, statistics agency Eurostat said Tuesday.",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-01T10:58:54.000Z",
+      "why": null,
+      "ago": "剛剛"
+    },
+    {
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "summary": "South Korea's exports more than doubled in November from a year earlier, hitting a monthly record as semiconductor shipments surged.",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-01T08:27:32.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "summary": "China begins enforcing tougher rules on outbound investment on Tuesday, giving Beijing broader oversight of the capital, technology and talent leaving the country as geopolitical tensions have already made Chinese entrepreneurs more cautious about expanding abroad.",
+      "summary": "China began enforcing tougher rules on outbound investment on Tuesday, giving Beijing broader oversight of the capital, technology and talent leaving the country as geopolitical tensions have already made Chinese entrepreneurs more cautious about expanding abroad.",
       "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-01T01:12:25.000Z",
+      "published": "2026-12-01T05:07:54.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "6 小時前"
     },
     {
       "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
@@ -37,18 +70,40 @@
       "group": null,
       "published": "2026-11-30T11:06:32.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "24 小時前"
     },
     {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "summary": "Monthly core inflation in Japan could exceed 3% toward the end of the financial year ending March 2027, according to Bank of Japan governor Kazuo Ueda.",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-11-30T06:43:14.000Z",
+      "published": "2026-12-01T10:50:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "10 分鐘前"
+    },
+    {
+      "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+      "summary": "## ‘She had unmonitored access to their entire estate but denied taking anything’ Choose MarketWatch as a preferred source of financial news Thanks for responding to my letter about downsizing ( ) and for the sage advice you provided.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-01T10:15:00.000Z",
+      "why": null,
+      "ago": "45 分鐘前"
+    },
+    {
+      "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+      "summary": "Hugh Jackman finds a buyer for New York apartment listed for $29 million Choose MarketWatch as a preferred source of financial news # Hugh Jackman finds a buyer for New York apartment listed for $29 million ## The triplex unit is 11,000 square feet and features a double-height living room with walls of windows overlooking the Hudson River.",
+      "url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-01T10:03:00.000Z",
+      "why": null,
+      "ago": "57 分鐘前"
     },
     {
       "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -59,62 +114,7 @@
       "group": null,
       "published": "2026-11-30T22:30:00.000Z",
       "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-11-30T22:29:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-11-30T22:08:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-11-30T22:00:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "These were the worst-performing stocks during a November marked by market mood swings",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-11-30T21:56:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-11-30T21:50:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     }
   ],
   "errors": [
