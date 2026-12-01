@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-01T11:00:19.268Z",
-  "updatedLocal": "2026/12/1 19:00:19",
+  "updated": "2026-12-01T20:38:31.575Z",
+  "updatedLocal": "2026/12/2 04:38:31",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+      "summary": "Investing and gambling have never been easier, with the ability to place both trades and bets from almost anywhere simply by opening an app on a phone.",
+      "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-01T17:09:44.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
     {
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "summary": "BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.",
@@ -13,20 +24,31 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T02:56:04.000Z",
+      "published": "2026-12-01T15:37:08.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "5 小時前"
     },
     {
-      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "summary": "Bill Ackman sees a bull run for stocks into year-end.",
-      "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "summary": "The decline in immigration under President Donald Trump is hurting the U.S. economy, according to a report released Tuesday.",
+      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-11-30T13:39:19.000Z",
+      "published": "2026-12-01T19:57:38.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "41 分鐘前"
+    },
+    {
+      "title": "Job openings rose in October to highest level in more than two years",
+      "summary": "Job openings popped in October to their highest level in nearly 2½ years, though hiring actually decreased, the Bureau of Labor Statistics reported Tuesday.",
+      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-01T17:01:17.000Z",
+      "why": null,
+      "ago": "4 小時前"
     },
     {
       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -35,9 +57,9 @@
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-01T10:58:54.000Z",
+      "published": "2026-12-01T11:23:18.000Z",
       "why": null,
-      "ago": "剛剛"
+      "ago": "9 小時前"
     },
     {
       "title": "South Korea exports more than double in November as chip shipments surge 265%",
@@ -48,7 +70,7 @@
       "group": null,
       "published": "2026-12-01T08:27:32.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -59,62 +81,40 @@
       "group": null,
       "published": "2026-12-01T05:07:54.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "16 小時前"
     },
     {
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "summary": "India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months.",
-      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-11-30T11:06:32.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+      "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T10:50:00.000Z",
+      "published": "2026-12-01T20:38:00.000Z",
       "why": null,
-      "ago": "10 分鐘前"
+      "ago": "剛剛"
     },
     {
-      "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
-      "summary": "## ‘She had unmonitored access to their entire estate but denied taking anything’ Choose MarketWatch as a preferred source of financial news Thanks for responding to my letter about downsizing ( ) and for the sage advice you provided.",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T10:15:00.000Z",
+      "published": "2026-12-01T20:15:00.000Z",
       "why": null,
-      "ago": "45 分鐘前"
+      "ago": "24 分鐘前"
     },
     {
-      "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-      "summary": "Hugh Jackman finds a buyer for New York apartment listed for $29 million Choose MarketWatch as a preferred source of financial news # Hugh Jackman finds a buyer for New York apartment listed for $29 million ## The triplex unit is 11,000 square feet and features a double-height living room with walls of windows overlooking the Hudson River.",
-      "url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+      "summary": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market Choose MarketWatch as a preferred source of financial news # Corporate insiders are buying the dip again — and that’s a good sign for the stock market ## Executives bought stocks in their own companies in November at the highest rate in three years Choose MarketWatch as a preferred source of financial news Among all companies for which there was any insider trading in November, 32.6% experienced net insider buying, according to new data.",
+      "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T10:03:00.000Z",
+      "published": "2026-12-01T20:11:00.000Z",
       "why": null,
-      "ago": "57 分鐘前"
-    },
-    {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-11-30T22:30:00.000Z",
-      "why": null,
-      "ago": "13 小時前"
+      "ago": "28 分鐘前"
     }
   ],
   "errors": [

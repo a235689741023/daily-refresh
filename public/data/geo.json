@@ -1,22 +1,11 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-01T11:00:19.268Z",
-  "updatedLocal": "2026/12/1 19:00:19",
+  "updated": "2026-12-01T20:38:31.575Z",
+  "updatedLocal": "2026/12/2 04:38:31",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "Take better care of the places people love with the enhanced Parks and Grounds Management solution",
-      "summary": "ArcGIS Solutions helps you make the most of your GIS by providing purpose-driven, industry-specific configurations of ArcGIS.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-solutions/announcements/whats-new-parks-grounds-management",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-01T01:50:17.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
     {
       "title": "Learn Essential Skills for Imagery in ArcGIS Online",
       "summary": "Imagery shows up everywhere in GIS!",
@@ -26,29 +15,7 @@
       "group": "gis",
       "published": "2026-12-01T08:46:38.000Z",
       "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Market Planning and Development Solution Released",
-      "summary": "ArcGIS Solutions helps you make the most of your GIS by providing purpose-driven, industry-specific configurations of ArcGIS.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-solutions/business/market-planning-and-development-solution-released",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-11-30T21:09:23.000Z",
-      "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "How to draw a map",
-      "summary": "Welcome to Day 30 of the #30DayMapChallenge , where the theme is Pen & paper . The official prompt invites us to wrap up the challenge by “ closing your laptop for a while and going back to basics “.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/how-to-draw-a-map",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-11-30T09:50:12.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "12 小時前"
     },
     {
       "title": "NVIDIA GeoNeMo Aims to Speed Geospatial Analysis with AI Agents",
@@ -59,18 +26,40 @@
       "group": "gis",
       "published": "2026-12-01T10:17:26.000Z",
       "why": null,
-      "ago": "43 分鐘前"
+      "ago": "10 小時前"
     },
     {
-      "title": "Unstable Ground at Midpen Open Space’s Bear Creek Stables: Landslides, Fire Hazards, and Unfinished Safety Repairs",
-      "summary": "Midpen Open Space’s own plan says most of the buildings at its dilapidated Bear Creek Stables in Los Gatos don’t meet code and need extensive upgrades for safety.",
-      "url": "https://www.geographyrealm.com/unstable-ground-bear-creek/",
-      "source": "GIS Lounge",
-      "tag": "應用",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source": "NVIDIA Blog",
+      "tag": "研究",
       "group": "gis",
-      "published": "2026-11-30T05:23:56.000Z",
+      "published": "2026-12-01T10:05:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "11 小時前"
+    },
+    {
+      "title": "Kenya trains 21 practitioners in geospatial AI for agriculture and food security",
+      "summary": "The Kenya Space Agency, in collaboration with the CGIAR Digital Transformation Accelerator, has trained 21 practitioners from more than 12 organisations in the application of Geospatial Foundation Models (GFMs) to agriculture, land monitoring and food security.",
+      "url": "https://techreviewafrica.com/news/8592/kenya-trains-21-practitioners-in-geospatial-ai-for-agriculture-and-food-security",
+      "source": "Tech Review Africa",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-01T17:26:03.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-01T16:30:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
     },
     {
       "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
@@ -81,69 +70,52 @@
       "group": "ai",
       "published": "2026-11-30T17:22:46.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "2026 AWS re:Invent Resources Hub",
-      "summary": "Frameworks and research for teams thinking through AI strategy, agent architecture, and enterprise adoption.",
-      "url": "https://resources.anthropic.com/2026-aws-reinvent-resources-hub",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-01T01:04:13.000Z",
-      "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-11-30T08:00:00.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "Our new open model predicts how human cells respond to candidate treatments.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-01T10:25:16.000Z",
+      "published": "2026-12-01T17:01:46.000Z",
       "why": null,
-      "ago": "35 分鐘前"
+      "ago": "4 小時前"
     },
     {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math.",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity , our agentic science workbench.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-11-30T18:19:07.000Z",
+      "published": "2026-12-01T16:58:29.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "4 小時前"
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought.",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology.",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Tech Review",
       "tag": "趨勢",
       "group": "ai",
-      "published": "2026-11-30T16:40:30.000Z",
+      "published": "2026-12-01T15:00:00.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing.",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-01T13:00:00.000Z",
+      "why": null,
+      "ago": "8 小時前"
     }
   ],
-  "errors": [
-    {
-      "source": "AI 政策",
-      "url": "https://news.google.com/rss/search?q=%22AI%20Act%22%20OR%20%22frontier%20AI%22%20OR%20%22AI%20safety%22%20OR%20%22export%20controls%22%20AI%20regulation&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 429 Too Many Requests"
-    }
-  ]
+  "errors": []
 }
