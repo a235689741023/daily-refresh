@@ -1,54 +1,76 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-01T20:38:31.575Z",
-  "updatedLocal": "2026/12/2 04:38:31",
+  "updated": "2026-12-02T11:23:56.149Z",
+  "updatedLocal": "2026/12/2 19:23:56",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Learn Essential Skills for Imagery in ArcGIS Online",
-      "summary": "Imagery shows up everywhere in GIS!",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/imagery/learn-essential-skills-for-imagery-in-arcgis-online",
+      "title": "Revealing Hidden Patterns in Imagery with Convolution in ArcGIS GeoAnalytics Engine 2.2",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbEgtUjdJclBBNk1PcEswdzVUOF85TWE4S1dpSDNaZVZRS3FOTlphWGRCTHVmTmRyMG0yNzBXQy1NRl91T0hzZjBJaXAyQ2lPZjRSOGNlcWdCSlZISm16TzAzdkxWRzQxaEFBak5vUlQza2JIWDJDaF9yTldKZVVwX1ZtQktIMmZ5QUx2MGlqenB0RnJpc0hocjcxSXAtb3JGUS11ekpjb0hpSERjLUttY3VuQk9XXzFTUjVSVElyV216c1NMQUd1dGNJTkFFMncyVUlEODJDczZpV0ZwNUdmU3I2bDBjRElMc3BUV2tHbzQ?oc=5",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-12-01T08:46:38.000Z",
+      "published": "2026-12-02T00:00:53.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "11 小時前"
+    },
+    {
+      "title": "Xiao Xiao",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaTjNPNWRqVzNZVVVsbXNSVXViaDhPUWRhM1Q1dVRXU1lha0VHbjdzeExpWDVKRHI4Q2Q1R1ZPV1EzUUwxYktWOUd5c0VyNmZBSjdCU2JfVWQ?oc=5",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-01T21:21:36.000Z",
+      "why": null,
+      "ago": "14 小時前"
+    },
+    {
+      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHJlbVAwNEFFazl5cGFndHNKRG5HZFFad20wSWZyemlpZlp3VWZjelBTdDdYQVlHVDhaaEYxTURPcmlTMDBRaDVscGpWbzJLN2prRTdVQzNxUUhvZFJJRzNVRHhZRWZqVFZLdjFrMjAxUjJad01DYkVEbFZ0bHpZUVFQbXpwMVRCRFRweEVWUk8wb1BQWmlJdjZUZ1ZCTTA?oc=5",
+      "source": "GIM International",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T09:56:38.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zQ01MMkdJd3JHcjdDNjNqemdMUWgteHN2YjdjcHdjRFdERVBKYktCRGhoeDhLOUlWR3lQVDY5ZWt2bVoteHJQbE9Xa1FENEVMY1BjU1pWZWZRcHg4aHgyZQ?oc=5",
+      "source": "NVIDIA Blog",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-01T21:27:53.000Z",
+      "why": null,
+      "ago": "14 小時前"
+    },
+    {
+      "title": "NVIDIA unveils GeoNeMo open toolkit for geospatial AI workflows",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2ZzUTZIZUxHREFFVC1rMGRZemlNS2M1bGlQSFBGT1hVVmhRNVRPMEkwRVJGcU0xcnplRkgzLTdpUXJMSzQwN1ZTRXdqN0hSeDZYTFRtalg5WkwyZXBOaUZzcEkyZ19ibU15bTVpTndnbTBBMmF1dVo0V2NFQ19GVXZ0bXJROTM0UXZ2V0NtRDAzQQ?oc=5",
+      "source": "A 90s Kid",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T05:55:36.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "NVIDIA GeoNeMo Aims to Speed Geospatial Analysis with AI Agents",
-      "summary": "# Microsoft AI chief says companies should stop building models they can't control _Illustrative photo. Source: Christopher Wilson / Wikimedia Commons, CC BY-SA 4.0.",
-      "url": "https://mezha.net/eng/news/mezha-b84e219ff43e3a585809fcd8_nvidia_geonemo_aims/",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWhrbEcwN0l0MUc3M1BmX2lwRTNvSk9feTlsc1hEUDBSVkVxU1ZHM0dYMExTVGYycGZkRXdWaWpxcHh6bFBlYVFVek5UNWZYVUpkV1h6ZFFFeVFTS0hlOVRFNHBrbFBUVTg2OVRfUzZYN0xMQnlfNlhTbi14X1NmV0Zjd1o?oc=5",
       "source": "Mezha.net",
       "tag": "研究",
       "group": "gis",
       "published": "2026-12-01T10:17:26.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "source": "NVIDIA Blog",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-01T10:05:00.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "Kenya trains 21 practitioners in geospatial AI for agriculture and food security",
-      "summary": "The Kenya Space Agency, in collaboration with the CGIAR Digital Transformation Accelerator, has trained 21 practitioners from more than 12 organisations in the application of Geospatial Foundation Models (GFMs) to agriculture, land monitoring and food security.",
-      "url": "https://techreviewafrica.com/news/8592/kenya-trains-21-practitioners-in-geospatial-ai-for-agriculture-and-food-security",
-      "source": "Tech Review Africa",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-01T17:26:03.000Z",
-      "why": null,
-      "ago": "3 小時前"
+      "ago": "昨日"
     },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -59,18 +81,7 @@
       "group": "ai",
       "published": "2026-12-01T16:30:00.000Z",
       "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "summary": "In early September, we used an unreleased, internal research model to analyze the networking code in EDK II, an open-source project that underpins most server firmware, and identified a security flaw, CVE-2026-97631 .",
-      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-11-30T17:22:46.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "19 小時前"
     },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -81,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-01T17:01:46.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Accurate scientific data curation and citation verification with Google Antigravity",
@@ -92,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-01T16:58:29.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Building the next cognitive network",
@@ -103,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-01T15:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Securing the enterprise with AI detection and response",
@@ -114,7 +125,18 @@
       "group": "ai",
       "published": "2026-12-01T13:00:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network .",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-01T12:00:00.000Z",
+      "why": null,
+      "ago": "23 小時前"
     }
   ],
   "errors": []

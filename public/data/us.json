@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-01T20:38:31.575Z",
-  "updatedLocal": "2026/12/2 04:38:31",
+  "updated": "2026-12-02T11:23:56.149Z",
+  "updatedLocal": "2026/12/2 19:23:56",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "summary": "Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96.",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-02T01:10:27.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
     {
       "title": "Gen Z is more likely to bet on sports than invest, poll finds",
       "summary": "Investing and gambling have never been easier, with the ability to place both trades and bets from almost anywhere simply by opening an app on a phone.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-01T17:09:44.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "China restricts exports of humanoid robots — and underlying tech",
@@ -24,9 +35,31 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T15:37:08.000Z",
+      "published": "2026-12-02T06:18:01.000Z",
       "why": null,
       "ago": "5 小時前"
+    },
+    {
+      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+      "summary": "North Korean leader Kim Jong Un and Chinese president Xi Jinping vowed to maintain high-level exchanges and reinforce bilateral ties, as Beijing welcomes one of the world's most reclusive leaders in a historic visit.",
+      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-02T09:18:21.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "summary": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated.",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-02T08:28:24.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -37,7 +70,7 @@
       "group": null,
       "published": "2026-12-01T19:57:38.000Z",
       "why": null,
-      "ago": "41 分鐘前"
+      "ago": "15 小時前"
     },
     {
       "title": "Job openings rose in October to highest level in more than two years",
@@ -48,73 +81,40 @@
       "group": null,
       "published": "2026-12-01T17:01:17.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "summary": "Inflation in the euro area eased to 3.7% in November from 4% in October, statistics agency Eurostat said Tuesday.",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-01T11:23:18.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "summary": "South Korea's exports more than doubled in November from a year earlier, hitting a monthly record as semiconductor shipments surged.",
-      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-01T08:27:32.000Z",
-      "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "summary": "China began enforcing tougher rules on outbound investment on Tuesday, giving Beijing broader oversight of the capital, technology and talent leaving the country as geopolitical tensions have already made Chinese entrepreneurs more cautious about expanding abroad.",
-      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-01T05:07:54.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T20:38:00.000Z",
+      "published": "2026-12-02T11:15:00.000Z",
       "why": null,
-      "ago": "剛剛"
+      "ago": "9 分鐘前"
     },
     {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T20:15:00.000Z",
+      "published": "2026-12-02T11:05:00.000Z",
       "why": null,
-      "ago": "24 分鐘前"
+      "ago": "19 分鐘前"
     },
     {
-      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-      "summary": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market Choose MarketWatch as a preferred source of financial news # Corporate insiders are buying the dip again — and that’s a good sign for the stock market ## Executives bought stocks in their own companies in November at the highest rate in three years Choose MarketWatch as a preferred source of financial news Among all companies for which there was any insider trading in November, 32.6% experienced net insider buying, according to new data.",
-      "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T20:11:00.000Z",
+      "published": "2026-12-02T10:15:00.000Z",
       "why": null,
-      "ago": "28 分鐘前"
+      "ago": "1 小時前"
     }
   ],
   "errors": [
