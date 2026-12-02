@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-02T11:23:56.149Z",
-  "updatedLocal": "2026/12/2 19:23:56",
+  "updated": "2026-12-02T17:39:50.680Z",
+  "updatedLocal": "2026/12/3 01:39:50",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "How companies can help prevent the next wave of fossil emissions",
+      "summary": "Global emissions are projected to fall only slightly by 2050, as reductions in richer countries are partly offset by growth in emerging economies.",
+      "url": "https://trellis.net/article/how-companies-prevent-next-wave-fossil-emissions/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T17:30:14.000Z",
+      "why": null,
+      "ago": "10 分鐘前"
+    },
     {
       "title": "3 skills sustainability professionals need to get ahead",
       "summary": "When Vance Merolla joined Colgate-Palmolive in 1997 to establish the company’s environmental program, the agenda was compliance-driven.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-02T08:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Updated: Sustainability leadership moves",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-01T20:42:11.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "The solution for scaling the voluntary carbon market is already here, so let’s build it",
@@ -37,7 +48,62 @@
       "group": null,
       "published": "2026-12-01T20:20:22.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "21 小時前"
+    },
+    {
+      "title": "Over 80% of UK producers report ‘red-rated’ packaging, data shows",
+      "summary": null,
+      "url": "https://www.edie.net/over-80-of-uk-producers-report-red-rated-packaging-data-shows/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T17:14:44.000Z",
+      "why": null,
+      "ago": "25 分鐘前"
+    },
+    {
+      "title": "EU launches new tool to screen climate risks in investment projects",
+      "summary": null,
+      "url": "https://www.edie.net/eu-launches-new-tool-to-screen-climate-risks-in-investment-projects/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T16:25:28.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Deposit return schemes set to reach over 637 million people by 2029",
+      "summary": null,
+      "url": "https://www.edie.net/deposit-return-schemes-set-to-reach-over-637-million-people-by-2029/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T15:22:04.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "EU agrees to extend CBAM scope to downstream goods",
+      "summary": null,
+      "url": "https://www.edie.net/eu-agrees-to-extend-cbam-scope-to-downstream-goods/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T11:43:31.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
+      "summary": null,
+      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T08:30:45.000Z",
+      "why": null,
+      "ago": "9 小時前"
     },
     {
       "title": "PFAS replacements and smart weather balloons: The best cleantech innovations of November 2026",
@@ -48,73 +114,7 @@
       "group": null,
       "published": "2026-12-02T04:02:19.000Z",
       "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "Co-op launches sustainability payments for cheese farmers and trials electric delivery trucks",
-      "summary": null,
-      "url": "https://www.edie.net/co-op-launches-sustainability-payments-for-cheese-farmers-and-trials-electric-delivery-trucks/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-02T01:57:33.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Study: Most countries will miss 2035 wind targets",
-      "summary": null,
-      "url": "https://www.edie.net/study-most-countries-will-miss-2035-wind-targets/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-01T17:44:00.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Climate adaptation represents $473bn business opportunity, BNEF finds",
-      "summary": null,
-      "url": "https://www.edie.net/climate-adaptation-represents-473bn-business-opportunity-bnef-finds/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-01T16:27:38.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Businesses are destroying their future by failing to act on climate change, warns Deborah Meaden",
-      "summary": null,
-      "url": "https://www.edie.net/businesses-are-destroying-their-future-by-failing-to-act-on-climate-change-warns-deborah-meaden/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-01T13:34:32.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
-      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate change.",
-      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
-      "source": "Carbon Brief",
-      "tag": "氣候",
-      "group": null,
-      "published": "2026-12-01T13:12:09.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "荷蘭「海豹幼稚園」破產危機暫緩 專業救援中心獲捐款力挺 財務缺口仍在",
-      "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMQ2pDOWdJcUF2MXhoT3o2V2tVQUNrU1NhbnRMQUZuaFJDTDRxNFVma0JuVTNpNjVhMEtKQzM3VWVWZ0d1NEVUQzZOUGN0dw?oc=5",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-02T01:24:33.000Z",
-      "why": null,
-      "ago": "10 小時前"
+      "ago": "14 小時前"
     }
   ],
   "errors": []
