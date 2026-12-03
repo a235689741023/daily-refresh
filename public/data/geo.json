@@ -1,22 +1,11 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-02T17:39:50.680Z",
-  "updatedLocal": "2026/12/3 01:39:50",
+  "updated": "2026-12-03T01:49:09.845Z",
+  "updatedLocal": "2026/12/3 09:49:09",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "ArcGIS Location Services: Our Year in Releases",
-      "summary": "As the year comes to an end, we can’t help but reflect on the major highlights for ArcGIS Location Services that have empowered new and existing users to build high-quality mapping applications and solutions — ultimately helping end-users make sense of location information and navigate their world.",
-      "url": "https://www.esri.com/arcgis-blog/products/developers/mapping/arcgis-location-services-our-year-in-releases",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-01T22:21:31.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
     {
       "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
       "summary": "ArcGIS Maps SDKs for Native Apps 300.2 continue to build on the key technical advances of the 300.",
@@ -26,18 +15,7 @@
       "group": "gis",
       "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Streamline data preparation with the upgraded Geonames Locator solution",
-      "summary": "ArcGIS Solutions helps you make the most of your GIS by providing purpose-driven, industry-specific configurations of ArcGIS.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-solutions/defense/geonames-locator-data-preparation",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-01T21:32:31.000Z",
-      "why": null,
-      "ago": "20 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
@@ -48,7 +26,18 @@
       "group": "gis",
       "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Deploy and Scale Indoor Positioning More Easily: What's New in Q4 2026",
+      "summary": "Indoor positioning in ArcGIS brings the blue dot to your indoor maps, allowing you to locate yourself and others inside a building in real time.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis/indoor-gis/deploy-and-scale-indoor-positioning-more-easily-whats-new-in-q4-2026",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-02T19:57:16.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Evelyn Jones",
@@ -59,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-02T11:05:13.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "Overview",
@@ -70,7 +59,18 @@
       "group": "gis",
       "published": "2026-12-02T15:40:55.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "ArcGIS Location Services: Our Year in Releases",
+      "summary": "As the year comes to an end, we can’t help but reflect on the major highlights for ArcGIS Location Services that have empowered new and existing users to build high-quality mapping applications and solutions — ultimately helping end-users make sense of location information and navigate their world.",
+      "url": "https://www.esri.com/arcgis-blog/products/developers/mapping/arcgis-location-services-our-year-in-releases",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-01T22:21:31.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "Finding logic bugs without general-purpose bug oracles",
@@ -79,62 +79,62 @@
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-02T17:09:54.000Z",
+      "published": "2026-12-02T20:52:56.000Z",
       "why": null,
-      "ago": "30 分鐘前"
+      "ago": "5 小時前"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Now with ChatGPT Plus, you get a remarkably capable, proactive assistant.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "summary": "Is AI good for the people who use it?",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-02T18:09:54.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "summary": "Business users now send three times as many requests to large reasoning models as they did seven months ago.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-02T20:00:00.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "His dot flagged an outdated slide and changed an employee’s usage limit at his direction.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-02T20:00:00.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-02T01:05:00.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
       "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
       "published": "2026-12-02T00:00:00.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-01T16:30:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "Our new open model predicts how human cells respond to candidate treatments.",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-01T17:01:46.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity , our agentic science workbench.",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-01T16:58:29.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology.",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-01T15:00:00.000Z",
       "why": null,
       "ago": "昨日"
     }

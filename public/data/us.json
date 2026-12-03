@@ -1,22 +1,11 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-02T17:39:50.680Z",
-  "updatedLocal": "2026/12/3 01:39:50",
+  "updated": "2026-12-03T01:49:09.845Z",
+  "updatedLocal": "2026/12/3 09:49:09",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "summary": "Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96.",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-02T01:10:27.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
     {
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "summary": "BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.",
@@ -26,7 +15,7 @@
       "group": null,
       "published": "2026-12-02T13:11:42.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
@@ -37,7 +26,7 @@
       "group": null,
       "published": "2026-12-02T13:22:27.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
@@ -48,16 +37,16 @@
       "group": null,
       "published": "2026-12-02T13:21:54.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
-      "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-      "summary": "Investing and gambling have never been easier, with the ability to place both trades and bets from almost anywhere simply by opening an app on a phone.",
-      "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "summary": "Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96.",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-01T17:09:44.000Z",
+      "published": "2026-12-02T01:10:27.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -70,7 +59,7 @@
       "group": null,
       "published": "2026-12-02T15:25:52.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -81,7 +70,7 @@
       "group": null,
       "published": "2026-12-02T09:18:21.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -92,29 +81,40 @@
       "group": null,
       "published": "2026-12-02T08:28:24.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "17 小時前"
     },
     {
-      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-      "summary": "The decline in immigration under President Donald Trump is hurting the U.S. economy, according to a report released Tuesday.",
-      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-01T19:57:38.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-02T17:29:00.000Z",
+      "published": "2026-12-03T01:06:00.000Z",
       "why": null,
-      "ago": "11 分鐘前"
+      "ago": "43 分鐘前"
+    },
+    {
+      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T01:05:00.000Z",
+      "why": null,
+      "ago": "44 分鐘前"
+    },
+    {
+      "title": "What Warren Buffett can teach families about estate planning",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T00:24:00.000Z",
+      "why": null,
+      "ago": "1 小時前"
     }
   ],
   "errors": [

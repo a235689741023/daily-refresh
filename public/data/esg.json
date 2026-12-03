@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-02T17:39:50.680Z",
-  "updatedLocal": "2026/12/3 01:39:50",
+  "updated": "2026-12-03T01:49:09.845Z",
+  "updatedLocal": "2026/12/3 09:49:09",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "CDP’s 2026 A list: Barclays and Mercedes-Benz join; Siemens and AstraZeneca drop off",
+      "summary": "Environmental data platform CDP has released its annual “A list” of companies that achieved at least one top grade on their disclosures for climate, forests and water.",
+      "url": "https://trellis.net/article/cdp-a-list-2026/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T18:43:59.000Z",
+      "why": null,
+      "ago": "7 小時前"
+    },
     {
       "title": "How companies can help prevent the next wave of fossil emissions",
       "summary": "Global emissions are projected to fall only slightly by 2050, as reductions in richer countries are partly offset by growth in emerging economies.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-02T17:30:14.000Z",
       "why": null,
-      "ago": "10 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "3 skills sustainability professionals need to get ahead",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-02T08:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Updated: Sustainability leadership moves",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-01T20:42:11.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "The solution for scaling the voluntary carbon market is already here, so let’s build it",
@@ -48,7 +59,18 @@
       "group": null,
       "published": "2026-12-01T20:20:22.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Europe needs a carbon market that invests in the future of clean industry",
+      "summary": null,
+      "url": "https://www.edie.net/europe-needs-a-carbon-market-that-invests-in-the-future-of-clean-industry/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-02T18:17:10.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Over 80% of UK producers report ‘red-rated’ packaging, data shows",
@@ -59,7 +81,7 @@
       "group": null,
       "published": "2026-12-02T17:14:44.000Z",
       "why": null,
-      "ago": "25 分鐘前"
+      "ago": "9 小時前"
     },
     {
       "title": "EU launches new tool to screen climate risks in investment projects",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-02T16:25:28.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Deposit return schemes set to reach over 637 million people by 2029",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-02T15:22:04.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "EU agrees to extend CBAM scope to downstream goods",
@@ -91,28 +113,6 @@
       "tag": "國際",
       "group": null,
       "published": "2026-12-02T11:43:31.000Z",
-      "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
-      "summary": null,
-      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-02T08:30:45.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "PFAS replacements and smart weather balloons: The best cleantech innovations of November 2026",
-      "summary": null,
-      "url": "https://www.edie.net/pfas-replacements-and-smart-weather-balloons-the-best-cleantech-innovations-of-november-2026/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-02T04:02:19.000Z",
       "why": null,
       "ago": "14 小時前"
     }
