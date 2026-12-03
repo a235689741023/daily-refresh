@@ -1,21 +1,43 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-03T01:49:09.845Z",
-  "updatedLocal": "2026/12/3 09:49:09",
+  "updated": "2026-12-03T15:21:29.575Z",
+  "updatedLocal": "2026/12/3 23:21:29",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "summary": "BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+      "summary": "Gold futures jumped nearly 2% to $3,760 an ounce on Thursday as bitcoin slid 13%, falling close to its lowest level since February 2024.",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-02T13:11:42.000Z",
+      "published": "2026-12-03T14:40:08.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "41 分鐘前"
+    },
+    {
+      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "summary": "Two cryptocurrency companies that were major donors in the 2026 midterm elections collectively lent President Donald Trump's media company $450 million, helping it meet a nearly $900 million debt repayment deadline, according to a securities filing Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T14:23:01.000Z",
+      "why": null,
+      "ago": "58 分鐘前"
+    },
+    {
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T12:00:01.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
@@ -26,7 +48,7 @@
       "group": null,
       "published": "2026-12-02T13:22:27.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
@@ -37,18 +59,29 @@
       "group": null,
       "published": "2026-12-02T13:21:54.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "summary": "Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96.",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "summary": "BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-02T01:10:27.000Z",
+      "published": "2026-12-02T13:11:42.000Z",
       "why": null,
       "ago": "昨日"
+    },
+    {
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "summary": "The global economy is expected to add a net 89 million jobs by 2032, but the bigger challenge may be whether workers have the skills to fill them.",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-03T02:44:30.000Z",
+      "why": null,
+      "ago": "13 小時前"
     },
     {
       "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -59,62 +92,29 @@
       "group": null,
       "published": "2026-12-02T15:25:52.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "24 小時前"
     },
     {
-      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-      "summary": "North Korean leader Kim Jong Un and Chinese president Xi Jinping vowed to maintain high-level exchanges and reinforce bilateral ties, as Beijing welcomes one of the world's most reclusive leaders in a historic visit.",
-      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-02T09:18:21.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "summary": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated.",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-02T08:28:24.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T01:06:00.000Z",
+      "published": "2026-12-03T15:09:00.000Z",
       "why": null,
-      "ago": "43 分鐘前"
+      "ago": "12 分鐘前"
     },
     {
-      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T01:05:00.000Z",
+      "published": "2026-12-03T15:05:00.000Z",
       "why": null,
-      "ago": "44 分鐘前"
-    },
-    {
-      "title": "What Warren Buffett can teach families about estate planning",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-03T00:24:00.000Z",
-      "why": null,
-      "ago": "1 小時前"
+      "ago": "16 分鐘前"
     }
   ],
   "errors": [

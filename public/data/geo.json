@@ -1,22 +1,11 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-03T01:49:09.845Z",
-  "updatedLocal": "2026/12/3 09:49:09",
+  "updated": "2026-12-03T15:21:29.575Z",
+  "updatedLocal": "2026/12/3 23:21:29",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
-      "summary": "ArcGIS Maps SDKs for Native Apps 300.2 continue to build on the key technical advances of the 300.",
-      "url": "https://www.esri.com/arcgis-blog/products/developers/announcements/whats-new-in-arcgis-maps-sdks-for-native-apps-300-2",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-02T15:40:54.000Z",
-      "why": null,
-      "ago": "10 小時前"
-    },
     {
       "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
       "summary": "ArcGIS Maps SDK for Unity 2.5 brings Gaussian splat layers to Android and iOS, along with visual and performance enhancements for Gaussian splats across mobile and desktop platforms.",
@@ -26,40 +15,29 @@
       "group": "gis",
       "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "24 小時前"
     },
     {
-      "title": "Deploy and Scale Indoor Positioning More Easily: What's New in Q4 2026",
-      "summary": "Indoor positioning in ArcGIS brings the blue dot to your indoor maps, allowing you to locate yourself and others inside a building in real time.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis/indoor-gis/deploy-and-scale-indoor-positioning-more-easily-whats-new-in-q4-2026",
+      "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
+      "summary": "ArcGIS Maps SDKs for Native Apps 300.2 continue to build on the key technical advances of the 300.",
+      "url": "https://www.esri.com/arcgis-blog/products/developers/announcements/whats-new-in-arcgis-maps-sdks-for-native-apps-300-2",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-12-02T19:57:16.000Z",
+      "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "24 小時前"
     },
     {
-      "title": "Evelyn Jones",
-      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
-      "url": "https://www.esri.com/arcgis-blog/author/eburchesri-com_esriinc",
+      "title": "Revealing Hidden Patterns in Imagery with Convolution in ArcGIS GeoAnalytics Engine 2.2",
+      "summary": "Aerial imagery captures extraordinary detail, from the boundaries between agricultural fields to the narrow lines of roads and irrigation channels.",
+      "url": "https://www.esri.com/arcgis-blog/products/geoanalytics-engine/analytics/revealing-hidden-patterns-in-imagery-with-convolution-in-arcgis-geoanalytics-engine-2-2",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-12-02T11:05:13.000Z",
+      "published": "2026-12-02T00:00:53.000Z",
       "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "Overview",
-      "summary": "Pro tip: start your search with # to search with tags, or @ for authors Nov 13, 2026 | Multiple Authors | Mapping With the November 2026 ArcGIS Online update, Map Viewer added several enhancements to the time configuration and animation experience.",
-      "url": "https://www.esri.com/arcgis-blog/overview/page/390",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-02T15:40:55.000Z",
-      "why": null,
-      "ago": "10 小時前"
+      "ago": "2 天前"
     },
     {
       "title": "ArcGIS Location Services: Our Year in Releases",
@@ -70,7 +48,40 @@
       "group": "gis",
       "published": "2026-12-01T22:21:31.000Z",
       "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites",
+      "summary": "NVIDIA has announced GeoNeMo, a new open toolkit that helps developers build geospatial foundation models and agents to speed up satellite data analysis across ground and orbital environments.",
+      "url": "https://www.gim-international.com/news/esri-and-nvidia-bring-geospatial-reasoning-to-eo-satellites",
+      "source": "GIM International",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T09:56:38.000Z",
+      "why": null,
       "ago": "昨日"
+    },
+    {
+      "title": "NVIDIA unveils GeoNeMo open toolkit for geospatial AI workflows",
+      "summary": "NVIDIA has introduced GeoNeMo , an open toolkit for developers building geospatial foundation models and AI agents.",
+      "url": "https://www.a90skid.com/nvidia-unveils-geonemo-open-toolkit-for-geospatial-ai-workflows/",
+      "source": "A 90s Kid",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T05:55:36.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-03T03:24:45.000Z",
+      "why": null,
+      "ago": "12 小時前"
     },
     {
       "title": "Finding logic bugs without general-purpose bug oracles",
@@ -81,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-02T20:52:56.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Wellbeing and AI use: a study of 2,000 Claude users",
@@ -92,7 +103,18 @@
       "group": "ai",
       "published": "2026-12-02T18:09:54.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "21 小時前"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-03T14:00:00.000Z",
+      "why": null,
+      "ago": "1 小時前"
     },
     {
       "title": "The demand for frontier intelligence",
@@ -103,7 +125,7 @@
       "group": "ai",
       "published": "2026-12-02T20:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
@@ -114,29 +136,7 @@
       "group": "ai",
       "published": "2026-12-02T20:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-02T01:05:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-02T00:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "19 小時前"
     }
   ],
   "errors": []
