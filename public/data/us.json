@@ -1,32 +1,54 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-03T15:21:29.575Z",
-  "updatedLocal": "2026/12/3 23:21:29",
+  "updated": "2026-12-03T21:38:33.132Z",
+  "updatedLocal": "2026/12/4 05:38:33",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-      "summary": "Gold futures jumped nearly 2% to $3,760 an ounce on Thursday as bitcoin slid 13%, falling close to its lowest level since February 2024.",
+      "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "summary": "Foundation Future Industries CEO Sankaet Pathak fired his co-founder Mike LeBlanc last week amid a dispute over a $4.6 million loan the company made to Pathak, according to people with direct knowledge of the matter.",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T21:25:14.000Z",
+      "why": null,
+      "ago": "13 分鐘前"
+    },
+    {
+      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "summary": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets .",
+      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T19:08:31.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "summary": "Gold futures jumped almost 3% to $3,785 an ounce on Thursday as bitcoin slid 13%, falling close to its lowest level since 2024.",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T14:40:08.000Z",
+      "published": "2026-12-03T20:04:53.000Z",
       "why": null,
-      "ago": "41 分鐘前"
+      "ago": "2 小時前"
     },
     {
       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "summary": "Two cryptocurrency companies that were major donors in the 2026 midterm elections collectively lent President Donald Trump's media company $450 million, helping it meet a nearly $900 million debt repayment deadline, according to a securities filing Wednesday.",
+      "summary": "Two cryptocurrency companies that were major donors in the 2026 midterm elections collectively lent President Donald Trump's media company $450 million, helping it meet a nearly $900 million debt repayment deadline, according to a securities filing .",
       "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T14:23:01.000Z",
+      "published": "2026-12-03T16:13:18.000Z",
       "why": null,
-      "ago": "58 分鐘前"
+      "ago": "5 小時前"
     },
     {
       "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
@@ -37,40 +59,18 @@
       "group": null,
       "published": "2026-12-03T12:00:01.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
-      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-      "summary": "BEIJING — The household robot could soon become a reality, Brian Gu, co-president of Xpeng , a Chinese electric car company which has entered the humanoids space, told CNBC.",
-      "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "summary": "President Donald Trump said Thursday that he received a phone call from Federal Reserve Chairman Kevin Warsh days ahead of the central bank's next meeting.",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-02T13:22:27.000Z",
+      "published": "2026-12-03T21:13:49.000Z",
       "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "summary": "BEIJING — Jensen Huang ' s return to Nvidia as its CEO underscores how the U.S.-China artificial intelligence race is not only about semiconductors, but tech talent.",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-02T13:21:54.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "summary": "BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-02T13:11:42.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "25 分鐘前"
     },
     {
       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
@@ -81,40 +81,40 @@
       "group": null,
       "published": "2026-12-03T02:44:30.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "summary": "Private sector employers added jobs at a steady pace in November, with gains concentrated in healthcare, hospitality and a handful of other sectors, ADP reported Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-02T15:25:52.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+      "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T15:09:00.000Z",
+      "published": "2026-12-03T21:33:00.000Z",
       "why": null,
-      "ago": "12 分鐘前"
+      "ago": "6 分鐘前"
     },
     {
-      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+      "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T15:05:00.000Z",
+      "published": "2026-12-03T21:29:00.000Z",
       "why": null,
-      "ago": "16 分鐘前"
+      "ago": "10 分鐘前"
+    },
+    {
+      "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T21:26:00.000Z",
+      "why": null,
+      "ago": "13 分鐘前"
     }
   ],
   "errors": [

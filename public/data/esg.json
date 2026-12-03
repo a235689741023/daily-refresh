@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-03T15:21:29.575Z",
-  "updatedLocal": "2026/12/3 23:21:29",
+  "updated": "2026-12-03T21:38:33.132Z",
+  "updatedLocal": "2026/12/4 05:38:33",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-03T07:00:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "CDP’s 2026 A list: Barclays and Mercedes-Benz join; Siemens and AstraZeneca drop off",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-02T18:43:59.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "How companies can help prevent the next wave of fossil emissions",
@@ -37,7 +37,40 @@
       "group": null,
       "published": "2026-12-02T17:30:14.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "National Grid secures £3.2bn to accelerate UK electricity network upgrades",
+      "summary": null,
+      "url": "https://www.edie.net/national-grid-secures-3-2bn-to-accelerate-uk-electricity-network-upgrades/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-03T18:25:09.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Will a narrower plastics treaty undermine its economic case?",
+      "summary": null,
+      "url": "https://www.edie.net/will-a-narrower-plastics-treaty-undermine-its-economic-case/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-03T17:38:44.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Mind the ‘purpose gap’: Is climate quitting on the rise for UK workers?",
+      "summary": null,
+      "url": "https://www.edie.net/mind-the-purpose-gap-is-climate-quitting-on-the-rise-for-uk-workers/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-03T15:29:29.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "EU EV sales surpassed petrol and diesel in 2026 as UK hits new monthly registration record",
@@ -48,7 +81,7 @@
       "group": null,
       "published": "2026-12-03T11:13:51.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "UK expands carbon storage pipeline with five North Sea projects",
@@ -59,7 +92,7 @@
       "group": null,
       "published": "2026-12-03T10:45:34.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "How flexibility optimisation can unlock the value in your operations",
@@ -70,7 +103,7 @@
       "group": null,
       "published": "2026-12-03T09:10:41.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
@@ -81,40 +114,7 @@
       "group": null,
       "published": "2026-12-03T08:30:45.000Z",
       "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "Britain leads on battery storage as former coal sites host new projects",
-      "summary": null,
-      "url": "https://www.edie.net/britain-leads-on-battery-storage-as-former-coal-sites-host-new-projects/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T05:01:33.000Z",
-      "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Europe needs a carbon market that invests in the future of clean industry",
-      "summary": null,
-      "url": "https://www.edie.net/europe-needs-a-carbon-market-that-invests-in-the-future-of-clean-industry/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-02T18:17:10.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Over 80% of UK producers report ‘red-rated’ packaging, data shows",
-      "summary": null,
-      "url": "https://www.edie.net/over-80-of-uk-producers-report-red-rated-packaging-data-shows/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-02T17:14:44.000Z",
-      "why": null,
-      "ago": "22 小時前"
+      "ago": "13 小時前"
     }
   ],
   "errors": []

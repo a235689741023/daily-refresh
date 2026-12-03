@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-03T15:21:29.575Z",
-  "updatedLocal": "2026/12/3 23:21:29",
+  "updated": "2026-12-03T21:38:33.132Z",
+  "updatedLocal": "2026/12/4 05:38:33",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Beyond Cell Values: Exploring Raster Cell Properties",
+      "summary": "Raster analysis often focuses on cell values, but sometimes we need information about the cells themselves!",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/beyond-cell-values-exploring-raster-cell-properties",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-03T21:16:58.000Z",
+      "why": null,
+      "ago": "22 分鐘前"
+    },
     {
       "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
       "summary": "ArcGIS Maps SDK for Unity 2.5 brings Gaussian splat layers to Android and iOS, along with visual and performance enhancements for Gaussian splats across mobile and desktop platforms.",
@@ -15,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "昨日"
     },
     {
       "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
@@ -26,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Revealing Hidden Patterns in Imagery with Convolution in ArcGIS GeoAnalytics Engine 2.2",
@@ -62,15 +73,26 @@
       "ago": "昨日"
     },
     {
-      "title": "NVIDIA unveils GeoNeMo open toolkit for geospatial AI workflows",
-      "summary": "NVIDIA has introduced GeoNeMo , an open toolkit for developers building geospatial foundation models and AI agents.",
-      "url": "https://www.a90skid.com/nvidia-unveils-geonemo-open-toolkit-for-geospatial-ai-workflows/",
-      "source": "A 90s Kid",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-02T05:55:36.000Z",
+      "title": "Looking back on the 2026 midterms",
+      "summary": "More people used Claude during the 2026 US midterms than during any previous US election.",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-03T19:09:10.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Containing AI agents with honeytokens",
+      "summary": "As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important.",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-03T16:09:11.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
@@ -81,29 +103,18 @@
       "group": "ai",
       "published": "2026-12-03T03:24:45.000Z",
       "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Finding logic bugs without general-purpose bug oracles",
-      "summary": "Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants).",
-      "url": "https://www.anthropic.com/research/finding-logic-bugs",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-02T20:52:56.000Z",
-      "why": null,
       "ago": "18 小時前"
     },
     {
-      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
-      "summary": "Is AI good for the people who use it?",
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
-      "source": "Anthropic",
+      "title": "How we measure alignment",
+      "summary": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-02T18:09:54.000Z",
+      "published": "2026-12-03T12:00:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -114,29 +125,18 @@
       "group": "ai",
       "published": "2026-12-03T14:00:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "8 小時前"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "summary": "Business users now send three times as many requests to large reasoning models as they did seven months ago.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
       "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-02T20:00:00.000Z",
+      "published": "2026-12-03T08:00:00.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "His dot flagged an outdated slide and changed an employee’s usage limit at his direction.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-02T20:00:00.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "14 小時前"
     }
   ],
   "errors": []
