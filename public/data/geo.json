@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-04T03:59:39.115Z",
-  "updatedLocal": "2026/12/4 11:59:39",
+  "updated": "2026-12-04T11:07:39.076Z",
+  "updatedLocal": "2026/12/4 19:07:39",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-03T21:16:58.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
@@ -40,37 +40,26 @@
       "ago": "2 天前"
     },
     {
-      "title": "Evelyn Jones",
-      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
-      "url": "https://www.esri.com/arcgis-blog/author/eburchesri-com_esriinc",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
+      "summary": "**New Delhi, India: 3/12/26** GeoSmart India 2026, India’s premier conference and technology expo for the space and geospatial ecosystem, will take place from **16–18 December 2026** at **Bharat Mandapam, New Delhi**.",
+      "url": "https://geospatialworld.net/news/press-release/geosmart-india-2026-geospatial-knowledge-infrastructure-the-cornerstone-of-future-ready-india/",
+      "source": "Geospatial World",
+      "tag": "產業",
       "group": "gis",
-      "published": "2026-12-02T11:05:13.000Z",
+      "published": "2026-12-04T10:24:25.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "43 分鐘前"
     },
     {
-      "title": "Brotli / Node.js Vulnerabilities",
-      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
-      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "NASA Releases High-Resolution 3D Datasets of California’s Terrain and Vegetation",
+      "summary": "As part of NASA’s Wildfire, Ecosystem Resilience, and Risk Assessment (WERK) initiative, almost 8 terabytes of geospatial data covering the state of California were released.",
+      "url": "https://www.geographyrealm.com/california-gis-data-nasa/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-02T08:00:00.000Z",
+      "published": "2026-12-04T04:08:23.000Z",
       "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites",
-      "summary": "NVIDIA has announced GeoNeMo, a new open toolkit that helps developers build geospatial foundation models and agents to speed up satellite data analysis across ground and orbital environments.",
-      "url": "https://www.gim-international.com/news/esri-and-nvidia-bring-geospatial-reasoning-to-eo-satellites",
-      "source": "GIM International",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-02T09:56:38.000Z",
-      "why": null,
-      "ago": "2 天前"
+      "ago": "7 小時前"
     },
     {
       "title": "Looking back on the 2026 midterms",
@@ -81,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-03T19:09:10.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Containing AI agents with honeytokens",
@@ -92,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-03T16:09:11.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "How we measure alignment",
@@ -103,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-03T12:00:00.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -114,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-03T14:00:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -125,18 +114,18 @@
       "group": "ai",
       "published": "2026-12-03T08:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "source": "Anthropic",
-      "tag": "模型",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible.",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
       "group": "ai",
-      "published": "2026-12-03T03:24:45.000Z",
+      "published": "2026-12-03T14:00:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "21 小時前"
     }
   ],
   "errors": []

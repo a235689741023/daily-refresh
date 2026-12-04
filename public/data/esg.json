@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-04T03:59:39.115Z",
-  "updatedLocal": "2026/12/4 11:59:39",
+  "updated": "2026-12-04T11:07:39.076Z",
+  "updatedLocal": "2026/12/4 19:07:39",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,18 @@
       "group": null,
       "published": "2026-12-03T07:00:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
+      "summary": null,
+      "url": "https://www.edie.net/sustainability-uncovered-episode-52-circular-thinking-from-factory-floor-to-the-nutcracker/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T10:44:00.000Z",
+      "why": null,
+      "ago": "24 分鐘前"
     },
     {
       "title": "National Grid secures £3.2bn to accelerate UK electricity network upgrades",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-03T18:25:09.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Will a narrower plastics treaty undermine its economic case?",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-03T17:38:44.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Mind the ‘purpose gap’: Is climate quitting on the rise for UK workers?",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-03T15:29:29.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "EU EV sales surpassed petrol and diesel in 2026 as UK hits new monthly registration record",
@@ -59,51 +70,7 @@
       "group": null,
       "published": "2026-12-03T11:13:51.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "UK expands carbon storage pipeline with five North Sea projects",
-      "summary": null,
-      "url": "https://www.edie.net/uk-expands-carbon-storage-pipeline-with-five-north-sea-projects/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T10:45:34.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "How flexibility optimisation can unlock the value in your operations",
-      "summary": null,
-      "url": "https://www.edie.net/how-flexibility-optimisation-can-unlock-the-value-in-your-operations/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T09:10:41.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
-      "summary": null,
-      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T08:30:45.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Britain leads on battery storage as former coal sites host new projects",
-      "summary": null,
-      "url": "https://www.edie.net/britain-leads-on-battery-storage-as-former-coal-sites-host-new-projects/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T05:01:33.000Z",
-      "why": null,
-      "ago": "23 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "潛力場址延至2027第一季完成 歷經11年發展 離岸風電發電破百億度",
@@ -114,7 +81,40 @@
       "group": null,
       "published": "2026-12-04T03:25:19.000Z",
       "why": null,
-      "ago": "34 分鐘前"
+      "ago": "8 小時前"
+    },
+    {
+      "title": "汆燙煮湯都好吃 那些以動物為名的野菜",
+      "summary": "喜歡爬山踏青的人，除了遊覽沿途風景，另一件最期待的事情，往往是爬完山的那一頓飯。肚子餓了，找個山間餐館坐下，來一頓野味大餐，便已非常令人滿足。許多人以為過貓是龍鬚菜的別稱，但其實並不是，雖然外型相像，但過貓吃起來口感黏滑，味道上有點微澀。",
+      "url": "https://e-info.org.tw/node/244143",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-04T05:37:32.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "不賣咖啡的堅持 韓國Hansalim以產消共治支持本土農業",
+      "summary": "近來全球氣候變遷加劇，各國糧食生產隱患備受關注。2026年主婦聯盟合作社組成韓國合作社生態系考察團，參訪韓國最大的消費合作社聯合社Hansalim。Hansalim「產消一體、共同決定」、支持本土農業、守護生產者的做法，非常值得我們借鑒。",
+      "url": "https://e-info.org.tw/node/244141",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-04T07:37:39.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "當河流也有權利：台南大地藝術季邀國際專家座談 探討自然權利的法律實踐",
+      "summary": "河流也能有自己的法律權利？這在國際上已不是新消息。2017年紐西蘭北島的旺格努伊河，成為全球第一條被正式賦予法律人格的河流。西班牙的馬爾梅諾爾潟湖在2022年成為歐洲第一個取得法律人格的生態系統。2026年10月，台南Mattauw大地藝術季推出系列活動，以「自然權利」（Rights of Nature）運動為核心，探討目前以人類為中心的環境法，所面臨的困境與展望。",
+      "url": "https://e-info.org.tw/node/244148",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-04T05:37:32.000Z",
+      "why": null,
+      "ago": "6 小時前"
     }
   ],
   "errors": []
