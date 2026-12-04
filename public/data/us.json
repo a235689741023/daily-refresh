@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-04T11:07:39.076Z",
-  "updatedLocal": "2026/12/4 19:07:39",
+  "updated": "2026-12-04T21:15:18.491Z",
+  "updatedLocal": "2026/12/5 05:15:18",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "summary": "Traders on prediction markets see increasing odds that Jensen Huang's return to Nvidia will be temporary, after he faced tough questioning at a congressional hearing on Thursday .",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-04T20:45:30.000Z",
+      "why": null,
+      "ago": "30 分鐘前"
+    },
     {
       "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
       "summary": "BEIJING — Golf courses are closing across China, including venues designed decades ago by renowned architects and others that have hosted major tournaments.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-04T05:17:33.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
@@ -26,18 +37,7 @@
       "group": null,
       "published": "2026-12-04T02:13:48.000Z",
       "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "summary": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets .",
-      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-03T19:08:31.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -48,7 +48,18 @@
       "group": null,
       "published": "2026-12-03T20:04:53.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "summary": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets .",
+      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-03T19:08:31.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
@@ -59,18 +70,29 @@
       "group": null,
       "published": "2026-12-03T16:13:18.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "summary": "The \"buffers\" that have cushioned the global economy from geopolitical upheaval so far in 2026 are \"wearing thin,\" the OECD warned on Friday.",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-03T12:00:01.000Z",
+      "published": "2026-12-04T13:57:27.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "7 小時前"
+    },
+    {
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "summary": "The U.S. economy unexpectedly shed jobs in November, countering signs of labor market stability ahead of a Federal Reserve meeting where the central bank is widely expected to raise interest rates, though the unemployment rate edged lower.",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-04T15:52:20.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-04T06:03:37.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "The big November jobs report will be released Friday. Here's what to expect",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-03T21:28:10.000Z",
       "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "summary": "President Donald Trump said Thursday that he received a phone call from Federal Reserve Chairman Kevin Warsh days ahead of the central bank's next meeting.",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-03T22:50:01.000Z",
-      "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "summary": "The global economy is expected to add a net 89 million jobs by 2032, but the bigger challenge may be whether workers have the skills to fill them.",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-04T09:46:44.000Z",
-      "why": null,
-      "ago": "1 小時前"
+      "ago": "24 小時前"
     }
   ],
   "errors": [

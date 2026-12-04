@@ -1,21 +1,65 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-04T11:07:39.076Z",
-  "updatedLocal": "2026/12/4 19:07:39",
+  "updated": "2026-12-04T21:15:18.491Z",
+  "updatedLocal": "2026/12/5 05:15:18",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "5 questions companies should be asking about the EU’s new deforestation rules",
-      "summary": "The deadline for complying with the latest potentially game-changing European sustainability policy is the end of this month.",
-      "url": "https://trellis.net/article/eu-deforestation-regulation-december-2026-deadline/",
-      "source": "Trellis",
+      "title": "Are data centres derailing the energy transition?",
+      "summary": null,
+      "url": "https://www.edie.net/are-data-centres-derailing-the-energy-transition/",
+      "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-03T07:00:00.000Z",
+      "published": "2026-12-04T17:08:55.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Campaigners challenge Tesco store plans over Scope 3 emissions",
+      "summary": null,
+      "url": "https://www.edie.net/campaigners-challenge-tesco-store-plans-over-scope-3-emissions/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:33:06.000Z",
+      "why": null,
+      "ago": "7 小時前"
+    },
+    {
+      "title": "Amazon directs $13m to water projects in Texas",
+      "summary": null,
+      "url": "https://www.edie.net/amazon-directs-13m-to-water-projects-in-texas/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:10:56.000Z",
+      "why": null,
+      "ago": "7 小時前"
+    },
+    {
+      "title": "Government green lights 16 energy storage projects",
+      "summary": null,
+      "url": "https://www.edie.net/government-green-lights-16-energy-storage-projects/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:10:43.000Z",
+      "why": null,
+      "ago": "7 小時前"
+    },
+    {
+      "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
+      "summary": null,
+      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T13:18:05.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
@@ -26,95 +70,51 @@
       "group": null,
       "published": "2026-12-04T10:44:00.000Z",
       "why": null,
-      "ago": "24 分鐘前"
+      "ago": "11 小時前"
     },
     {
-      "title": "National Grid secures £3.2bn to accelerate UK electricity network upgrades",
+      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
       "summary": null,
-      "url": "https://www.edie.net/national-grid-secures-3-2bn-to-accelerate-uk-electricity-network-upgrades/",
+      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-03T18:25:09.000Z",
+      "published": "2026-12-04T08:30:45.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Will a narrower plastics treaty undermine its economic case?",
-      "summary": null,
-      "url": "https://www.edie.net/will-a-narrower-plastics-treaty-undermine-its-economic-case/",
-      "source": "edie",
-      "tag": "國際",
+      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA).",
+      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+      "source": "Carbon Brief",
+      "tag": "氣候",
       "group": null,
-      "published": "2026-12-03T17:38:44.000Z",
+      "published": "2026-12-04T15:13:18.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Mind the ‘purpose gap’: Is climate quitting on the rise for UK workers?",
-      "summary": null,
-      "url": "https://www.edie.net/mind-the-purpose-gap-is-climate-quitting-on-the-rise-for-uk-workers/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T15:29:29.000Z",
-      "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "EU EV sales surpassed petrol and diesel in 2026 as UK hits new monthly registration record",
-      "summary": null,
-      "url": "https://www.edie.net/eu-ev-sales-surpassed-petrol-and-diesel-in-2026-as-uk-hits-new-monthly-registration-record/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-03T11:13:51.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "6 小時前"
     },
     {
       "title": "潛力場址延至2027第一季完成 歷經11年發展 離岸風電發電破百億度",
-      "summary": "台灣離岸風電「潛力場址」歷經11年發展，已接近全面完成，僅剩台電二期風場尚未完工。政府2015年公告潛力場址範圍後，歷經三位總統、超過十年時間，台灣海峽現已矗立超過500座離岸風機，年發電量突破百億度。經濟部長龔明鑫昨（3）日表示，原訂今（2026）年底累計達5.3GW的政策目標，預計2027年第一季才能達成。",
+      "summary": null,
       "url": "https://www.e-info.org.tw/node/244154",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
       "published": "2026-12-04T03:25:19.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "汆燙煮湯都好吃 那些以動物為名的野菜",
-      "summary": "喜歡爬山踏青的人，除了遊覽沿途風景，另一件最期待的事情，往往是爬完山的那一頓飯。肚子餓了，找個山間餐館坐下，來一頓野味大餐，便已非常令人滿足。許多人以為過貓是龍鬚菜的別稱，但其實並不是，雖然外型相像，但過貓吃起來口感黏滑，味道上有點微澀。",
+      "summary": null,
       "url": "https://e-info.org.tw/node/244143",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
       "published": "2026-12-04T05:37:32.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "不賣咖啡的堅持 韓國Hansalim以產消共治支持本土農業",
-      "summary": "近來全球氣候變遷加劇，各國糧食生產隱患備受關注。2026年主婦聯盟合作社組成韓國合作社生態系考察團，參訪韓國最大的消費合作社聯合社Hansalim。Hansalim「產消一體、共同決定」、支持本土農業、守護生產者的做法，非常值得我們借鑒。",
-      "url": "https://e-info.org.tw/node/244141",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-04T07:37:39.000Z",
-      "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "當河流也有權利：台南大地藝術季邀國際專家座談 探討自然權利的法律實踐",
-      "summary": "河流也能有自己的法律權利？這在國際上已不是新消息。2017年紐西蘭北島的旺格努伊河，成為全球第一條被正式賦予法律人格的河流。西班牙的馬爾梅諾爾潟湖在2022年成為歐洲第一個取得法律人格的生態系統。2026年10月，台南Mattauw大地藝術季推出系列活動，以「自然權利」（Rights of Nature）運動為核心，探討目前以人類為中心的環境法，所面臨的困境與展望。",
-      "url": "https://e-info.org.tw/node/244148",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-04T05:37:32.000Z",
-      "why": null,
-      "ago": "6 小時前"
+      "ago": "16 小時前"
     }
   ],
   "errors": []
