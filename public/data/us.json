@@ -1,21 +1,21 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-03T21:38:33.132Z",
-  "updatedLocal": "2026/12/4 05:38:33",
+  "updated": "2026-12-04T03:59:39.115Z",
+  "updatedLocal": "2026/12/4 11:59:39",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "summary": "Foundation Future Industries CEO Sankaet Pathak fired his co-founder Mike LeBlanc last week amid a dispute over a $4.6 million loan the company made to Pathak, according to people with direct knowledge of the matter.",
       "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T21:25:14.000Z",
+      "published": "2026-12-04T02:13:48.000Z",
       "why": null,
-      "ago": "13 分鐘前"
+      "ago": "2 小時前"
     },
     {
       "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-03T19:08:31.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-03T20:04:53.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
@@ -48,7 +48,7 @@
       "group": null,
       "published": "2026-12-03T16:13:18.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
@@ -59,7 +59,18 @@
       "group": null,
       "published": "2026-12-03T12:00:01.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "16 小時前"
+    },
+    {
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "summary": "A steady-as-she-goes labor market is expected to show much of the same for November, though the details beneath the surface of Friday's jobs report could tell a more important story.",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-03T21:28:10.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -68,53 +79,42 @@
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-03T21:13:49.000Z",
+      "published": "2026-12-03T22:50:01.000Z",
       "why": null,
-      "ago": "25 分鐘前"
+      "ago": "5 小時前"
     },
     {
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "summary": "The global economy is expected to add a net 89 million jobs by 2032, but the bigger challenge may be whether workers have the skills to fill them.",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-03T02:44:30.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T21:33:00.000Z",
+      "published": "2026-12-04T02:34:00.000Z",
       "why": null,
-      "ago": "6 分鐘前"
+      "ago": "1 小時前"
     },
     {
-      "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T21:29:00.000Z",
+      "published": "2026-12-04T01:45:00.000Z",
       "why": null,
-      "ago": "10 分鐘前"
+      "ago": "2 小時前"
     },
     {
-      "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-03T21:26:00.000Z",
+      "published": "2026-12-04T01:30:00.000Z",
       "why": null,
-      "ago": "13 分鐘前"
+      "ago": "2 小時前"
     }
   ],
   "errors": [
