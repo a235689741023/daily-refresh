@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-05T03:42:15.426Z",
-  "updatedLocal": "2026/12/5 11:42:15",
+  "updated": "2026-12-05T11:37:57.532Z",
+  "updatedLocal": "2026/12/5 19:37:57",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-04T22:38:42.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Are data centres derailing the energy transition?",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-04T17:08:55.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Campaigners challenge Tesco store plans over Scope 3 emissions",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-04T14:33:06.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Amazon directs $13m to water projects in Texas",
@@ -48,7 +48,7 @@
       "group": null,
       "published": "2026-12-04T14:10:56.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Government green lights 16 energy storage projects",
@@ -59,7 +59,7 @@
       "group": null,
       "published": "2026-12-04T14:10:43.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
@@ -70,29 +70,7 @@
       "group": null,
       "published": "2026-12-04T13:18:05.000Z",
       "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
-      "summary": null,
-      "url": "https://www.edie.net/sustainability-uncovered-episode-52-circular-thinking-from-factory-floor-to-the-nutcracker/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T10:44:00.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
-      "summary": null,
-      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T08:30:45.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
@@ -103,18 +81,40 @@
       "group": null,
       "published": "2026-12-04T15:13:18.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "20 小時前"
     },
     {
-      "title": "Global Reporting Initiative calls for ‘seamless’ global sustainability reporting system",
-      "summary": "A business news platform with a sustainable focus. Featuring the latest sustainability news and ESG insight, viewed through a business lens.",
-      "url": "https://sustainabilityonline.net/news/global-reporting-initiative-calls-for-seamless-global-sustainability-reporting-system/",
-      "source": "Sustainability Online",
+      "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
+      "summary": null,
+      "url": "https://www.edie.net/sustainability-uncovered-episode-52-circular-thinking-from-factory-floor-to-the-nutcracker/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T10:44:00.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "IFS Horizon: Scaling Industrial AI Sustainability Reporting - Trending Now Sustainable Construction",
+      "summary": "IFS Horizon joins Industrial Sustainability Suite to boost CSRD reporting, data traceability, emissions management and governance for global industries Sustainability reporting is becoming a legal requirement in more and more jurisdictions, with the EU's Corporate Sustainability Reporting Directive (CSRD) and the International Sustainability Standards Board (ISSB) standards among the most prominent.",
+      "url": "https://www.sustainableconstruction-now.com/article/566986/ifs-horizon-scaling-industrial-ai-sustainability-reporting",
+      "source": "國際法規",
       "tag": "法規",
       "group": null,
-      "published": "2026-12-04T07:58:56.000Z",
+      "published": "2026-12-04T09:34:43.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
+      "summary": null,
+      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T08:30:45.000Z",
+      "why": null,
+      "ago": "昨日"
     }
   ],
   "errors": []
