@@ -1,22 +1,11 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-04T21:15:18.491Z",
-  "updatedLocal": "2026/12/5 05:15:18",
+  "updated": "2026-12-05T03:42:15.426Z",
+  "updatedLocal": "2026/12/5 11:42:15",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "Beyond Cell Values: Exploring Raster Cell Properties",
-      "summary": "Raster analysis often focuses on cell values, but sometimes we need information about the cells themselves!",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/beyond-cell-values-exploring-raster-cell-properties",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-03T21:16:58.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
     {
       "title": "Gain better visibility into joint use with Electric Joint Use Permitting and Mapillary",
       "summary": "ArcGIS Solutions helps you make the most of your GIS by providing purpose-driven, industry-specific configurations of ArcGIS.",
@@ -26,18 +15,29 @@
       "group": "gis",
       "published": "2026-12-04T17:40:23.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Beyond Cell Values: Exploring Raster Cell Properties",
+      "summary": "Raster analysis often focuses on cell values, but sometimes we need information about the cells themselves!",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/beyond-cell-values-exploring-raster-cell-properties",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-03T21:16:58.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
-      "summary": null,
+      "summary": "**New Delhi, India: 3/12/26** GeoSmart India 2026, India’s premier conference and technology expo for the space and geospatial ecosystem, will take place from **16–18 December 2026** at **Bharat Mandapam, New Delhi**.",
       "url": "https://geospatialworld.net/news/press-release/geosmart-india-2026-geospatial-knowledge-infrastructure-the-cornerstone-of-future-ready-india/",
       "source": "Geospatial World",
       "tag": "產業",
       "group": "gis",
       "published": "2026-12-04T10:24:25.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "NASA Releases High-Resolution 3D Datasets of California’s Terrain and Vegetation",
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-04T04:08:23.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "Measuring model capabilities for pacing the frontier",
@@ -59,18 +59,18 @@
       "group": "ai",
       "published": "2026-12-04T19:45:35.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "8 小時前"
     },
     {
-      "title": "Looking back on the 2026 midterms",
-      "summary": "More people used Claude during the 2026 US midterms than during any previous US election.",
-      "url": "https://www.anthropic.com/research/2026-midterms",
+      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
+      "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
+      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-04T03:04:46.000Z",
+      "published": "2026-12-04T22:09:26.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "6 小時前"
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -81,40 +81,40 @@
       "group": "ai",
       "published": "2026-12-04T16:00:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
-      "title": "Containing AI agents with honeytokens",
-      "summary": "As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important.",
-      "url": "https://www.anthropic.com/research/honeytokens",
+      "title": "Looking back on the 2026 midterms",
+      "summary": "More people used Claude during the 2026 US midterms than during any previous US election.",
+      "url": "https://www.anthropic.com/research/2026-midterms",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-03T16:09:11.000Z",
+      "published": "2026-12-04T03:04:46.000Z",
       "why": null,
       "ago": "昨日"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-03T18:00:00.000Z",
+      "published": "2026-12-04T00:00:00.000Z",
       "why": null,
       "ago": "昨日"
     },
     {
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "tag": "模型",
+      "title": "House to Examine AI Safety as States Move to Regulate Technology",
+      "summary": "House lawmakers will examine artificial intelligence policy at a Dec. 10 hearing as states move to regulate the technology amid the absence of comprehensive federal AI safety legislation.",
+      "url": "https://legis1.com/news/ai-agents-house-hearing-will-weigh-artificial",
+      "source": "Legis1",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-03T17:00:00.000Z",
+      "published": "2026-12-04T17:46:45.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "10 小時前"
     }
   ],
   "errors": []

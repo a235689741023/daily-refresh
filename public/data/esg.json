@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-04T21:15:18.491Z",
-  "updatedLocal": "2026/12/5 05:15:18",
+  "updated": "2026-12-05T03:42:15.426Z",
+  "updatedLocal": "2026/12/5 11:42:15",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Updated: Sustainability leadership moves",
+      "summary": "As corporate sustainability matures, some long-time leaders are leaving the profession, while others are tackling a broader set of responsibilities following reorganizations or layoffs.",
+      "url": "https://trellis.net/article/sustainability-leadership-moves/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T22:38:42.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
     {
       "title": "Are data centres derailing the energy transition?",
       "summary": null,
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-04T17:08:55.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Campaigners challenge Tesco store plans over Scope 3 emissions",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-04T14:33:06.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Amazon directs $13m to water projects in Texas",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-04T14:10:56.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Government green lights 16 energy storage projects",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-04T14:10:43.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-04T13:18:05.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
@@ -70,7 +81,7 @@
       "group": null,
       "published": "2026-12-04T10:44:00.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
@@ -81,7 +92,7 @@
       "group": null,
       "published": "2026-12-04T08:30:45.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
@@ -92,29 +103,18 @@
       "group": null,
       "published": "2026-12-04T15:13:18.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
-      "title": "潛力場址延至2027第一季完成 歷經11年發展 離岸風電發電破百億度",
-      "summary": null,
-      "url": "https://www.e-info.org.tw/node/244154",
-      "source": "環境資訊中心",
-      "tag": "台灣",
+      "title": "Global Reporting Initiative calls for ‘seamless’ global sustainability reporting system",
+      "summary": "A business news platform with a sustainable focus. Featuring the latest sustainability news and ESG insight, viewed through a business lens.",
+      "url": "https://sustainabilityonline.net/news/global-reporting-initiative-calls-for-seamless-global-sustainability-reporting-system/",
+      "source": "Sustainability Online",
+      "tag": "法規",
       "group": null,
-      "published": "2026-12-04T03:25:19.000Z",
+      "published": "2026-12-04T07:58:56.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "汆燙煮湯都好吃 那些以動物為名的野菜",
-      "summary": null,
-      "url": "https://e-info.org.tw/node/244143",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-04T05:37:32.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "20 小時前"
     }
   ],
   "errors": []

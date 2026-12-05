@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-04T21:15:18.491Z",
-  "updatedLocal": "2026/12/5 05:15:18",
+  "updated": "2026-12-05T03:42:15.426Z",
+  "updatedLocal": "2026/12/5 11:42:15",
   "digest": null,
   "watch": [],
   "items": [
@@ -13,9 +13,9 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-04T20:45:30.000Z",
+      "published": "2026-12-04T22:49:18.000Z",
       "why": null,
-      "ago": "30 分鐘前"
+      "ago": "5 小時前"
     },
     {
       "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-04T05:17:33.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
@@ -36,39 +36,6 @@
       "tag": "大盤",
       "group": null,
       "published": "2026-12-04T02:13:48.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "summary": "Gold futures jumped almost 3% to $3,785 an ounce on Thursday as bitcoin slid 13%, falling close to its lowest level since 2024.",
-      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-03T20:04:53.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "summary": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets .",
-      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-03T19:08:31.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "summary": "Two cryptocurrency companies that were major donors in the 2026 midterm elections collectively lent President Donald Trump's media company $450 million, helping it meet a nearly $900 million debt repayment deadline, according to a securities filing .",
-      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-03T16:13:18.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -81,7 +48,7 @@
       "group": null,
       "published": "2026-12-04T13:57:27.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -92,7 +59,7 @@
       "group": null,
       "published": "2026-12-04T15:52:20.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -103,18 +70,51 @@
       "group": null,
       "published": "2026-12-04T06:03:37.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "22 小時前"
     },
     {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "summary": "A steady-as-she-goes labor market is expected to show much of the same for November, though the details beneath the surface of Friday's jobs report could tell a more important story.",
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "summary": "President Donald Trump said Thursday that he received a phone call from Federal Reserve Chairman Kevin Warsh days ahead of the central bank's next meeting.",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-03T21:28:10.000Z",
+      "published": "2026-12-04T13:25:44.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "14 小時前"
+    },
+    {
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "summary": "The global economy is expected to add a net 89 million jobs by 2032, but the bigger challenge may be whether workers have the skills to fill them.",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-04T09:46:44.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
+      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-05T03:07:00.000Z",
+      "why": null,
+      "ago": "35 分鐘前"
+    },
+    {
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-05T02:02:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
     }
   ],
   "errors": [
