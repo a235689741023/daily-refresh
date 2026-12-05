@@ -1,25 +1,14 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-05T11:37:57.532Z",
-  "updatedLocal": "2026/12/5 19:37:57",
+  "updated": "2026-12-05T20:58:47.320Z",
+  "updatedLocal": "2026/12/6 04:58:47",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Gain better visibility into joint use with Electric Joint Use Permitting and Mapillary",
-      "summary": "ArcGIS Solutions helps you make the most of your GIS by providing purpose-driven, industry-specific configurations of ArcGIS.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-solutions/electric-gas/extend-electric-joint-use-permitting-with-mapillary",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-04T17:40:23.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
       "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
-      "summary": "**New Delhi, India: 3/12/26** GeoSmart India 2026, India’s premier conference and technology expo for the space and geospatial ecosystem, will take place from **16–18 December 2026** at **Bharat Mandapam, New Delhi**.",
+      "summary": null,
       "url": "https://geospatialworld.net/news/press-release/geosmart-india-2026-geospatial-knowledge-infrastructure-the-cornerstone-of-future-ready-india/",
       "source": "Geospatial World",
       "tag": "產業",
@@ -30,7 +19,7 @@
     },
     {
       "title": "Deploy and Scale Indoor Positioning More Easily: What's New in Q4 2026",
-      "summary": "Indoor positioning in ArcGIS brings the blue dot to your indoor maps, allowing you to locate yourself and others inside a building in real time.",
+      "summary": null,
       "url": "https://www.esri.com/arcgis-blog/products/arcgis/indoor-gis/deploy-and-scale-indoor-positioning-more-easily-whats-new-in-q4-2026",
       "source": "Esri",
       "tag": "平台",
@@ -40,26 +29,59 @@
       "ago": "3 天前"
     },
     {
-      "title": "NASA Releases High-Resolution 3D Datasets of California’s Terrain and Vegetation",
-      "summary": "As part of NASA’s Wildfire, Ecosystem Resilience, and Risk Assessment (WERK) initiative, almost 8 terabytes of geospatial data covering the state of California were released.",
-      "url": "https://www.geographyrealm.com/california-gis-data-nasa/",
-      "source": "GIS Lounge",
-      "tag": "應用",
+      "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
+      "summary": null,
+      "url": "https://www.esri.com/arcgis-blog/products/developers/announcements/whats-new-in-arcgis-maps-sdks-for-native-apps-300-2",
+      "source": "Esri",
+      "tag": "平台",
       "group": "gis",
-      "published": "2026-12-04T04:08:23.000Z",
+      "published": "2026-12-02T15:40:54.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "3 天前"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5.",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
+      "summary": null,
+      "url": "https://www.esri.com/arcgis-blog/products/unity/announcements/announcing-arcgis-maps-sdk-2-5-for-unity",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-02T15:40:54.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "Bring Your Gaussian Splats into ArcGIS",
+      "summary": null,
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/3d-gis/bring-your-gaussian-splats-into-arcgis",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-01T21:21:58.000Z",
+      "why": null,
+      "ago": "4 天前"
+    },
+    {
+      "title": "Share location beyond cellular coverage with ArcGIS Field Maps",
+      "summary": null,
+      "url": "https://www.esri.com/arcgis-blog/products/field-mobility/field-mobility/share-location-beyond-cellular-coverage-with-arcgis-field-maps",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-01T08:00:00.000Z",
+      "why": null,
+      "ago": "5 天前"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-04T19:45:35.000Z",
+      "published": "2026-12-05T17:26:01.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "4 小時前"
     },
     {
       "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
@@ -70,7 +92,29 @@
       "group": "ai",
       "published": "2026-12-04T22:09:26.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-05T09:00:00.000Z",
+      "why": null,
+      "ago": "12 小時前"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-04T19:45:35.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -81,29 +125,7 @@
       "group": "ai",
       "published": "2026-12-04T16:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "House to Examine AI Safety as States Move to Regulate Technology",
-      "summary": "House lawmakers will examine artificial intelligence policy at a Dec. 10 hearing as states move to regulate the technology amid the absence of comprehensive federal AI safety legislation.",
-      "url": "https://legis1.com/news/ai-agents-house-hearing-will-weigh-artificial",
-      "source": "Legis1",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-04T17:46:45.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-      "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "source": "The Guardian",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-04T16:52:00.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
@@ -114,7 +136,7 @@
       "group": "ai",
       "published": "2026-12-04T22:52:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
     }
   ],
   "errors": []

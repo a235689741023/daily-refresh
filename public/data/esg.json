@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-05T11:37:57.532Z",
-  "updatedLocal": "2026/12/5 19:37:57",
+  "updated": "2026-12-05T20:58:47.320Z",
+  "updatedLocal": "2026/12/6 04:58:47",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-04T22:38:42.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Are data centres derailing the energy transition?",
@@ -26,51 +26,7 @@
       "group": null,
       "published": "2026-12-04T17:08:55.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Campaigners challenge Tesco store plans over Scope 3 emissions",
-      "summary": null,
-      "url": "https://www.edie.net/campaigners-challenge-tesco-store-plans-over-scope-3-emissions/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T14:33:06.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Amazon directs $13m to water projects in Texas",
-      "summary": null,
-      "url": "https://www.edie.net/amazon-directs-13m-to-water-projects-in-texas/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T14:10:56.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Government green lights 16 energy storage projects",
-      "summary": null,
-      "url": "https://www.edie.net/government-green-lights-16-energy-storage-projects/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T14:10:43.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
-      "summary": null,
-      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T13:18:05.000Z",
-      "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
     },
     {
       "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
@@ -81,40 +37,40 @@
       "group": null,
       "published": "2026-12-04T15:13:18.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
+      "title": "自由開講》讓校園成為台灣淨零轉型的試驗場",
+      "summary": "環境部、教育部與經濟部10月7日共同舉辦大學永續長研討會，全國133所大專校院參與，討論永續治理、校園太陽光電及氣候調適。環境部希望大學比照公部門永續長制度，由校級主管統籌碳盤查、節能、綠色採購、綠生活與太陽光電；教育部則希望把淨零理念進一步納入校務、教學與研究。",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5657710",
+      "source": "自由評論網",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-05T01:30:00.000Z",
+      "why": null,
+      "ago": "19 小時前"
+    },
+    {
+      "title": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
+      "summary": "熱烈掌聲歡迎總統賴清德，出席台灣連鎖加盟促進協會會員大會，慶祝協會成立30週年並頒獎致意。賴總統致詞時指出，自己對連鎖加盟產業的重視程度不亞於科技業，目前全台有近2880家連鎖總部、超過11萬家門市，遍及食衣住行育樂，並串聯冷鏈物流與數位行銷，支撐內需市場。",
+      "url": "https://news.pts.org.tw/article/838735",
+      "source": "公視新聞",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-05T03:14:43.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
+      "title": "觀光署推動產業轉型升級觀光人才培育接軌國際- 生活新聞",
       "summary": null,
-      "url": "https://www.edie.net/sustainability-uncovered-episode-52-circular-thinking-from-factory-floor-to-the-nutcracker/",
-      "source": "edie",
-      "tag": "國際",
+      "url": "https://news.pchome.com.tw/living/idn/20261205/index-79648251807061224009.html",
+      "source": "PChome Online 新聞",
+      "tag": "人才",
       "group": null,
-      "published": "2026-12-04T10:44:00.000Z",
+      "published": "2026-12-05T15:00:00.000Z",
       "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "IFS Horizon: Scaling Industrial AI Sustainability Reporting - Trending Now Sustainable Construction",
-      "summary": "IFS Horizon joins Industrial Sustainability Suite to boost CSRD reporting, data traceability, emissions management and governance for global industries Sustainability reporting is becoming a legal requirement in more and more jurisdictions, with the EU's Corporate Sustainability Reporting Directive (CSRD) and the International Sustainability Standards Board (ISSB) standards among the most prominent.",
-      "url": "https://www.sustainableconstruction-now.com/article/566986/ifs-horizon-scaling-industrial-ai-sustainability-reporting",
-      "source": "國際法規",
-      "tag": "法規",
-      "group": null,
-      "published": "2026-12-04T09:34:43.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
-      "summary": null,
-      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T08:30:45.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "6 小時前"
     }
   ],
   "errors": []
