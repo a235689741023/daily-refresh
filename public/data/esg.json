@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-06T11:32:37.386Z",
-  "updatedLocal": "2026/12/6 19:32:37",
+  "updated": "2026-12-06T20:59:12.825Z",
+  "updatedLocal": "2026/12/7 04:59:12",
   "digest": null,
   "watch": [],
   "items": [
@@ -27,17 +27,6 @@
       "published": "2026-12-04T17:08:55.000Z",
       "why": null,
       "ago": "2 天前"
-    },
-    {
-      "title": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
-      "summary": "熱烈掌聲歡迎總統賴清德，出席台灣連鎖加盟促進協會會員大會，慶祝協會成立30週年並頒獎致意。賴總統致詞時指出，自己對連鎖加盟產業的重視程度不亞於科技業，目前全台有近2880家連鎖總部、超過11萬家門市，遍及食衣住行育樂，並串聯冷鏈物流與數位行銷，支撐內需市場。",
-      "url": "https://news.pts.org.tw/article/838735",
-      "source": "公視新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-05T03:14:43.000Z",
-      "why": null,
-      "ago": "昨日"
     },
     {
       "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
@@ -84,17 +73,6 @@
       "ago": "2 天前"
     },
     {
-      "title": "自由開講》讓校園成為台灣淨零轉型的試驗場",
-      "summary": "環境部、教育部與經濟部10月7日共同舉辦大學永續長研討會，全國133所大專校院參與，討論永續治理、校園太陽光電及氣候調適。環境部希望大學比照公部門永續長制度，由校級主管統籌碳盤查、節能、綠色採購、綠生活與太陽光電；教育部則希望把淨零理念進一步納入校務、教學與研究。",
-      "url": "https://talk.ltn.com.tw/article/breakingnews/5657710",
-      "source": "自由評論網",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-05T01:30:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
       "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
       "summary": null,
       "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
@@ -104,6 +82,28 @@
       "published": "2026-12-04T13:18:05.000Z",
       "why": null,
       "ago": "2 天前"
+    },
+    {
+      "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
+      "summary": null,
+      "url": "https://www.edie.net/sustainability-uncovered-episode-52-circular-thinking-from-factory-floor-to-the-nutcracker/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T10:44:00.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
+      "summary": null,
+      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T08:30:45.000Z",
+      "why": null,
+      "ago": "3 天前"
     },
     {
       "title": "Apple Sustainability Tracker (2021–2026): Progress Toward 2030 Carbon Neutrality",
@@ -117,5 +117,36 @@
       "ago": "2 天前"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "CSRone",
+      "url": "https://news.google.com/rss/search?q=site%3Acsrone.com&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "國際法規",
+      "url": "https://news.google.com/rss/search?q=CSRD%20OR%20CBAM%20OR%20%22IFRS%20S2%22%20OR%20ISSB%20sustainability%20disclosure&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "台灣永續政策",
+      "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E8%B2%BB%20OR%20%E7%A2%B3%E4%BA%A4%E6%98%93%20OR%20%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%20OR%20%E6%B7%A8%E9%9B%B6%20%E5%8F%B0%E7%81%A3&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "環境資訊中心",
+      "url": "https://news.google.com/rss/search?q=site%3Ae-info.org.tw&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "ESG Today",
+      "url": "https://news.google.com/rss/search?q=site%3Aesgtoday.com&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "永續人才",
+      "url": "https://news.google.com/rss/search?q=%E6%B0%B8%E7%BA%8C%20%E4%BA%BA%E6%89%8D%20OR%20%E8%81%B7%E7%BC%BA%20OR%20ESG%20%E4%BA%BA%E5%8A%9B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "message": "HTTP 503 Service Unavailable"
+    }
+  ]
 }

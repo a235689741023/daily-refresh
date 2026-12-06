@@ -1,14 +1,14 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-06T11:32:37.386Z",
-  "updatedLocal": "2026/12/6 19:32:37",
+  "updated": "2026-12-06T20:59:12.825Z",
+  "updatedLocal": "2026/12/7 04:59:12",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
-      "summary": "**New Delhi, India: 3/12/26** GeoSmart India 2026, India’s premier conference and technology expo for the space and geospatial ecosystem, will take place from **16–18 December 2026** at **Bharat Mandapam, New Delhi**.",
+      "summary": null,
       "url": "https://geospatialworld.net/news/press-release/geosmart-india-2026-geospatial-knowledge-infrastructure-the-cornerstone-of-future-ready-india/",
       "source": "Geospatial World",
       "tag": "產業",
@@ -26,62 +26,18 @@
       "group": "gis",
       "published": "2026-12-04T04:08:23.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
-      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites",
-      "summary": "NVIDIA has announced GeoNeMo, a new open toolkit that helps developers build geospatial foundation models and agents to speed up satellite data analysis across ground and orbital environments.",
-      "url": "https://www.gim-international.com/news/esri-and-nvidia-bring-geospatial-reasoning-to-eo-satellites",
-      "source": "GIM International",
-      "tag": "研究",
+      "title": "Unstable Ground at Midpen Open Space’s Bear Creek Stables: Landslides, Fire Hazards, and Unfinished Safety Repairs",
+      "summary": "Midpen Open Space’s own plan says most of the buildings at its dilapidated Bear Creek Stables in Los Gatos don’t meet code and need extensive upgrades for safety.",
+      "url": "https://www.geographyrealm.com/unstable-ground-bear-creek/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-02T09:56:38.000Z",
+      "published": "2026-11-30T05:23:56.000Z",
       "why": null,
-      "ago": "4 天前"
-    },
-    {
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "source": "NVIDIA Blog",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-01T21:27:53.000Z",
-      "why": null,
-      "ago": "5 天前"
-    },
-    {
-      "title": "The GeoAI Leaderboard May Be Measuring the Wrong Thing",
-      "summary": "Geospatial foundation models are often presented as a simple progression: more pretraining data, more parameters and a better benchmark score should produce a more capable mapping system.",
-      "url": "https://geoawesome.com/geoai-foundation-model-benchmark-compute-cost/",
-      "source": "Geoawesome",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-01T14:14:37.000Z",
-      "why": null,
-      "ago": "5 天前"
-    },
-    {
-      "title": "NVIDIA unveils GeoNeMo open toolkit for geospatial AI workflows",
-      "summary": "NVIDIA has introduced GeoNeMo , an open toolkit for developers building geospatial foundation models and AI agents.",
-      "url": "https://www.a90skid.com/nvidia-unveils-geonemo-open-toolkit-for-geospatial-ai-workflows/",
-      "source": "A 90s Kid",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-02T05:55:36.000Z",
-      "why": null,
-      "ago": "4 天前"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-05T17:26:01.000Z",
-      "why": null,
-      "ago": "18 小時前"
+      "ago": "7 天前"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -95,27 +51,70 @@
       "ago": "昨日"
     },
     {
-      "title": "AI Safety Can’t Wait for Washington and Beijing to Get Along",
-      "summary": "In September, following the publication of Anthropic CEO Dario Amodei’s essay calling for a pause on frontier artificial intelligence development, the heads of some of the world’s most valuable companies agreed that their own progress must be slowed for the good of humanity.",
-      "url": "https://www.almendron.com/tribuna/ai-safety-cant-wait-for-washington-and-beijing-to-get-along/",
-      "source": "Asociación Almendrón",
-      "tag": "政策",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-06T05:10:47.000Z",
+      "published": "2026-12-04T16:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "2 天前"
     },
     {
-      "title": "Anthropic Investor Warns: AI Extinction Risk Within Years",
-      "summary": "Anthropic Investor Warns: AI Extinction Risk Within Years Jaan Tallinn tells BBC human extinction looms if governments fail to regulate AI Jaan Tallinn, the billionaire co-founder of Skype and early investor in Anthropic , just issued one of the starkest warnings yet about artificial intelligence.",
-      "url": "https://www.techbuzz.ai/articles/anthropic-investor-warns-ai-extinction-risk-within-years",
-      "source": "The Tech Buzz",
-      "tag": "政策",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-05T07:30:51.000Z",
+      "published": "2026-12-04T00:00:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "3 天前"
+    },
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source": "NVIDIA Blog",
+      "tag": "基建",
+      "group": "ai",
+      "published": "2026-12-03T23:53:06.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "summary": "Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source": "NVIDIA Blog",
+      "tag": "基建",
+      "group": "ai",
+      "published": "2026-12-03T23:41:53.000Z",
+      "why": null,
+      "ago": "3 天前"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ArcGIS Blog",
+      "url": "https://news.google.com/rss/search?q=site%3Aesri.com%2Farcgis-blog&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "GIS × AI 研究",
+      "url": "https://news.google.com/rss/search?q=geospatial%20AI%20OR%20%22spatial%20AI%22%20OR%20%22remote%20sensing%22%20foundation%20model&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "Anthropic",
+      "url": "https://news.google.com/rss/search?q=site%3Aanthropic.com&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 503 Service Unavailable"
+    },
+    {
+      "source": "AI 政策",
+      "url": "https://news.google.com/rss/search?q=%22AI%20Act%22%20OR%20%22frontier%20AI%22%20OR%20%22AI%20safety%22%20OR%20%22export%20controls%22%20AI%20regulation&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 503 Service Unavailable"
+    }
+  ]
 }
