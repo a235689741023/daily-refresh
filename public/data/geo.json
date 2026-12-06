@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-06T03:21:02.616Z",
-  "updatedLocal": "2026/12/6 11:21:02",
+  "updated": "2026-12-06T11:32:37.386Z",
+  "updatedLocal": "2026/12/6 19:32:37",
   "digest": null,
   "watch": [],
   "items": [
@@ -18,59 +18,59 @@
       "ago": "2 天前"
     },
     {
-      "title": "Deploy and Scale Indoor Positioning More Easily: What's New in Q4 2026",
-      "summary": "Indoor positioning in ArcGIS brings the blue dot to your indoor maps, allowing you to locate yourself and others inside a building in real time.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis/indoor-gis/deploy-and-scale-indoor-positioning-more-easily-whats-new-in-q4-2026",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "NASA Releases High-Resolution 3D Datasets of California’s Terrain and Vegetation",
+      "summary": "As part of NASA’s Wildfire, Ecosystem Resilience, and Risk Assessment (WERK) initiative, almost 8 terabytes of geospatial data covering the state of California were released.",
+      "url": "https://www.geographyrealm.com/california-gis-data-nasa/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-02T19:57:16.000Z",
+      "published": "2026-12-04T04:08:23.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "2 天前"
     },
     {
-      "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
-      "summary": "ArcGIS Maps SDKs for Native Apps 300.2 continue to build on the key technical advances of the 300.",
-      "url": "https://www.esri.com/arcgis-blog/products/developers/announcements/whats-new-in-arcgis-maps-sdks-for-native-apps-300-2",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites",
+      "summary": "NVIDIA has announced GeoNeMo, a new open toolkit that helps developers build geospatial foundation models and agents to speed up satellite data analysis across ground and orbital environments.",
+      "url": "https://www.gim-international.com/news/esri-and-nvidia-bring-geospatial-reasoning-to-eo-satellites",
+      "source": "GIM International",
+      "tag": "研究",
       "group": "gis",
-      "published": "2026-12-02T15:40:54.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
-      "summary": "ArcGIS Maps SDK for Unity 2.5 brings Gaussian splat layers to Android and iOS, along with visual and performance enhancements for Gaussian splats across mobile and desktop platforms.",
-      "url": "https://www.esri.com/arcgis-blog/products/unity/announcements/announcing-arcgis-maps-sdk-2-5-for-unity",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-02T15:40:54.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "Bring Your Gaussian Splats into ArcGIS",
-      "summary": "Gaussian splatting has quickly become one of the most exciting ways to capture reality.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/3d-gis/bring-your-gaussian-splats-into-arcgis",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-01T21:21:58.000Z",
+      "published": "2026-12-02T09:56:38.000Z",
       "why": null,
       "ago": "4 天前"
     },
     {
-      "title": "Share location beyond cellular coverage with ArcGIS Field Maps",
-      "summary": "Field teams often work beyond the reach of reliable cellular networks.",
-      "url": "https://www.esri.com/arcgis-blog/products/field-mobility/field-mobility/share-location-beyond-cellular-coverage-with-arcgis-field-maps",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source": "NVIDIA Blog",
+      "tag": "研究",
       "group": "gis",
-      "published": "2026-12-01T08:00:00.000Z",
+      "published": "2026-12-01T21:27:53.000Z",
       "why": null,
       "ago": "5 天前"
+    },
+    {
+      "title": "The GeoAI Leaderboard May Be Measuring the Wrong Thing",
+      "summary": "Geospatial foundation models are often presented as a simple progression: more pretraining data, more parameters and a better benchmark score should produce a more capable mapping system.",
+      "url": "https://geoawesome.com/geoai-foundation-model-benchmark-compute-cost/",
+      "source": "Geoawesome",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-01T14:14:37.000Z",
+      "why": null,
+      "ago": "5 天前"
+    },
+    {
+      "title": "NVIDIA unveils GeoNeMo open toolkit for geospatial AI workflows",
+      "summary": "NVIDIA has introduced GeoNeMo , an open toolkit for developers building geospatial foundation models and AI agents.",
+      "url": "https://www.a90skid.com/nvidia-unveils-geonemo-open-toolkit-for-geospatial-ai-workflows/",
+      "source": "A 90s Kid",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T05:55:36.000Z",
+      "why": null,
+      "ago": "4 天前"
     },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -81,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-05T17:26:01.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -92,18 +92,18 @@
       "group": "ai",
       "published": "2026-12-05T09:00:00.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
-      "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
-      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
-      "source": "Anthropic",
-      "tag": "模型",
+      "title": "AI Safety Can’t Wait for Washington and Beijing to Get Along",
+      "summary": "In September, following the publication of Anthropic CEO Dario Amodei’s essay calling for a pause on frontier artificial intelligence development, the heads of some of the world’s most valuable companies agreed that their own progress must be slowed for the good of humanity.",
+      "url": "https://www.almendron.com/tribuna/ai-safety-cant-wait-for-washington-and-beijing-to-get-along/",
+      "source": "Asociación Almendrón",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-04T22:09:26.000Z",
+      "published": "2026-12-06T05:10:47.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "6 小時前"
     },
     {
       "title": "Anthropic Investor Warns: AI Extinction Risk Within Years",
@@ -113,17 +113,6 @@
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-05T07:30:51.000Z",
-      "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
-      "summary": "A bipartisan trio of House lawmakers released draft legislation this week that proposes implementing safety requirements on frontier artificial intelligence firms.",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
-      "source": "Nextgov/FCW",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-04T22:52:00.000Z",
       "why": null,
       "ago": "昨日"
     }

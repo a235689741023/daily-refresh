@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-06T03:21:02.616Z",
-  "updatedLocal": "2026/12/6 11:21:02",
+  "updated": "2026-12-06T11:32:37.386Z",
+  "updatedLocal": "2026/12/6 19:32:37",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,18 @@
       "group": null,
       "published": "2026-12-04T22:38:42.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
+    },
+    {
+      "title": "Are data centres derailing the energy transition?",
+      "summary": null,
+      "url": "https://www.edie.net/are-data-centres-derailing-the-energy-transition/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T17:08:55.000Z",
+      "why": null,
+      "ago": "2 天前"
     },
     {
       "title": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
@@ -29,6 +40,50 @@
       "ago": "昨日"
     },
     {
+      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA).",
+      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+      "source": "Carbon Brief",
+      "tag": "氣候",
+      "group": null,
+      "published": "2026-12-04T15:13:18.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Campaigners challenge Tesco store plans over Scope 3 emissions",
+      "summary": null,
+      "url": "https://www.edie.net/campaigners-challenge-tesco-store-plans-over-scope-3-emissions/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:33:06.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Amazon directs $13m to water projects in Texas",
+      "summary": null,
+      "url": "https://www.edie.net/amazon-directs-13m-to-water-projects-in-texas/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:10:56.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Government green lights 16 energy storage projects",
+      "summary": null,
+      "url": "https://www.edie.net/government-green-lights-16-energy-storage-projects/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:10:43.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
       "title": "自由開講》讓校園成為台灣淨零轉型的試驗場",
       "summary": "環境部、教育部與經濟部10月7日共同舉辦大學永續長研討會，全國133所大專校院參與，討論永續治理、校園太陽光電及氣候調適。環境部希望大學比照公部門永續長制度，由校級主管統籌碳盤查、節能、綠色採購、綠生活與太陽光電；教育部則希望把淨零理念進一步納入校務、教學與研究。",
       "url": "https://talk.ltn.com.tw/article/breakingnews/5657710",
@@ -40,15 +95,26 @@
       "ago": "昨日"
     },
     {
-      "title": "觀光署推動產業轉型升級觀光人才培育接軌國際- 生活新聞",
+      "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
       "summary": null,
-      "url": "https://news.pchome.com.tw/living/idn/20261205/index-79648251807061224009.html",
-      "source": "PChome Online 新聞",
-      "tag": "人才",
+      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+      "source": "edie",
+      "tag": "國際",
       "group": null,
-      "published": "2026-12-05T15:00:21.000Z",
+      "published": "2026-12-04T13:18:05.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "2 天前"
+    },
+    {
+      "title": "Apple Sustainability Tracker (2021–2026): Progress Toward 2030 Carbon Neutrality",
+      "summary": "Editor’s note: The Apple Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map Apple’s progress toward its 2030 carbon neutrality goal since 2021.",
+      "url": "https://esgnews.com/apple-sustainability-tracker/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-04T14:22:27.000Z",
+      "why": null,
+      "ago": "2 天前"
     }
   ],
   "errors": []
