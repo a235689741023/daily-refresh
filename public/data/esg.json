@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-05T20:58:47.320Z",
-  "updatedLocal": "2026/12/6 04:58:47",
+  "updated": "2026-12-06T03:21:02.616Z",
+  "updatedLocal": "2026/12/6 11:21:02",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,27 +15,16 @@
       "group": null,
       "published": "2026-12-04T22:38:42.000Z",
       "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Are data centres derailing the energy transition?",
-      "summary": null,
-      "url": "https://www.edie.net/are-data-centres-derailing-the-energy-transition/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T17:08:55.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA).",
-      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-      "source": "Carbon Brief",
-      "tag": "氣候",
+      "title": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
+      "summary": "熱烈掌聲歡迎總統賴清德，出席台灣連鎖加盟促進協會會員大會，慶祝協會成立30週年並頒獎致意。賴總統致詞時指出，自己對連鎖加盟產業的重視程度不亞於科技業，目前全台有近2880家連鎖總部、超過11萬家門市，遍及食衣住行育樂，並串聯冷鏈物流與數位行銷，支撐內需市場。",
+      "url": "https://news.pts.org.tw/article/838735",
+      "source": "公視新聞",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-04T15:13:18.000Z",
+      "published": "2026-12-05T03:14:43.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -48,18 +37,7 @@
       "group": null,
       "published": "2026-12-05T01:30:00.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "助中小微企業數位與淨零轉型 政府每年將挹注250億",
-      "summary": "熱烈掌聲歡迎總統賴清德，出席台灣連鎖加盟促進協會會員大會，慶祝協會成立30週年並頒獎致意。賴總統致詞時指出，自己對連鎖加盟產業的重視程度不亞於科技業，目前全台有近2880家連鎖總部、超過11萬家門市，遍及食衣住行育樂，並串聯冷鏈物流與數位行銷，支撐內需市場。",
-      "url": "https://news.pts.org.tw/article/838735",
-      "source": "公視新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-05T03:14:43.000Z",
-      "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     },
     {
       "title": "觀光署推動產業轉型升級觀光人才培育接軌國際- 生活新聞",
@@ -68,9 +46,9 @@
       "source": "PChome Online 新聞",
       "tag": "人才",
       "group": null,
-      "published": "2026-12-05T15:00:00.000Z",
+      "published": "2026-12-05T15:00:21.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     }
   ],
   "errors": []

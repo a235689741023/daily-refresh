@@ -1,25 +1,25 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-05T20:58:47.320Z",
-  "updatedLocal": "2026/12/6 04:58:47",
+  "updated": "2026-12-06T03:21:02.616Z",
+  "updatedLocal": "2026/12/6 11:21:02",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
-      "summary": null,
+      "summary": "**New Delhi, India: 3/12/26** GeoSmart India 2026, India’s premier conference and technology expo for the space and geospatial ecosystem, will take place from **16–18 December 2026** at **Bharat Mandapam, New Delhi**.",
       "url": "https://geospatialworld.net/news/press-release/geosmart-india-2026-geospatial-knowledge-infrastructure-the-cornerstone-of-future-ready-india/",
       "source": "Geospatial World",
       "tag": "產業",
       "group": "gis",
       "published": "2026-12-04T10:24:25.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Deploy and Scale Indoor Positioning More Easily: What's New in Q4 2026",
-      "summary": null,
+      "summary": "Indoor positioning in ArcGIS brings the blue dot to your indoor maps, allowing you to locate yourself and others inside a building in real time.",
       "url": "https://www.esri.com/arcgis-blog/products/arcgis/indoor-gis/deploy-and-scale-indoor-positioning-more-easily-whats-new-in-q4-2026",
       "source": "Esri",
       "tag": "平台",
@@ -30,7 +30,7 @@
     },
     {
       "title": "What's New in ArcGIS Maps SDKs for Native Apps 300.2",
-      "summary": null,
+      "summary": "ArcGIS Maps SDKs for Native Apps 300.2 continue to build on the key technical advances of the 300.",
       "url": "https://www.esri.com/arcgis-blog/products/developers/announcements/whats-new-in-arcgis-maps-sdks-for-native-apps-300-2",
       "source": "Esri",
       "tag": "平台",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Announcing ArcGIS Maps SDK 2.5 for Unity",
-      "summary": null,
+      "summary": "ArcGIS Maps SDK for Unity 2.5 brings Gaussian splat layers to Android and iOS, along with visual and performance enhancements for Gaussian splats across mobile and desktop platforms.",
       "url": "https://www.esri.com/arcgis-blog/products/unity/announcements/announcing-arcgis-maps-sdk-2-5-for-unity",
       "source": "Esri",
       "tag": "平台",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Bring Your Gaussian Splats into ArcGIS",
-      "summary": null,
+      "summary": "Gaussian splatting has quickly become one of the most exciting ways to capture reality.",
       "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/3d-gis/bring-your-gaussian-splats-into-arcgis",
       "source": "Esri",
       "tag": "平台",
@@ -63,7 +63,7 @@
     },
     {
       "title": "Share location beyond cellular coverage with ArcGIS Field Maps",
-      "summary": null,
+      "summary": "Field teams often work beyond the reach of reliable cellular networks.",
       "url": "https://www.esri.com/arcgis-blog/products/field-mobility/field-mobility/share-location-beyond-cellular-coverage-with-arcgis-field-maps",
       "source": "Esri",
       "tag": "平台",
@@ -81,18 +81,7 @@
       "group": "ai",
       "published": "2026-12-05T17:26:01.000Z",
       "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
-      "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
-      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-04T22:09:26.000Z",
-      "why": null,
-      "ago": "23 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -103,29 +92,29 @@
       "group": "ai",
       "published": "2026-12-05T09:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5.",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
+      "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
+      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-04T19:45:35.000Z",
+      "published": "2026-12-04T22:09:26.000Z",
       "why": null,
       "ago": "昨日"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "Anthropic Investor Warns: AI Extinction Risk Within Years",
+      "summary": "Anthropic Investor Warns: AI Extinction Risk Within Years Jaan Tallinn tells BBC human extinction looms if governments fail to regulate AI Jaan Tallinn, the billionaire co-founder of Skype and early investor in Anthropic , just issued one of the starkest warnings yet about artificial intelligence.",
+      "url": "https://www.techbuzz.ai/articles/anthropic-investor-warns-ai-extinction-risk-within-years",
+      "source": "The Tech Buzz",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-04T16:00:00.000Z",
+      "published": "2026-12-05T07:30:51.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "20 小時前"
     },
     {
       "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
@@ -136,7 +125,7 @@
       "group": "ai",
       "published": "2026-12-04T22:52:00.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []
