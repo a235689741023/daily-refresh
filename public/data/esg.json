@@ -1,32 +1,98 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-07T03:39:51.210Z",
-  "updatedLocal": "2026/12/7 11:39:51",
+  "updated": "2026-12-07T12:52:19.291Z",
+  "updatedLocal": "2026/12/7 20:52:19",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "嘉義東石村大冠鷲幼鳥疑遭電死、金門媽祖氣象站刷新12月高溫紀錄、超級聖嬰現象估持續至明年5月",
+      "title": "Making circularity work: Why data matters more than ever",
       "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YMlpkczAtQllfTVpCWW91bmVsSnk1a0tTeDdfWTBqU3RZX0h5Uko2anVsWTVMR1BHUGpUWGt5LTBieWx6a2pIYjZ4ZlNtZw?oc=5",
+      "url": "https://www.edie.net/making-circularity-work-why-data-matters-more-than-ever/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-07T09:50:43.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "阿里山山椒魚「守洞待蟲」 藏身坡壁孔洞伏擊獵物首記錄",
+      "summary": "山椒魚棲息於台灣高海拔山區，因嘴部線條呈現上揚曲線，被稱為「微笑天使」。台灣目前共有五種山椒魚，過去研究指出，牠們在陸域活動時，主要利用石塊、腐朽倒木等地表遮蔽物躲藏，而這些微棲地的選擇也與濕度等環境條件有關。「我們傳統做山椒魚調查，一天可能要努力翻起好幾百顆掩體，才會發現一隻山椒魚。」",
+      "url": "https://www.e-info.org.tw/node/244163",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-07T06:41:54.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "2035年每10度電有3度供半導體 台電增燃氣、擬推百萬噸級捕碳",
+      "summary": "AI發展帶來用電增長，台電總經理郭天合2日表示，2035年半導體用電將占全台三成，且用電需求集中，光是南科2031年用電負載就有4GW、將近全國一成。為穩定供電，台電10年內將在北中南新增25部、共約26GW燃氣機組。淨零趨勢下，台灣到2035年仍可能有290億度低碳電力缺口。",
+      "url": "https://e-info.org.tw/node/244169",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-07T07:46:56.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "學者籲2028年「刺網退出白海豚棲地」 設補償基金支持漁民轉型",
+      "summary": "台灣白海豚族群近20年間從100隻減至50隻，由學者組成的國際保育顧問團4日來台發布四大建議，呼籲政府最遲於2028年7月前，在白海豚棲地範圍內全面禁用刺網，並設立獨立的漁民補償基金。顧問團主席羅斯（Peter Ross）警告，若繼續使用刺網，白海豚可能在十年內消失。",
+      "url": "https://www.e-info.org.tw/node/244171",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-07T10:18:45.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "嘉義東石村大冠鷲幼鳥疑遭電死、金門媽祖氣象站刷新12月高溫紀錄、超級聖嬰現象估持續至明年5月",
+      "summary": "第31屆聯合國氣候變遷大會日前在土耳其落幕，會議提出了《安塔利亞AI宣言》，包括推動資料中心改用零碳或低碳電力、回收AI硬體，以及盤點並公開資通訊產業的能源使用及排放，還規劃要運用AI推動氣候行動。台灣作為全球AI供應鏈關鍵一環，環境部也指出，會以循環經濟為核心訂定國家目標，設立跨部會循環經濟加速器。",
+      "url": "https://www.e-info.org.tw/node/244168",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
       "published": "2026-12-07T02:51:06.000Z",
       "why": null,
-      "ago": "49 分鐘前"
+      "ago": "10 小時前"
     },
     {
       "title": "聲納噪音、爆炸與有毒污水 烏克蘭研究人員估黑海逾12萬隻鯨豚喪命",
-      "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ORy0ySnJZT3YxLTRaZThwOFU1OWYyWmg3S1FndVFaaFVORVZwT09BbV8wdjdWbzd2MTVoVnQ2UV9rWlZTVzBlRnVVai1Edw?oc=5",
+      "summary": "今年盛夏某天，絲莫琴可（Tetiana Smolchenko）帶著8歲的兒子在烏克蘭南部敖德薩（Odesa）市的海濱散步，未料撞見一隻消瘦腐爛的海豚，讓他們一陣作嘔。「我們現在對人類因戰爭死亡的消息已逐漸習慣了，但看到這些生物因戰爭死去，還是非常可怕，我們倆都哭了。」",
+      "url": "https://www.e-info.org.tw/node/244109",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
       "published": "2026-12-07T01:41:04.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "11 小時前"
+    },
+    {
+      "title": "崑大執行綠色生活創意設計 青年創新設計回應淨零課題 | 中華日報",
+      "summary": "您使用的瀏覽器版本較舊，已不再受支援。建議您更新瀏覽器版本，以獲得最佳使用體驗。由台灣Panasonic集團主辦、崑山科大執行的第十一屆「綠色生活創意設計大賽」在台中文化部文化資產園區舉行決賽，參賽作品涵蓋智慧低碳住宅、水資源循環及廢電池能源應用，展現青年運用專業知識解決環境與生活問題的創意。",
+      "url": "https://today.line.me/tw/v3/article/gzWE368",
+      "source": "LINE TODAY",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-07T06:27:20.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "第11屆Panasonic綠色生活創意設計決賽 青年以創新設計回應淨零課題 - 墨新聞-MORE News",
+      "summary": "由台灣Panasonic集團主辦、崑山科技大學執行的第11屆「綠色生活創意設計大賽」，12月4日在台中文化部文化資產園區舉行決賽暨頒獎典禮。本屆吸引65所大專院校及高中職學校、296支隊伍報名，競逐總額新台幣120萬元獎金。",
+      "url": "https://more-news.tw/787163/",
+      "source": "台灣永續政策",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-07T08:44:42.000Z",
+      "why": null,
+      "ago": "4 小時前"
     },
     {
       "title": "How I See It: The Money Showed Up. The Buyers Didn’t.",
@@ -37,18 +103,18 @@
       "group": null,
       "published": "2026-12-06T23:54:28.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "打造友善職場好環境 北分署攜手企業開創中高齡就業新局",
-      "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PR2hyeE1zX1ZDRzZxRHJrZWt6WmYzdktTY29XUWZkel9rX2hNbS1KZWhVQjdHRVZXdnVXVUhKdC1ZYXhNYi1uWmtHdWZTdkFGdXFaOVN3?oc=5",
+      "summary": "(中央社訊息服務20261207 10:48:19)隨著中高齡及高齡人口持續增加，如何整合跨世代的勞動力結構，已成為企業穩定人力、促進永續發展的重要課題。依據行政院主計總處統計，115年1至10月，我國45至64歲勞動力參與率平均達69.54%，65歲以上民眾勞動力參與率亦達10.90%，足見中高齡勞動力實為現今職場不可或缺的堅實主力。",
+      "url": "https://www.cna.com.tw/postwrite/chi/452189",
       "source": "中央社 CNA",
       "tag": "人才",
       "group": null,
       "published": "2026-12-07T02:47:36.000Z",
       "why": null,
-      "ago": "52 分鐘前"
+      "ago": "10 小時前"
     }
   ],
   "errors": []
