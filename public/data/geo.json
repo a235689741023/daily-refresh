@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-06T20:59:12.825Z",
-  "updatedLocal": "2026/12/7 04:59:12",
+  "updated": "2026-12-07T03:39:51.210Z",
+  "updatedLocal": "2026/12/7 11:39:51",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Beyond Cell Values: Exploring Raster Cell Properties",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEVtVFlZRThvQnVlMHhkNWFEN2VLQWFuWGg2WWkzNE14ejNQM2p1ZVN3MVJEX1ptUXV5OExiTU54R2pDRGU3WWF6TkNSanVZN0VzUlAyRnRPWVpfMFB2Z1dQQ3lFOWVyOU1qTDNrZWJPWnZkT294cGN6SW9ibjRUeDBsaTE2M0V1UXp2Qk1uY3gtc0ljTTlSSWtybENHZEtsVkpteGpPSlJ6dy1DaWtyV0dYQjhJQ0FZWWc?oc=5",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-03T21:16:58.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
     {
       "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
       "summary": null,
@@ -15,7 +26,29 @@
       "group": "gis",
       "published": "2026-12-04T10:24:25.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
+    },
+    {
+      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHJlbVAwNEFFazl5cGFndHNKRG5HZFFad20wSWZyemlpZlp3VWZjelBTdDdYQVlHVDhaaEYxTURPcmlTMDBRaDVscGpWbzJLN2prRTdVQzNxUUhvZFJJRzNVRHhZRWZqVFZLdjFrMjAxUjJad01DYkVEbFZ0bHpZUVFQbXpwMVRCRFRweEVWUk8wb1BQWmlJdjZUZ1ZCTTA?oc=5",
+      "source": "GIM International",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T09:56:38.000Z",
+      "why": null,
+      "ago": "5 天前"
+    },
+    {
+      "title": "NVIDIA unveils GeoNeMo open toolkit for geospatial AI workflows",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2ZzUTZIZUxHREFFVC1rMGRZemlNS2M1bGlQSFBGT1hVVmhRNVRPMEkwRVJGcU0xcnplRkgzLTdpUXJMSzQwN1ZTRXdqN0hSeDZYTFRtalg5WkwyZXBOaUZzcEkyZ19ibU15bTVpTndnbTBBMmF1dVo0V2NFQ19GVXZ0bXJROTM0UXZ2V0NtRDAzQQ?oc=5",
+      "source": "A 90s Kid",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-02T05:55:36.000Z",
+      "why": null,
+      "ago": "5 天前"
     },
     {
       "title": "NASA Releases High-Resolution 3D Datasets of California’s Terrain and Vegetation",
@@ -29,92 +62,49 @@
       "ago": "3 天前"
     },
     {
-      "title": "Unstable Ground at Midpen Open Space’s Bear Creek Stables: Landslides, Fire Hazards, and Unfinished Safety Repairs",
-      "summary": "Midpen Open Space’s own plan says most of the buildings at its dilapidated Bear Creek Stables in Los Gatos don’t meet code and need extensive upgrades for safety.",
-      "url": "https://www.geographyrealm.com/unstable-ground-bear-creek/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-11-30T05:23:56.000Z",
+      "title": "Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVVZd2NWSFdlb3BiVXBTNk1xQ2ZuSjUxZU1UVXdfbS0xN1ZiSmh6RXh1WEwzV1NiM3cwSENhX2hEWUhqc2FwZW9PajVHQU9Za2ZrTFR5WDRCZHZOUmtHR1Q2LTJ6WHB5ME1LOWpvbzR1UkZaeFRQZzhMdGg4SXJBWE1aZUxWVnd2V2s2M3M3Smltak0?oc=5",
+      "source": "Unite.AI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-06T17:36:03.000Z",
       "why": null,
-      "ago": "7 天前"
+      "ago": "10 小時前"
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "AI Safety Can’t Wait for Washington and Beijing to Get Along",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUgyTGhHNGo5V2pkZEdjUzVvVi1fdzN4SjlFeTRqbmpENExJREVtSDk4YzdVUXB5X1Z6OUJ4WHhRS2UxRGJvSmZ2LWFNOUZOdEl2Yk9PQ3hGM0RSXzdGNVlYQkpQd2ZSWHpzVjNWa3NocW1vS3Ria05ra214NnAxX1BOZmV2S2tlR3ZueHRqUVZacGdTNTRLaDJR?oc=5",
+      "source": "Asociación Almendrón",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-05T09:00:00.000Z",
+      "published": "2026-12-06T05:10:47.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "22 小時前"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "Will the UK pass a law to regulate AI? Not for now, says business secretary Jonathan Reynolds",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQk54S2tHOEJuaEpYODBrYXFCSFdpSENrLUVidmJSWUs3OU9sYU5qVXpWMDRNNjhfNWxxNVhtMWhBbDhUWXVZT3ZVR21sR25FOFo3c0xRRUgycU9ZUTNzdVU3ZHpZYy01aXlXckdLOUZaaVBJcHZERkNwVnVxX3JrcUJWR0tfbHBybWdXRFVWU01VOWNzWDRqVFdiODM5Wi1VSlF2YnV0OFkyTVJOYXh3emFMUzF6dTlW?oc=5",
+      "source": "Nacionale",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-04T16:00:00.000Z",
+      "published": "2026-12-06T19:51:30.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "8 小時前"
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "UK rejects tighter frontier AI model rules amid access concerns",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEU5LV9ydXBMcThhWjlLbUhjVFVtaTF2Y3h3eVpKUzcyVElOWUZXMERacHl3SDBYeGpEbksxdFRaVXJZWlRGbmtSYkU3R2pRYVNyeFJjX2wyVDluMmlZZ0FzS1NnWWlwcjVxY1Nvbkp2RkpiYmdIUk5QVnlfWkZocFRVSUNLQllTRUVR?oc=5",
+      "source": "Traders Union",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-04T00:00:00.000Z",
+      "published": "2026-12-06T15:09:33.000Z",
       "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "NVIDIA Blog",
-      "tag": "基建",
-      "group": "ai",
-      "published": "2026-12-03T23:53:06.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "summary": "Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "source": "NVIDIA Blog",
-      "tag": "基建",
-      "group": "ai",
-      "published": "2026-12-03T23:41:53.000Z",
-      "why": null,
-      "ago": "3 天前"
+      "ago": "13 小時前"
     }
   ],
-  "errors": [
-    {
-      "source": "ArcGIS Blog",
-      "url": "https://news.google.com/rss/search?q=site%3Aesri.com%2Farcgis-blog&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "GIS × AI 研究",
-      "url": "https://news.google.com/rss/search?q=geospatial%20AI%20OR%20%22spatial%20AI%22%20OR%20%22remote%20sensing%22%20foundation%20model&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "Anthropic",
-      "url": "https://news.google.com/rss/search?q=site%3Aanthropic.com&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "AI 政策",
-      "url": "https://news.google.com/rss/search?q=%22AI%20Act%22%20OR%20%22frontier%20AI%22%20OR%20%22AI%20safety%22%20OR%20%22export%20controls%22%20AI%20regulation&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 503 Service Unavailable"
-    }
-  ]
+  "errors": []
 }

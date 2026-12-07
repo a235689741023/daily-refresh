@@ -1,152 +1,55 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-06T20:59:12.825Z",
-  "updatedLocal": "2026/12/7 04:59:12",
+  "updated": "2026-12-07T03:39:51.210Z",
+  "updatedLocal": "2026/12/7 11:39:51",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Updated: Sustainability leadership moves",
-      "summary": "As corporate sustainability matures, some long-time leaders are leaving the profession, while others are tackling a broader set of responsibilities following reorganizations or layoffs.",
-      "url": "https://trellis.net/article/sustainability-leadership-moves/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T22:38:42.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Are data centres derailing the energy transition?",
+      "title": "嘉義東石村大冠鷲幼鳥疑遭電死、金門媽祖氣象站刷新12月高溫紀錄、超級聖嬰現象估持續至明年5月",
       "summary": null,
-      "url": "https://www.edie.net/are-data-centres-derailing-the-energy-transition/",
-      "source": "edie",
-      "tag": "國際",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YMlpkczAtQllfTVpCWW91bmVsSnk1a0tTeDdfWTBqU3RZX0h5Uko2anVsWTVMR1BHUGpUWGt5LTBieWx6a2pIYjZ4ZlNtZw?oc=5",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-04T17:08:55.000Z",
+      "published": "2026-12-07T02:51:06.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "49 分鐘前"
     },
     {
-      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-      "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA).",
-      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-      "source": "Carbon Brief",
-      "tag": "氣候",
-      "group": null,
-      "published": "2026-12-04T15:13:18.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Campaigners challenge Tesco store plans over Scope 3 emissions",
+      "title": "聲納噪音、爆炸與有毒污水 烏克蘭研究人員估黑海逾12萬隻鯨豚喪命",
       "summary": null,
-      "url": "https://www.edie.net/campaigners-challenge-tesco-store-plans-over-scope-3-emissions/",
-      "source": "edie",
-      "tag": "國際",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ORy0ySnJZT3YxLTRaZThwOFU1OWYyWmg3S1FndVFaaFVORVZwT09BbV8wdjdWbzd2MTVoVnQ2UV9rWlZTVzBlRnVVai1Edw?oc=5",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-04T14:33:06.000Z",
+      "published": "2026-12-07T01:41:04.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "2 小時前"
     },
     {
-      "title": "Amazon directs $13m to water projects in Texas",
-      "summary": null,
-      "url": "https://www.edie.net/amazon-directs-13m-to-water-projects-in-texas/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T14:10:56.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Government green lights 16 energy storage projects",
-      "summary": null,
-      "url": "https://www.edie.net/government-green-lights-16-energy-storage-projects/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T14:10:43.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
-      "summary": null,
-      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T13:18:05.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Sustainability Uncovered episode 52: Circular thinking, from factory floor to The Nutcracker",
-      "summary": null,
-      "url": "https://www.edie.net/sustainability-uncovered-episode-52-circular-thinking-from-factory-floor-to-the-nutcracker/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T10:44:00.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Win a free VIP pass to edie 27: Take our sustainability snapshot survey",
-      "summary": null,
-      "url": "https://www.edie.net/win-a-free-vip-pass-to-edie-27-take-our-sustainability-snapshot-survey/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-04T08:30:45.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "Apple Sustainability Tracker (2021–2026): Progress Toward 2030 Carbon Neutrality",
-      "summary": "Editor’s note: The Apple Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map Apple’s progress toward its 2030 carbon neutrality goal since 2021.",
-      "url": "https://esgnews.com/apple-sustainability-tracker/",
+      "title": "How I See It: The Money Showed Up. The Buyers Didn’t.",
+      "summary": "Our newsroom publishes dozens of stories every week, and most people read them one at a time. Read last week’s side by side, though, and one pattern stands out.",
+      "url": "https://esgnews.com/how-i-see-it-the-money-showed-up-the-buyers-didnt/",
       "source": "ESG News",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-04T14:22:27.000Z",
+      "published": "2026-12-06T23:54:28.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "4 小時前"
+    },
+    {
+      "title": "打造友善職場好環境 北分署攜手企業開創中高齡就業新局",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PR2hyeE1zX1ZDRzZxRHJrZWt6WmYzdktTY29XUWZkel9rX2hNbS1KZWhVQjdHRVZXdnVXVUhKdC1ZYXhNYi1uWmtHdWZTdkFGdXFaOVN3?oc=5",
+      "source": "中央社 CNA",
+      "tag": "人才",
+      "group": null,
+      "published": "2026-12-07T02:47:36.000Z",
+      "why": null,
+      "ago": "52 分鐘前"
     }
   ],
-  "errors": [
-    {
-      "source": "CSRone",
-      "url": "https://news.google.com/rss/search?q=site%3Acsrone.com&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "國際法規",
-      "url": "https://news.google.com/rss/search?q=CSRD%20OR%20CBAM%20OR%20%22IFRS%20S2%22%20OR%20ISSB%20sustainability%20disclosure&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "台灣永續政策",
-      "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E8%B2%BB%20OR%20%E7%A2%B3%E4%BA%A4%E6%98%93%20OR%20%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%20OR%20%E6%B7%A8%E9%9B%B6%20%E5%8F%B0%E7%81%A3&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "環境資訊中心",
-      "url": "https://news.google.com/rss/search?q=site%3Ae-info.org.tw&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "ESG Today",
-      "url": "https://news.google.com/rss/search?q=site%3Aesgtoday.com&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 503 Service Unavailable"
-    },
-    {
-      "source": "永續人才",
-      "url": "https://news.google.com/rss/search?q=%E6%B0%B8%E7%BA%8C%20%E4%BA%BA%E6%89%8D%20OR%20%E8%81%B7%E7%BC%BA%20OR%20ESG%20%E4%BA%BA%E5%8A%9B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "message": "HTTP 503 Service Unavailable"
-    }
-  ]
+  "errors": []
 }
