@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-07T12:52:19.291Z",
-  "updatedLocal": "2026/12/7 20:52:19",
+  "updated": "2026-12-08T02:40:06.904Z",
+  "updatedLocal": "2026/12/8 10:40:06",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Cardinal Directions and Ordinal Directions",
+      "summary": "Cardinal directions are the four main points of a compass: north (N), east (E), south (S), and west (W). These four directions are also known as cardinal points.",
+      "url": "https://www.geographyrealm.com/cardinal-directions-ordinal-directions/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-07T18:23:22.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
     {
       "title": "Tule Fog: Why California’s Central Valley Has Fewer Foggy Winters",
       "summary": "Starting around the beginning of November and lasting through March, a dense ground fog settles in California’s Central Valley each year.",
@@ -15,62 +26,62 @@
       "group": "gis",
       "published": "2026-12-07T03:56:09.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "23 小時前"
     },
     {
-      "title": "Learn Essential Skills for Imagery in ArcGIS Online",
-      "summary": "Imagery shows up everywhere in GIS!",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/imagery/learn-essential-skills-for-imagery-in-arcgis-online",
+      "title": "Brotli / Node.js Vulnerabilities",
+      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
+      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-12-01T08:46:38.000Z",
+      "published": "2026-12-03T08:00:00.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "5 天前"
     },
     {
-      "title": "Streamline Your KML Workflows: Introducing the KML To Geodatabase Tool in ArcGIS Pro",
-      "summary": "KML (Keyhole Markup Language) is an XML-based file format used to display geographic data in ArcGIS Earth and Google Earth.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/analytics/kml-to-geodatabase-arcigs-pro",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "GeoSmart India 2026: Geospatial Knowledge Infrastructure the Cornerstone of Future-Ready India",
+      "summary": "**New Delhi, India: 3/12/26** GeoSmart India 2026, India’s premier conference and technology expo for the space and geospatial ecosystem, will take place from **16–18 December 2026** at **Bharat Mandapam, New Delhi**.",
+      "url": "https://geospatialworld.net/news/press-release/geosmart-india-2026-geospatial-knowledge-infrastructure-the-cornerstone-of-future-ready-india/",
+      "source": "Geospatial World",
+      "tag": "產業",
       "group": "gis",
-      "published": "2026-12-01T21:21:49.000Z",
+      "published": "2026-12-04T10:24:25.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "4 天前"
     },
     {
-      "title": "New beta web style for 3D vegetation",
-      "summary": "We’ve received requests for updated 3D tree symbols and new species, so we are excited to introduce a beta release of our new 3D Vegetation web style.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/new-beta-web-style-for-3d-vegetation",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "NASA Releases High-Resolution 3D Datasets of California’s Terrain and Vegetation",
+      "summary": "As part of NASA’s Wildfire, Ecosystem Resilience, and Risk Assessment (WERK) initiative, almost 8 terabytes of geospatial data covering the state of California were released.",
+      "url": "https://www.geographyrealm.com/california-gis-data-nasa/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-01T20:47:22.000Z",
+      "published": "2026-12-04T04:08:23.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "4 天前"
     },
     {
-      "title": "Xiao Xiao",
-      "summary": "Xiao Xiao is a Product Engineer on Esri's Geoprocessing team, where she designs, tests, and documents tools that help users manage and convert their spatial data in ArcGIS Pro.",
-      "url": "https://www.esri.com/arcgis-blog/author/xxiao",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-01T21:21:36.000Z",
+      "title": "Can coding agents accelerate social science?",
+      "summary": "Over the last year, researchers have rapidly adopted coding agents.",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-07T20:15:35.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "6 小時前"
     },
     {
-      "title": "Market Planning and Development Solution Released",
-      "summary": "ArcGIS Solutions helps you make the most of your GIS by providing purpose-driven, industry-specific configurations of ArcGIS.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-solutions/business/market-planning-and-development-solution-released",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-11-30T21:09:23.000Z",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-07T18:28:21.000Z",
       "why": null,
-      "ago": "7 天前"
+      "ago": "8 小時前"
     },
     {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -81,62 +92,40 @@
       "group": "ai",
       "published": "2026-12-07T11:21:08.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "15 小時前"
     },
     {
-      "title": "Amodei vows active role in shaping US AI safety laws",
-      "summary": "Anthropic CEO Dario Amodei has said the company will support stronger artificial intelligence (AI) safety legislation based on a five-point framework proposed by him, while acknowledging mistakes in its earlier attempt to translate its safety policies into US federal legislative language.",
-      "url": "https://www.awazthevoice.in/business-news/amodei-vows-active-role-in-shaping-us-ai-safety-laws-72183.html",
-      "source": "Awaz The Voice",
-      "tag": "政策",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google’s new 5-Day AI Evaluation Intensive with Kaggle runs January 25 to 29, 2027, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI Blog",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-07T07:11:58.000Z",
+      "published": "2026-12-07T18:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "9 小時前"
     },
     {
-      "title": "Reynolds rejects mandatory pre-release tests for frontier AI, warning Britain could be shut out",
-      "summary": "Jonathan Reynolds has rejected mandatory independent testing of frontier AI before release, warning that UK legislation could jeopardise access to advanced overseas models.",
-      "url": "https://digg.com/tech/v47u44qk",
-      "source": "Digg",
-      "tag": "政策",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future.",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA Blog",
+      "tag": "基建",
       "group": "ai",
-      "published": "2026-12-06T19:43:51.000Z",
+      "published": "2026-12-07T23:05:46.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "4 小時前"
     },
     {
-      "title": "Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive",
-      "summary": "UK Business Secretary Jonathan Reynolds rejected the idea of a national law to slow frontier AI development in a December 6, 2026 interview with the BBC , arguing that any measure that deprived Britain of the newest models would be counterproductive.",
-      "url": "https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/",
-      "source": "Unite.AI",
-      "tag": "政策",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields.",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Blog",
+      "tag": "基建",
       "group": "ai",
-      "published": "2026-12-06T17:36:03.000Z",
+      "published": "2026-12-07T22:09:17.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Balancing AI safety and sovereignty in Africa",
-      "summary": "Major international incidents are set to wreak havoc as frontier artificial intelligence (AI) usage expands, unless stronger safeguards are introduced.",
-      "url": "https://itweb.africa/article/balancing-ai-safety-and-sovereignty-in-africa/mYZRX79gKdNqOgA8",
-      "source": "ITWeb Africa",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-07T12:19:41.000Z",
-      "why": null,
-      "ago": "33 分鐘前"
-    },
-    {
-      "title": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft",
-      "summary": "Amodei says he did not closely review the federal draft's preemption language but still backs strong safety rules Anthropic CEO Dario Amodei has admitted that a leaked federal AI safety draft tied to his company contained errors.",
-      "url": "https://cryptobriefing.com/anthropic-amodei-admits-errors-ai-safety-draft/",
-      "source": "Crypto Briefing",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-07T06:25:50.000Z",
-      "why": null,
-      "ago": "6 小時前"
+      "ago": "5 小時前"
     }
   ],
   "errors": []
