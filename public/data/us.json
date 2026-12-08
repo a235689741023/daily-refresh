@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-08T07:46:48.706Z",
-  "updatedLocal": "2026/12/8 15:46:48",
+  "updated": "2026-12-08T14:01:32.269Z",
+  "updatedLocal": "2026/12/8 22:01:32",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-07T20:42:19.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -26,51 +26,62 @@
       "group": null,
       "published": "2026-12-07T20:14:20.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "summary": "Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring.",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-08T12:35:41.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Peterson: Why this could be the last boring Fed meeting",
+      "summary": "Tension grips the financial world when the Federal Reserve convenes to set interest rates. Yet the meeting itself is a stunningly tedious affair.",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-08T13:44:05.000Z",
+      "why": null,
+      "ago": "17 分鐘前"
+    },
+    {
+      "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-08T00:38:00.000Z",
+      "published": "2026-12-08T13:55:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "7 分鐘前"
     },
     {
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-08T00:27:00.000Z",
+      "published": "2026-12-08T13:28:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "34 分鐘前"
     },
     {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+      "summary": "## Analysts say Nvidia’s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares.",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-07T23:15:00.000Z",
+      "published": "2026-12-08T13:19:00.000Z",
       "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-07T21:51:00.000Z",
-      "why": null,
-      "ago": "10 小時前"
+      "ago": "43 分鐘前"
     },
     {
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
@@ -79,42 +90,31 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-07T21:45:00.000Z",
+      "published": "2026-12-08T13:15:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "47 分鐘前"
     },
     {
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+      "summary": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back Choose MarketWatch as a preferred source of financial news # ‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back Choose MarketWatch as a preferred source of financial news Shares in Toll Brothers declined about 7% in Tuesday's premarket trading.",
+      "url": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-07T21:30:00.000Z",
+      "published": "2026-12-08T13:06:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "56 分鐘前"
     },
     {
-      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "title": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-07T21:27:00.000Z",
+      "published": "2026-12-08T13:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-07T21:24:00.000Z",
-      "why": null,
-      "ago": "10 小時前"
+      "ago": "1 小時前"
     }
   ],
   "errors": [

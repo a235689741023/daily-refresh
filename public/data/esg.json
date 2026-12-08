@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-08T07:46:48.706Z",
-  "updatedLocal": "2026/12/8 15:46:48",
+  "updated": "2026-12-08T14:01:32.269Z",
+  "updatedLocal": "2026/12/8 22:01:32",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-08T07:42:00.000Z",
       "why": null,
-      "ago": "5 分鐘前"
+      "ago": "6 小時前"
     },
     {
       "title": "Updated: Sustainability leadership moves",
@@ -26,7 +26,18 @@
       "group": null,
       "published": "2026-12-07T18:40:07.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
+    },
+    {
+      "title": "Is shipping losing ground in the race to net-zero?",
+      "summary": null,
+      "url": "https://www.edie.net/is-shipping-losing-ground-in-the-race-to-net-zero/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-08T09:06:49.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "Heat electrification could shield households from £71bn in energy bill costs, research finds",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-08T00:01:34.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "New guidance aids organisations in protecting employees from extreme heat",
@@ -48,29 +59,18 @@
       "group": null,
       "published": "2026-12-07T15:20:33.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
-      "title": "Cadbury’s recyclable advent calendar and Texas’s $754m solar projects: The sustainability success stories of the week",
-      "summary": null,
-      "url": "https://www.edie.net/cadburys-recyclable-advent-calendar-and-texass-754m-solar-projects-the-sustainability-success-stories-of-the-week/",
-      "source": "edie",
-      "tag": "國際",
+      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+      "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called the “global carbon cycle”.",
+      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+      "source": "Carbon Brief",
+      "tag": "氣候",
       "group": null,
-      "published": "2026-12-07T13:10:11.000Z",
+      "published": "2026-12-08T13:41:41.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Making circularity work: Why data matters more than ever",
-      "summary": null,
-      "url": "https://www.edie.net/making-circularity-work-why-data-matters-more-than-ever/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-07T09:50:43.000Z",
-      "why": null,
-      "ago": "22 小時前"
+      "ago": "20 分鐘前"
     },
     {
       "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
@@ -81,7 +81,7 @@
       "group": null,
       "published": "2026-12-07T20:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
@@ -92,7 +92,7 @@
       "group": null,
       "published": "2026-12-07T17:30:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "高雄馬頭山野生動物傳犬殺、日本群馬黑熊躲排水道半個月遭擊斃、挪威將擴大北極地區禁新探勘石油範圍",
@@ -103,18 +103,18 @@
       "group": null,
       "published": "2026-12-08T02:48:02.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "11 小時前"
     },
     {
-      "title": "2035年每10度電有3度供半導體 台電增燃氣、擬推百萬噸級捕碳",
-      "summary": "AI發展帶來用電增長，台電總經理郭天合2日表示，2035年半導體用電將占全台三成，且用電需求集中，光是南科2031年用電負載就有4GW、將近全國一成。為穩定供電，台電10年內將在北中南新增25部、共約26GW燃氣機組。淨零趨勢下，台灣到2035年仍可能有290億度低碳電力缺口。",
-      "url": "https://www.e-info.org.tw/node/244169",
+      "title": "那些為海付出的人！ 62個在地團隊如何守護台灣海洋",
+      "summary": "不用飛到離島，也能一次認識台灣各地的海洋保育行動！「2026海洋保育在地守護嘉年華」11月15日在高雄港淺水3號碼頭登場，集結來自蘭嶼、綠島、小琉球、澎湖及花蓮豐濱等全台62個在地團隊與學校，以及四家博物館，分享一年來投入海洋守護的調查、巡護、復育及環境教育成果。",
+      "url": "https://e-info.org.tw/node/244170",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-07T07:47:26.000Z",
+      "published": "2026-12-08T01:57:29.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "12 小時前"
     }
   ],
   "errors": []
