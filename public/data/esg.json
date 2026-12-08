@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-08T02:40:06.904Z",
-  "updatedLocal": "2026/12/8 10:40:06",
+  "updated": "2026-12-08T07:46:48.706Z",
+  "updatedLocal": "2026/12/8 15:46:48",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "How Allegra maker Opella connects health and sustainability",
+      "summary": "When Sanofi spun out its consumer healthcare division in April 2025, the newly independent organization, Opella, became the first global company in its sector to earn a B Corp certification.",
+      "url": "https://trellis.net/article/climate-pioneers-opella-marissa-saretsky/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-08T07:42:00.000Z",
+      "why": null,
+      "ago": "5 分鐘前"
+    },
     {
       "title": "Updated: Sustainability leadership moves",
       "summary": "As corporate sustainability matures, some long-time leaders are leaving the profession, while others are tackling a broader set of responsibilities following reorganizations or layoffs.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-07T18:40:07.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Heat electrification could shield households from £71bn in energy bill costs, research finds",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-08T00:01:34.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "New guidance aids organisations in protecting employees from extreme heat",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-07T15:20:33.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Cadbury’s recyclable advent calendar and Texas’s $754m solar projects: The sustainability success stories of the week",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-07T13:10:11.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Making circularity work: Why data matters more than ever",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-07T09:50:43.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
@@ -70,7 +81,7 @@
       "group": null,
       "published": "2026-12-07T20:00:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
@@ -81,18 +92,18 @@
       "group": null,
       "published": "2026-12-07T17:30:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "14 小時前"
     },
     {
-      "title": "阿里山山椒魚「守洞待蟲」 藏身坡壁孔洞伏擊獵物首記錄",
-      "summary": "山椒魚棲息於台灣高海拔山區，因嘴部線條呈現上揚曲線，被稱為「微笑天使」。台灣目前共有五種山椒魚，過去研究指出，牠們在陸域活動時，主要利用石塊、腐朽倒木等地表遮蔽物躲藏，而這些微棲地的選擇也與濕度等環境條件有關。「我們傳統做山椒魚調查，一天可能要努力翻起好幾百顆掩體，才會發現一隻山椒魚。」",
-      "url": "https://www.e-info.org.tw/node/244163",
+      "title": "高雄馬頭山野生動物傳犬殺、日本群馬黑熊躲排水道半個月遭擊斃、挪威將擴大北極地區禁新探勘石油範圍",
+      "summary": "## 高雄馬頭山野生動物傳犬殺、日本群馬黑熊躲排水道半個月遭擊斃、挪威將擴大北極地區禁新探勘石油範圍 因應人工智慧（AI）、雲端運算及金融科技快速發展，加上信用卡與多元支付方式日益普及，財團法人聯合信用卡處理中心（聯卡中心）積極推動資訊基礎設施升級，總計斥資逾新台幣 10 億元，興建內湖新資料中心，以「國際級淨零永續、高可用度資料中心」為目標，打造兼具資訊安全、能源效率及未來擴充能力的新世代金融科技基礎設施，預計 2029 年將完工啟用。",
+      "url": "https://e-info.org.tw/node/244172",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-07T06:41:54.000Z",
+      "published": "2026-12-08T02:48:02.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "5 小時前"
     },
     {
       "title": "2035年每10度電有3度供半導體 台電增燃氣、擬推百萬噸級捕碳",
@@ -103,18 +114,7 @@
       "group": null,
       "published": "2026-12-07T07:47:26.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "學者籲2028年「刺網退出白海豚棲地」 設補償基金支持漁民轉型",
-      "summary": "台灣白海豚族群近20年間從100隻減至50隻，由學者組成的國際保育顧問團4日來台發布四大建議，呼籲政府最遲於2028年7月前，在白海豚棲地範圍內全面禁用刺網，並設立獨立的漁民補償基金。顧問團主席羅斯（Peter Ross）警告，若繼續使用刺網，白海豚可能在十年內消失。",
-      "url": "https://www.e-info.org.tw/node/244171",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-07T10:18:45.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "24 小時前"
     }
   ],
   "errors": []
