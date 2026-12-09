@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-09T06:53:26.259Z",
-  "updatedLocal": "2026/12/9 14:53:26",
+  "updated": "2026-12-09T16:06:50.452Z",
+  "updatedLocal": "2026/12/10 00:06:50",
   "digest": null,
   "watch": [],
   "items": [
@@ -13,9 +13,9 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T06:03:11.000Z",
+      "published": "2026-12-09T14:35:28.000Z",
       "why": null,
-      "ago": "50 分鐘前"
+      "ago": "2 小時前"
     },
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-09T02:19:47.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-08T16:48:19.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -48,7 +48,18 @@
       "group": null,
       "published": "2026-12-08T17:01:51.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+      "summary": "Whatever you think of Federal Reserve Chairman Kevin Warsh — and people think a lot of things, some of them negative — he's about to do for a second time what many feared he wouldn't do even once: raise rates in defiance of President Donald Trump .",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-09T13:05:01.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -59,62 +70,51 @@
       "group": null,
       "published": "2026-12-09T03:15:59.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "summary": "Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring.",
-      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-08T14:32:57.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "summary": "Tension grips the financial world when the Federal Reserve convenes to set interest rates. Yet the meeting itself is a stunningly tedious affair.",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-08T16:05:05.000Z",
-      "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "How to stop money anxiety from ruining your holidays",
+      "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T04:08:00.000Z",
+      "published": "2026-12-09T15:59:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "8 分鐘前"
     },
     {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T02:30:00.000Z",
+      "published": "2026-12-09T15:15:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "52 分鐘前"
     },
     {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T02:15:00.000Z",
+      "published": "2026-12-09T15:15:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "52 分鐘前"
+    },
+    {
+      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-09T14:56:00.000Z",
+      "why": null,
+      "ago": "1 小時前"
     }
   ],
   "errors": [

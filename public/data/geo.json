@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-09T06:53:26.259Z",
-  "updatedLocal": "2026/12/9 14:53:26",
+  "updated": "2026-12-09T16:06:50.452Z",
+  "updatedLocal": "2026/12/10 00:06:50",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
+      "summary": "The Earth’s surface is constantly shifting. One process that illustrates this is isostatic rebound , also referred to as post-glacial rebound or glacial isostatic adjustment .",
+      "url": "https://www.geographyrealm.com/isostatic-rebound-glaciers/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-08T19:58:18.000Z",
+      "why": null,
+      "ago": "20 小時前"
+    },
     {
       "title": "Brotli / Node.js Vulnerabilities",
       "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
@@ -16,17 +27,6 @@
       "published": "2026-12-06T08:00:00.000Z",
       "why": null,
       "ago": "3 天前"
-    },
-    {
-      "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
-      "summary": "The Earth’s surface is constantly shifting. One process that illustrates this is isostatic rebound , also referred to as post-glacial rebound or glacial isostatic adjustment .",
-      "url": "https://www.geographyrealm.com/isostatic-rebound-glaciers/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-08T19:58:18.000Z",
-      "why": null,
-      "ago": "11 小時前"
     },
     {
       "title": "Cardinal Directions and Ordinal Directions",
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-07T03:56:09.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
@@ -57,9 +57,9 @@
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-08T21:20:34.000Z",
+      "published": "2026-12-09T07:24:46.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -70,40 +70,29 @@
       "group": "ai",
       "published": "2026-12-08T18:00:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
       "group": "ai",
-      "published": "2026-12-08T08:00:00.000Z",
+      "published": "2026-12-09T14:54:05.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "1 小時前"
     },
     {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently.",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
       "group": "ai",
-      "published": "2026-12-08T05:00:00.000Z",
+      "published": "2026-12-09T14:22:13.000Z",
       "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 is our best and most precise image model yet. Pick out any object in an image and edit it while the rest of the scene stays intact.",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-08T14:20:38.000Z",
-      "why": null,
-      "ago": "17 小時前"
+      "ago": "2 小時前"
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -114,7 +103,18 @@
       "group": "ai",
       "published": "2026-12-08T17:00:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 is our best and most precise image model yet. Pick out any object in an image and edit it while the rest of the scene stays intact.",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-08T14:20:38.000Z",
+      "why": null,
+      "ago": "昨日"
     }
   ],
   "errors": []

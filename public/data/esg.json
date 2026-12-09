@@ -1,11 +1,33 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-09T06:53:26.259Z",
-  "updatedLocal": "2026/12/9 14:53:26",
+  "updated": "2026-12-09T16:06:50.452Z",
+  "updatedLocal": "2026/12/10 00:06:50",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Why small companies are leading on decarbonization",
+      "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis .",
+      "url": "https://trellis.net/article/why-small-companies-are-leading-on-decarbonization/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-09T15:40:41.000Z",
+      "why": null,
+      "ago": "26 分鐘前"
+    },
+    {
+      "title": "Regulators are pushing flight emissions data onto the booking page",
+      "summary": "The global aviation industry may be inching toward a future in which customers are shown emissions estimates before they book flights.",
+      "url": "https://trellis.net/article/uk-switzerland-aviation-emissions-disclosure/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-09T11:00:00.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
     {
       "title": "Updated: Sustainable AI tools, frameworks and best practices",
       "summary": "Sustainability professionals are scrambling to understand how AI adoption will impact environmental goals.",
@@ -15,7 +37,7 @@
       "group": null,
       "published": "2026-12-09T00:37:18.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "Updated: Sustainability leadership moves",
@@ -26,7 +48,7 @@
       "group": null,
       "published": "2026-12-08T19:09:54.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "How to build an AI messaging assistant to scale up your sustainability expertise",
@@ -37,73 +59,51 @@
       "group": null,
       "published": "2026-12-08T19:09:49.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "How Allegra maker Opella connects health and sustainability",
-      "summary": "When Sanofi spun out its consumer healthcare division in April 2025, the newly independent organization, Opella, became the first global company in its sector to earn a B Corp certification.",
-      "url": "https://trellis.net/article/climate-pioneers-opella-marissa-saretsky/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-08T07:42:00.000Z",
-      "why": null,
-      "ago": "23 小時前"
-    },
-    {
-      "title": "England unveils new flood strategy as CCC warns Scotland is ‘not prepared’",
+      "title": "Equinor faces ‘world-first’ lawsuit as New Zealand’s climate plan ruled unlawful",
       "summary": null,
-      "url": "https://www.edie.net/england-unveils-new-flood-strategy-as-ccc-warns-scotland-is-not-prepared/",
+      "url": "https://www.edie.net/equinor-faces-world-first-lawsuit-as-new-zealands-climate-plan-ruled-unlawful/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-09T00:01:14.000Z",
+      "published": "2026-12-09T15:32:51.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "34 分鐘前"
     },
     {
-      "title": "HSBC to fund SAF purchases through business travel programme",
+      "title": "UK breaks annual record for small-scale rooftop solar power",
       "summary": null,
-      "url": "https://www.edie.net/hsbc-to-fund-saf-purchases-through-business-travel-programme/",
+      "url": "https://www.edie.net/uk-breaks-annual-record-for-small-scale-rooftop-solar-power/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-08T16:56:11.000Z",
+      "published": "2026-12-09T14:52:27.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "1 小時前"
     },
     {
-      "title": "Nestlé and Bunge block Fangiono Group palm oil suppliers over deforestation concerns",
+      "title": "Climate finance needs to build markets, not just fund projects",
       "summary": null,
-      "url": "https://www.edie.net/nestle-and-bunge-block-fangiono-group-palm-oil-suppliers-over-deforestation-concerns/",
+      "url": "https://www.edie.net/climate-finance-needs-to-build-markets-not-just-fund-projects/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-08T16:38:20.000Z",
+      "published": "2026-12-09T14:12:11.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "2 小時前"
     },
     {
-      "title": "Next version of social-related disclosures framework unveiled",
+      "title": "NVIDIA ditches SBTi after ‘achieving targets ahead of schedule’",
       "summary": null,
-      "url": "https://www.edie.net/next-version-of-social-related-disclosures-framework-unveiled/",
+      "url": "https://www.edie.net/nvidia-ditches-sbti-after-achieving-targets-ahead-of-schedule/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-08T15:27:19.000Z",
+      "published": "2026-12-09T11:40:27.000Z",
       "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "One in ten companies fail to disclose evidence of climate transition plan implementation, study finds",
-      "summary": null,
-      "url": "https://www.edie.net/one-in-ten-companies-fail-to-disclose-evidence-of-climate-transition-plan-implementation-study-finds/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-08T15:24:55.000Z",
-      "why": null,
-      "ago": "15 小時前"
+      "ago": "4 小時前"
     },
     {
       "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
@@ -112,9 +112,9 @@
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-08T13:18:05.000Z",
+      "published": "2026-12-09T09:18:05.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "7 小時前"
     }
   ],
   "errors": []
