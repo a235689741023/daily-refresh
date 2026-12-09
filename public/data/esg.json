@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-08T23:49:45.849Z",
-  "updatedLocal": "2026/12/9 07:49:45",
+  "updated": "2026-12-09T06:53:26.259Z",
+  "updatedLocal": "2026/12/9 14:53:26",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Updated: Sustainable AI tools, frameworks and best practices",
+      "summary": "Sustainability professionals are scrambling to understand how AI adoption will impact environmental goals.",
+      "url": "https://trellis.net/article/sustainable-ai-tools-frameworks-best-practices/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-09T00:37:18.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
     {
       "title": "Updated: Sustainability leadership moves",
       "summary": "As corporate sustainability matures, some long-time leaders are leaving the profession, while others are tackling a broader set of responsibilities following reorganizations or layoffs.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-08T19:09:54.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "How to build an AI messaging assistant to scale up your sustainability expertise",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-08T19:09:49.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "How Allegra maker Opella connects health and sustainability",
@@ -37,7 +48,18 @@
       "group": null,
       "published": "2026-12-08T07:42:00.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "England unveils new flood strategy as CCC warns Scotland is ‘not prepared’",
+      "summary": null,
+      "url": "https://www.edie.net/england-unveils-new-flood-strategy-as-ccc-warns-scotland-is-not-prepared/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-09T00:01:14.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "HSBC to fund SAF purchases through business travel programme",
@@ -48,7 +70,7 @@
       "group": null,
       "published": "2026-12-08T16:56:11.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Nestlé and Bunge block Fangiono Group palm oil suppliers over deforestation concerns",
@@ -59,7 +81,7 @@
       "group": null,
       "published": "2026-12-08T16:38:20.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Next version of social-related disclosures framework unveiled",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-08T15:27:19.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "One in ten companies fail to disclose evidence of climate transition plan implementation, study finds",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-08T15:24:55.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-08T13:18:05.000Z",
       "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "Is shipping losing ground in the race to net-zero?",
-      "summary": null,
-      "url": "https://www.edie.net/is-shipping-losing-ground-in-the-race-to-net-zero/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-08T09:06:49.000Z",
-      "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "Heat electrification could shield households from £71bn in energy bill costs, research finds",
-      "summary": null,
-      "url": "https://www.edie.net/heat-electrification-could-shield-households-from-71bn-in-energy-bill-costs-research-finds/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-08T00:01:34.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "18 小時前"
     }
   ],
   "errors": []
