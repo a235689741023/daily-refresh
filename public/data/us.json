@@ -1,11 +1,33 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-09T16:06:50.452Z",
-  "updatedLocal": "2026/12/10 00:06:50",
+  "updated": "2026-12-10T03:47:16.854Z",
+  "updatedLocal": "2026/12/10 11:47:16",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase, and Chairman Kevin Warsh dropped a few clues about his thinking and what's ahead for the central bank.",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-09T22:10:57.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "summary": "Jeffrey Gundlach, CEO of DoubleLine, warned of \"classic signs of credit deterioration,\" following the Federal Reserve's rate hike Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-09T22:31:06.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
     {
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "summary": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday, according to a U.S. administration official.",
@@ -15,7 +37,7 @@
       "group": null,
       "published": "2026-12-09T14:35:28.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -26,73 +48,51 @@
       "group": null,
       "published": "2026-12-09T02:19:47.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "summary": "Betting on sports used to be confined to sportsbooks and casinos , but now financial exchanges are looking to expand the way that individuals and businesses can trade on sports and team performance.",
-      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "summary": "A stock market sell-off won't stop Federal Reserve Chairman Kevin Warsh from raising interest rates if he thinks it is warranted.",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-08T16:48:19.000Z",
+      "published": "2026-12-09T22:59:12.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "5 小時前"
     },
     {
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "summary": "\"Despite Kalshi's strong interest in legal certainty, the question is not yet ripe for this court's review,\" the brief says.",
-      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "summary": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-08T17:01:51.000Z",
+      "published": "2026-12-09T21:38:45.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "6 小時前"
     },
     {
-      "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+      "title": "Here is what changed in the new Fed statement",
+      "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+      "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-09T19:17:00.000Z",
+      "why": null,
+      "ago": "9 小時前"
+    },
+    {
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
       "summary": "Whatever you think of Federal Reserve Chairman Kevin Warsh — and people think a lot of things, some of them negative — he's about to do for a second time what many feared he wouldn't do even once: raise rates in defiance of President Donald Trump .",
       "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-09T13:05:01.000Z",
+      "published": "2026-12-09T17:41:15.000Z",
       "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "summary": "President Donald Trump said late Tuesday that the U.S. should pay the \"Lowest Interest Rate of any Country in the World,\" ahead of the Federal Reserve's policy meeting outcome on Wednesday stateside.",
-      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-09T03:15:59.000Z",
-      "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "The affordability crisis is barreling down on retirees. Here’s what might help.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-09T15:59:00.000Z",
-      "why": null,
-      "ago": "8 分鐘前"
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-09T15:15:00.000Z",
-      "why": null,
-      "ago": "52 分鐘前"
+      "ago": "10 小時前"
     },
     {
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -101,20 +101,20 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T15:15:00.000Z",
+      "published": "2026-12-10T02:00:00.000Z",
       "why": null,
-      "ago": "52 分鐘前"
+      "ago": "2 小時前"
     },
     {
-      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "summary": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T14:56:00.000Z",
+      "published": "2026-12-10T01:45:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "2 小時前"
     }
   ],
   "errors": [
