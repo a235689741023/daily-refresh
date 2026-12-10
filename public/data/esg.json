@@ -1,11 +1,44 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-10T10:33:24.810Z",
-  "updatedLocal": "2026/12/10 18:33:24",
+  "updated": "2026-12-10T17:51:16.922Z",
+  "updatedLocal": "2026/12/11 01:51:16",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "OpenAI discloses remarkably candid data about energy and water use",
+      "summary": "OpenAI has published detailed estimates of the carbon emissions, electricity and water use associated with prompting ChatGPT or Codex, a remarkably candid gesture among the big AI model providers.",
+      "url": "https://trellis.net/article/openai-discloses-remarkably-candid-data-about-energy-and-water-use/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-10T15:13:58.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "3 ways to justify your sustainable packaging spend to leadership",
+      "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis . Imagine you’re in the hot seat: You’re called into a meeting with your organization’s leadership team.",
+      "url": "https://trellis.net/article/3-ways-justify-sustainable-packaging-spend-leadership/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-10T13:53:27.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Why SBTi no longer focuses on 1.5 C of warming",
+      "summary": "When the Science Based Targets initiative (SBTi) updated its flagship net-zero standard in June, the organization won praise for a slew of innovations , from new ways to tackle supply-chain emissions to a scheme that recognizes responsible use of carbon credits.",
+      "url": "https://trellis.net/article/sbti-net-zero-standard-temperature-alignment/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-10T11:00:00.000Z",
+      "why": null,
+      "ago": "7 小時前"
+    },
     {
       "title": "Google, Meta and Microsoft are helping deploy zero-emissions trucks",
       "summary": "Google, Meta and Microsoft are buying a new type of environmental attribute certificate (EAC) to fund the electrification of trucking fleets that deliver computing hardware and other infrastructure to their data centers.",
@@ -15,7 +48,7 @@
       "group": null,
       "published": "2026-12-10T07:04:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Updated: Sustainability tools to use in 2026",
@@ -26,7 +59,7 @@
       "group": null,
       "published": "2026-12-09T18:13:45.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "Why small companies are leading on decarbonization",
@@ -37,84 +70,51 @@
       "group": null,
       "published": "2026-12-09T15:40:41.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Regulators are pushing flight emissions data onto the booking page",
-      "summary": "The global aviation industry may be inching toward a future in which customers are shown emissions estimates before they book flights.",
-      "url": "https://trellis.net/article/uk-switzerland-aviation-emissions-disclosure/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-09T11:00:00.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "edie Sustainable Business Tracker (October-December 2026)",
+      "title": "EU countries fail to agree on car emissions targets and ‘Made in Europe’ rules",
       "summary": null,
-      "url": "https://www.edie.net/edie-sustainable-business-tracker-october-december-2026/",
+      "url": "https://www.edie.net/eu-countries-fail-to-agree-on-car-emissions-targets-and-made-in-europe-rules/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-10T10:08:51.000Z",
+      "published": "2026-12-10T15:47:17.000Z",
       "why": null,
-      "ago": "25 分鐘前"
+      "ago": "2 小時前"
     },
     {
-      "title": "How businesses are using the National Emergency Briefing to bring climate awareness into the workplace",
+      "title": "Climate momentum stalls in OECD pension funds, research finds",
       "summary": null,
-      "url": "https://www.edie.net/how-businesses-are-using-the-national-emergency-briefing-to-bring-climate-awareness-into-the-workplace/",
+      "url": "https://www.edie.net/climate-momentum-stalls-in-oecd-pension-funds-research-finds/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-10T04:06:42.000Z",
+      "published": "2026-12-10T15:25:11.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "2 小時前"
     },
     {
-      "title": "Sustainable UK SMEs more than twice as likely to receive low-risk credit ratings, study finds",
+      "title": "Organisations dropping voluntary reporting standards as sustainability disclosure hits new heights",
       "summary": null,
-      "url": "https://www.edie.net/sustainable-uk-smes-more-than-twice-as-likely-to-receive-low-risk-credit-ratings-study-finds/",
+      "url": "https://www.edie.net/organisations-dropping-voluntary-reporting-standards-as-sustainability-disclosure-hits-new-heights/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-10T00:51:41.000Z",
+      "published": "2026-12-10T15:06:23.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "3 小時前"
     },
     {
-      "title": "45-minute masterclass: The future of supply chain decarbonisation – from Data to delivery",
+      "title": "EU Climate Policy Latest: Energy Taxation Directive stalls and CO2 car targets divide nations",
       "summary": null,
-      "url": "https://www.edie.net/45-minute-masterclass-the-future-of-supply-chain-decarbonisation-from-data-to-delivery/",
+      "url": "https://www.edie.net/eu-policy-tracker-2026/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-09T17:31:09.000Z",
+      "published": "2026-12-10T14:14:58.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Study: Matching Scottish offshore wind with grid build-out could have saved consumers £1.2bn",
-      "summary": null,
-      "url": "https://www.edie.net/study-matching-scottish-offshore-wind-with-grid-build-out-could-have-saved-consumers-1-2bn/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-09T17:16:39.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Equinor faces ‘world-first’ lawsuit as New Zealand’s climate plan ruled unlawful",
-      "summary": null,
-      "url": "https://www.edie.net/equinor-faces-world-first-lawsuit-as-new-zealands-climate-plan-ruled-unlawful/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-09T15:32:51.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "4 小時前"
     }
   ],
   "errors": []

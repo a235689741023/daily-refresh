@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-10T10:33:24.810Z",
-  "updatedLocal": "2026/12/10 18:33:24",
+  "updated": "2026-12-10T17:51:16.922Z",
+  "updatedLocal": "2026/12/11 01:51:16",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-10T07:24:51.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-09T22:10:57.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -37,7 +37,18 @@
       "group": null,
       "published": "2026-12-09T22:31:06.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
+    },
+    {
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary": "This past March, Rio Tinto received final environmental approval for its Resolution Copper mine in Arizona – 13 years after submitting the documents.",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-10T15:04:52.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
@@ -48,7 +59,40 @@
       "group": null,
       "published": "2026-12-09T14:35:28.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "summary": "Consumer prices nudged lower in November as receding energy costs helped offset what otherwise has been persistent inflation, the Bureau of Labor Statistics reported Thursday.",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-10T16:34:49.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "summary": "U.S. retail spending remained subdued in November but shoppers came out in force as the all-important holiday shopping season kicked off, according to the latest CNBC/NRF Retail Monitor.",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-10T12:52:50.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "summary": "Fewer white-collar job opportunities for young college graduates as a result of artificial intelligence could result in a multibillion-dollar hit to the U.S. economy and shrink other areas of the workforce, according to a new report released Thursday.",
+      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-10T16:51:27.000Z",
+      "why": null,
+      "ago": "60 分鐘前"
     },
     {
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
@@ -59,7 +103,7 @@
       "group": null,
       "published": "2026-12-09T22:59:12.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
@@ -70,51 +114,7 @@
       "group": null,
       "published": "2026-12-09T21:38:45.000Z",
       "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Here is what changed in the new Fed statement",
-      "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-      "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-09T19:17:00.000Z",
-      "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-      "summary": "Whatever you think of Federal Reserve Chairman Kevin Warsh — and people think a lot of things, some of them negative — he's about to do for a second time what many feared he wouldn't do even once: raise rates in defiance of President Donald Trump .",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-09T17:41:15.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-10T10:16:00.000Z",
-      "why": null,
-      "ago": "17 分鐘前"
-    },
-    {
-      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-10T10:09:00.000Z",
-      "why": null,
-      "ago": "24 分鐘前"
+      "ago": "20 小時前"
     }
   ],
   "errors": [

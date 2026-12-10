@@ -1,21 +1,21 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-10T10:33:24.810Z",
-  "updatedLocal": "2026/12/10 18:33:24",
+  "updated": "2026-12-10T17:51:16.922Z",
+  "updatedLocal": "2026/12/11 01:51:16",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-      "summary": "On December 9, 2026, Searchlight Cyber and OpenAI security researchers announced a critical severity vulnerability in ASP.",
+      "summary": "Originally posted 12/9/2026, updated 12-10-2026 On December 9, 2026, Searchlight Cyber/Asset Note and OpenAI security researchers announced a critical severity vulnerability in ASP.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "The Most Observed Planet is our Earth from Space",
@@ -51,17 +51,6 @@
       "ago": "3 天前"
     },
     {
-      "title": "The political economy of multi-agent governance",
-      "summary": "Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli Political economy is the study of how human societies make collective decisions and govern themselves.",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-09T18:28:01.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
       "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
       "summary": "Jacob Goldman-Wetzler* , Eric Easley* , Grace L* , Neil Rathi* Matthew Jagielski* , Yijin Hua* , Jonathan Hayase* , Aditya Singh* Monty Evans , Wes Gurnee , Harish Kamath , Daryl S , Thomas Steinke , Adam Jermyn , Zihan Wang We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
@@ -70,7 +59,51 @@
       "group": "ai",
       "published": "2026-12-09T19:59:22.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "The political economy of multi-agent governance",
+      "summary": "Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli Political economy is the study of how human societies make collective decisions and govern themselves.",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-09T18:28:01.000Z",
+      "why": null,
+      "ago": "23 小時前"
+    },
+    {
+      "title": "Your thoughts on AI",
+      "summary": "In October 2026, we interviewed 490,074 people about what they wanted from AI. We asked people what Anthropic should do differently.",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-10T17:05:46.000Z",
+      "why": null,
+      "ago": "46 分鐘前"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "summary": "San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-10T15:00:00.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, we share resources for those defenders who choose to use AI OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-10T14:00:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
     },
     {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -81,40 +114,7 @@
       "group": "ai",
       "published": "2026-12-09T18:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "We recently shared advances in model capabilities that are accelerating the use of AI in physical engineering.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-09T16:00:00.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "summary": "Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-09T09:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
-      "summary": "Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars.",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-09T07:24:46.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "24 小時前"
     }
   ],
   "errors": []
