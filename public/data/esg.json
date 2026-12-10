@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-10T03:47:16.854Z",
-  "updatedLocal": "2026/12/10 11:47:16",
+  "updated": "2026-12-10T10:33:24.810Z",
+  "updatedLocal": "2026/12/10 18:33:24",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Google, Meta and Microsoft are helping deploy zero-emissions trucks",
+      "summary": "Google, Meta and Microsoft are buying a new type of environmental attribute certificate (EAC) to fund the electrification of trucking fleets that deliver computing hardware and other infrastructure to their data centers.",
+      "url": "https://trellis.net/article/google-meta-microsoft-deploy-zero-emissions-trucks/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-10T07:04:00.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
     {
       "title": "Updated: Sustainability tools to use in 2026",
       "summary": "Welcome to the Trellis roundup of new products and services for sustainability professionals, as chosen by our editorial team.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-09T18:13:45.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Why small companies are leading on decarbonization",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-09T15:40:41.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Regulators are pushing flight emissions data onto the booking page",
@@ -37,18 +48,29 @@
       "group": null,
       "published": "2026-12-09T11:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "24 小時前"
     },
     {
-      "title": "Updated: Sustainable AI tools, frameworks and best practices",
-      "summary": "Sustainability professionals are scrambling to understand how AI adoption will impact environmental goals.",
-      "url": "https://trellis.net/article/sustainable-ai-tools-frameworks-best-practices/",
-      "source": "Trellis",
+      "title": "edie Sustainable Business Tracker (October-December 2026)",
+      "summary": null,
+      "url": "https://www.edie.net/edie-sustainable-business-tracker-october-december-2026/",
+      "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-09T00:37:18.000Z",
+      "published": "2026-12-10T10:08:51.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "25 分鐘前"
+    },
+    {
+      "title": "How businesses are using the National Emergency Briefing to bring climate awareness into the workplace",
+      "summary": null,
+      "url": "https://www.edie.net/how-businesses-are-using-the-national-emergency-briefing-to-bring-climate-awareness-into-the-workplace/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-10T04:06:42.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Sustainable UK SMEs more than twice as likely to receive low-risk credit ratings, study finds",
@@ -59,7 +81,7 @@
       "group": null,
       "published": "2026-12-10T00:51:41.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "45-minute masterclass: The future of supply chain decarbonisation – from Data to delivery",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-09T17:31:09.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Study: Matching Scottish offshore wind with grid build-out could have saved consumers £1.2bn",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-09T17:16:39.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Equinor faces ‘world-first’ lawsuit as New Zealand’s climate plan ruled unlawful",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-09T15:32:51.000Z",
       "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "UK breaks annual record for small-scale rooftop solar power",
-      "summary": null,
-      "url": "https://www.edie.net/uk-breaks-annual-record-for-small-scale-rooftop-solar-power/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-09T14:52:27.000Z",
-      "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Climate finance needs to build markets, not just fund projects",
-      "summary": null,
-      "url": "https://www.edie.net/climate-finance-needs-to-build-markets-not-just-fund-projects/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-09T14:12:11.000Z",
-      "why": null,
-      "ago": "14 小時前"
+      "ago": "19 小時前"
     }
   ],
   "errors": []
