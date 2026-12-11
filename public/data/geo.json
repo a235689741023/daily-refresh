@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-11T11:38:30.729Z",
-  "updatedLocal": "2026/12/11 19:38:30",
+  "updated": "2026-12-11T19:09:21.490Z",
+  "updatedLocal": "2026/12/12 03:09:21",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -40,15 +40,26 @@
       "ago": "3 天前"
     },
     {
+      "title": "Inside Anthropic",
+      "summary": "On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way.",
+      "url": "https://www.anthropic.com/podcast",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-11T13:58:45.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "summary": "In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-11T00:35:13.000Z",
+      "published": "2026-12-11T07:22:11.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Understanding the acceleration in AI capabilities",
@@ -59,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-10T22:05:24.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Recursive Self-Improvement and the Pace of AI Progress",
@@ -70,40 +81,29 @@
       "group": "ai",
       "published": "2026-12-10T22:13:54.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "Your thoughts on AI",
-      "summary": "In October 2026, we interviewed 490,074 people about what they wanted from AI. We asked people what Anthropic should do differently.",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "title": "Inside Anthropic \\ Episode 2",
+      "summary": "With Alex Albert, Stuart Ritchie, Eric Kauderer-Abrams, Nick Perry, Matt Durrant, Peter Yoon, and Emmanuel Ameisen This is the story of how one of the mightiest weapons against disease was forged.",
+      "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-10T17:05:46.000Z",
+      "published": "2026-12-11T14:04:15.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "5 小時前"
     },
     {
-      "title": "Download the data — Your thoughts on AI",
-      "summary": "From September 29 to October 7, 2026, people on Claude talked with Anthropic Interviewer about how AI fits into their lives and about their hopes for what comes next.",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/download/",
+      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
+      "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
+      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-10T17:08:12.000Z",
+      "published": "2026-12-11T03:20:46.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "What half a million people want from AI — Your thoughts on AI",
-      "summary": "We asked people in 180 countries about their vision for a world reshaped by AI.",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-10T17:08:11.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "16 小時前"
     }
   ],
   "errors": []
