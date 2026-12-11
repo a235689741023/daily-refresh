@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-10T17:51:16.922Z",
-  "updatedLocal": "2026/12/11 01:51:16",
+  "updated": "2026-12-11T06:14:45.649Z",
+  "updatedLocal": "2026/12/11 14:14:45",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "summary": "Dario Amodei was named Time magazine's \"Person of the Year\" on Thursday morning, with the publication saying the Anthropic CEO is a face of the technology that is set to reshape the world.",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-10T21:12:47.000Z",
+      "why": null,
+      "ago": "9 小時前"
+    },
     {
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
       "summary": "BEIJING — American-made artificial intelligence models are once again leading global rankings by a wide margin, reflecting growing challenges for Chinese companies striving to catch up with the U.S. Chinese AI labs have relied on being \"open, cheap and good enough\" to gain an edge over American AI models, Rhodium Group said in a report Thursday.",
@@ -13,31 +24,9 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-10T07:24:51.000Z",
+      "published": "2026-12-11T01:35:49.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase, and Chairman Kevin Warsh dropped a few clues about his thinking and what's ahead for the central bank.",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-09T22:10:57.000Z",
-      "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "summary": "Jeffrey Gundlach, CEO of DoubleLine, warned of \"classic signs of credit deterioration,\" following the Federal Reserve's rate hike Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-09T22:31:06.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "5 小時前"
     },
     {
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -48,18 +37,18 @@
       "group": null,
       "published": "2026-12-10T15:04:52.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "15 小時前"
     },
     {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "summary": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday, according to a U.S. administration official.",
-      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year, the Treasury Department reported Thursday.",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-09T14:35:28.000Z",
+      "published": "2026-12-10T19:51:51.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "10 小時前"
     },
     {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -68,9 +57,9 @@
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-10T16:34:49.000Z",
+      "published": "2026-12-10T22:57:36.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "7 小時前"
     },
     {
       "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -81,7 +70,7 @@
       "group": null,
       "published": "2026-12-10T12:52:50.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -92,29 +81,40 @@
       "group": null,
       "published": "2026-12-10T16:51:27.000Z",
       "why": null,
-      "ago": "60 分鐘前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-      "summary": "A stock market sell-off won't stop Federal Reserve Chairman Kevin Warsh from raising interest rates if he thinks it is warranted.",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T22:59:12.000Z",
+      "published": "2026-12-11T00:16:00.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "6 小時前"
     },
     {
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "summary": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-12-09T21:38:45.000Z",
+      "published": "2026-12-10T23:32:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "7 小時前"
+    },
+    {
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-10T22:45:00.000Z",
+      "why": null,
+      "ago": "7 小時前"
     }
   ],
   "errors": [

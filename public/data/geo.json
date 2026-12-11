@@ -1,32 +1,32 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-10T17:51:16.922Z",
-  "updatedLocal": "2026/12/11 01:51:16",
+  "updated": "2026-12-11T06:14:45.649Z",
+  "updatedLocal": "2026/12/11 14:14:45",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-      "summary": "Originally posted 12/9/2026, updated 12-10-2026 On December 9, 2026, Searchlight Cyber/Asset Note and OpenAI security researchers announced a critical severity vulnerability in ASP.",
+      "summary": null,
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     },
     {
       "title": "The Most Observed Planet is our Earth from Space",
-      "summary": "The Most Observed Planet is our Earth from Space # The Most Observed Planet is our Earth from Space Ahead of the ** **, taking place in New Delhi this December, **Dr. Naoko Sugita, Program Manager, Earth Observation Program Strategy Office / Earth Observation Research Center, JAXA**, speaks with Yash Agarwal about three decades of observing Earth from orbit.",
+      "summary": null,
       "url": "https://geospatialworld.net/videos/the-most-observed-planet-is-our-earth-from-space/",
       "source": "Geospatial World",
       "tag": "產業",
       "group": "gis",
       "published": "2026-12-08T10:22:09.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -51,26 +51,48 @@
       "ago": "3 天前"
     },
     {
-      "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
-      "summary": "Jacob Goldman-Wetzler* , Eric Easley* , Grace L* , Neil Rathi* Matthew Jagielski* , Yijin Hua* , Jonathan Hayase* , Aditya Singh* Monty Evans , Wes Gurnee , Harish Kamath , Daryl S , Thomas Steinke , Adam Jermyn , Zihan Wang We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-09T19:59:22.000Z",
+      "title": "Tule Fog: Why California’s Central Valley Has Fewer Foggy Winters",
+      "summary": "Starting around the beginning of November and lasting through March, a dense ground fog settles in California’s Central Valley each year.",
+      "url": "https://www.geographyrealm.com/tule-fog-declining-californias-central-valley/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-07T03:56:09.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "4 天前"
     },
     {
-      "title": "The political economy of multi-agent governance",
-      "summary": "Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli Political economy is the study of how human societies make collective decisions and govern themselves.",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-09T18:28:01.000Z",
+      "published": "2026-12-11T00:35:13.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Understanding the acceleration in AI capabilities",
+      "summary": "Charles I. Jones, Johannes Hermle, Benjamin F.",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-10T22:05:24.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "summary": "This paper uses an economic model of recursive self-improvement (RSI) to interpret the recent acceleration in Anthropic’s version of the Epoch Capabilities Index (AECI), an overall measure of AI performance.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-10T22:13:54.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Your thoughts on AI",
@@ -81,40 +103,29 @@
       "group": "ai",
       "published": "2026-12-10T17:05:46.000Z",
       "why": null,
-      "ago": "46 分鐘前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Investing in San Francisco",
-      "summary": "San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
+      "title": "Download the data — Your thoughts on AI",
+      "summary": "From September 29 to October 7, 2026, people on Claude talked with Anthropic Interviewer about how AI fits into their lives and about their hopes for what comes next.",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/download/",
+      "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-10T15:00:00.000Z",
+      "published": "2026-12-10T17:08:12.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, we share resources for those defenders who choose to use AI OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
+      "title": "What half a million people want from AI — Your thoughts on AI",
+      "summary": "We asked people in 180 countries about their vision for a world reshaped by AI.",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-10T14:00:00.000Z",
+      "published": "2026-12-10T17:08:11.000Z",
       "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "People use ChatGPT to find information, think through problems, and get things done.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-09T18:00:00.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "13 小時前"
     }
   ],
   "errors": []
