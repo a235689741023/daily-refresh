@@ -1,14 +1,25 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-11T06:14:45.649Z",
-  "updatedLocal": "2026/12/11 14:14:45",
+  "updated": "2026-12-11T11:38:30.729Z",
+  "updatedLocal": "2026/12/11 19:38:30",
   "digest": null,
   "watch": [],
   "items": [
     {
+      "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
+      "summary": "Earth observation imagery provides an extraordinary view of our changing planet.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-enterprise/geoai/eo-dino-esri-earth-observation-foundation-model",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-11T06:38:53.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-      "summary": null,
+      "summary": "Originally posted 12/9/2026, updated 12-10-2026 On December 9, 2026, Searchlight Cyber/AssetNote and OpenAI security researchers announced a critical severity vulnerability in ASP.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
       "source": "Esri",
       "tag": "平台",
@@ -16,17 +27,6 @@
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
       "ago": "昨日"
-    },
-    {
-      "title": "The Most Observed Planet is our Earth from Space",
-      "summary": null,
-      "url": "https://geospatialworld.net/videos/the-most-observed-planet-is-our-earth-from-space/",
-      "source": "Geospatial World",
-      "tag": "產業",
-      "group": "gis",
-      "published": "2026-12-08T10:22:09.000Z",
-      "why": null,
-      "ago": "3 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -37,29 +37,7 @@
       "group": "gis",
       "published": "2026-12-08T19:58:18.000Z",
       "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Cardinal Directions and Ordinal Directions",
-      "summary": "Cardinal directions are the four main points of a compass: north (N), east (E), south (S), and west (W). These four directions are also known as cardinal points.",
-      "url": "https://www.geographyrealm.com/cardinal-directions-ordinal-directions/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-07T18:23:22.000Z",
-      "why": null,
       "ago": "3 天前"
-    },
-    {
-      "title": "Tule Fog: Why California’s Central Valley Has Fewer Foggy Winters",
-      "summary": "Starting around the beginning of November and lasting through March, a dense ground fog settles in California’s Central Valley each year.",
-      "url": "https://www.geographyrealm.com/tule-fog-declining-californias-central-valley/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-07T03:56:09.000Z",
-      "why": null,
-      "ago": "4 天前"
     },
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -70,7 +48,7 @@
       "group": "ai",
       "published": "2026-12-11T00:35:13.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Understanding the acceleration in AI capabilities",
@@ -81,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-10T22:05:24.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Recursive Self-Improvement and the Pace of AI Progress",
@@ -92,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-10T22:13:54.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Your thoughts on AI",
@@ -103,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-10T17:05:46.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Download the data — Your thoughts on AI",
@@ -114,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-10T17:08:12.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "What half a million people want from AI — Your thoughts on AI",
@@ -125,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-10T17:08:11.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     }
   ],
   "errors": []
