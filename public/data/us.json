@@ -1,32 +1,21 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-11T19:09:21.490Z",
-  "updatedLocal": "2026/12/12 03:09:21",
+  "updated": "2026-12-12T06:12:53.698Z",
+  "updatedLocal": "2026/12/12 14:12:53",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "summary": "Chicago Federal Reserve President Austan Goolsbee said Friday he's worried that inflation could be getting worse in some critical areas.",
       "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T16:23:44.000Z",
+      "published": "2026-12-11T19:52:02.000Z",
       "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "summary": "Dario Amodei was named Time magazine's \"Person of the Year\" on Thursday morning, with the publication saying the Anthropic CEO is a face of the technology that is set to reshape the world.",
-      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-10T21:12:47.000Z",
-      "why": null,
-      "ago": "22 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -37,17 +26,6 @@
       "group": null,
       "published": "2026-12-11T01:35:49.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "summary": "This past March, Rio Tinto received final environmental approval for its Resolution Copper mine in Arizona – 13 years after submitting the documents.",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-10T15:04:52.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
@@ -57,64 +35,86 @@
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-11T14:01:23.000Z",
+      "published": "2026-12-11T20:37:45.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
+    {
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-12T02:30:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-12T02:01:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-12T01:31:00.000Z",
       "why": null,
       "ago": "5 小時前"
     },
     {
-      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year, the Treasury Department reported Thursday.",
-      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-10T19:51:51.000Z",
-      "why": null,
-      "ago": "23 小時前"
-    },
-    {
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "summary": "Consumer prices nudged lower in November as receding energy costs helped offset what otherwise has been persistent inflation, the Bureau of Labor Statistics reported Thursday.",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-10T22:57:36.000Z",
-      "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T18:56:00.000Z",
+      "published": "2026-12-12T01:02:00.000Z",
       "why": null,
-      "ago": "13 分鐘前"
+      "ago": "5 小時前"
     },
     {
-      "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T18:35:00.000Z",
+      "published": "2026-12-11T22:33:00.000Z",
       "why": null,
-      "ago": "34 分鐘前"
+      "ago": "8 小時前"
     },
     {
-      "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
+      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T18:34:00.000Z",
+      "published": "2026-12-11T22:27:00.000Z",
       "why": null,
-      "ago": "35 分鐘前"
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-11T22:23:00.000Z",
+      "why": null,
+      "ago": "8 小時前"
     }
   ],
   "errors": [

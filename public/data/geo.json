@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-11T19:09:21.490Z",
-  "updatedLocal": "2026/12/12 03:09:21",
+  "updated": "2026-12-12T06:12:53.698Z",
+  "updatedLocal": "2026/12/12 14:12:53",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
@@ -29,6 +29,17 @@
       "ago": "2 天前"
     },
     {
+      "title": "The Most Observed Planet is our Earth from Space",
+      "summary": "The Most Observed Planet is our Earth from Space # The Most Observed Planet is our Earth from Space Ahead of the ** **, taking place in New Delhi this December, **Dr. Naoko Sugita, Program Manager, Earth Observation Program Strategy Office / Earth Observation Research Center, JAXA**, speaks with Yash Agarwal about three decades of observing Earth from orbit.",
+      "url": "https://geospatialworld.net/videos/the-most-observed-planet-is-our-earth-from-space/",
+      "source": "Geospatial World",
+      "tag": "產業",
+      "group": "gis",
+      "published": "2026-12-08T10:22:09.000Z",
+      "why": null,
+      "ago": "4 天前"
+    },
+    {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
       "summary": "The Earth’s surface is constantly shifting. One process that illustrates this is isostatic rebound , also referred to as post-glacial rebound or glacial isostatic adjustment .",
       "url": "https://www.geographyrealm.com/isostatic-rebound-glaciers/",
@@ -40,7 +51,18 @@
       "ago": "3 天前"
     },
     {
-      "title": "Inside Anthropic",
+      "title": "Cardinal Directions and Ordinal Directions",
+      "summary": "Cardinal directions are the four main points of a compass: north (N), east (E), south (S), and west (W). These four directions are also known as cardinal points.",
+      "url": "https://www.geographyrealm.com/cardinal-directions-ordinal-directions/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-07T18:23:22.000Z",
+      "why": null,
+      "ago": "4 天前"
+    },
+    {
+      "title": "Inside Anthropic \\ Our new podcast",
       "summary": "On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way.",
       "url": "https://www.anthropic.com/podcast",
       "source": "Anthropic",
@@ -48,7 +70,18 @@
       "group": "ai",
       "published": "2026-12-11T13:58:45.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "16 小時前"
+    },
+    {
+      "title": "Inside Anthropic \\ Episode 1",
+      "summary": "Hey, I’m Alex Albert, and I’ve been here at Anthropic for a few years. Back when I started, the company was really small, like roughly 150 to 200 people.",
+      "url": "https://www.anthropic.com/podcast/welcome-to-anthropic",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-11T14:04:16.000Z",
+      "why": null,
+      "ago": "16 小時前"
     },
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -59,29 +92,7 @@
       "group": "ai",
       "published": "2026-12-11T07:22:11.000Z",
       "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Understanding the acceleration in AI capabilities",
-      "summary": "Charles I. Jones, Johannes Hermle, Benjamin F.",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-10T22:05:24.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Recursive Self-Improvement and the Pace of AI Progress",
-      "summary": "This paper uses an economic model of recursive self-improvement (RSI) to interpret the recent acceleration in Anthropic’s version of the Epoch Capabilities Index (AECI), an overall measure of AI performance.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-04",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-10T22:13:54.000Z",
-      "why": null,
-      "ago": "21 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "Inside Anthropic \\ Episode 2",
@@ -92,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-11T14:04:15.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
@@ -101,9 +112,20 @@
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-11T03:20:46.000Z",
+      "published": "2026-12-12T05:43:47.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "29 分鐘前"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-11T19:00:00.000Z",
+      "why": null,
+      "ago": "11 小時前"
     }
   ],
   "errors": []
