@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-12T11:54:05.532Z",
-  "updatedLocal": "2026/12/12 19:54:05",
+  "updated": "2026-12-12T17:51:39.532Z",
+  "updatedLocal": "2026/12/13 01:51:39",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's head of short-term portfolio management.",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-12T16:00:01.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
     {
       "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "summary": "Chicago Federal Reserve President Austan Goolsbee said Friday he's worried that inflation could be getting worse in some critical areas.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-11T19:52:02.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
@@ -26,29 +37,7 @@
       "group": null,
       "published": "2026-12-11T20:37:45.000Z",
       "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-12T02:30:00.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-12T02:01:00.000Z",
-      "why": null,
-      "ago": "10 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -57,64 +46,75 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-12T01:31:00.000Z",
+      "published": "2026-12-12T17:45:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "7 分鐘前"
     },
     {
-      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-12T01:02:00.000Z",
+      "published": "2026-12-12T17:30:00.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "22 分鐘前"
     },
     {
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T22:33:00.000Z",
+      "published": "2026-12-12T17:27:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "25 分鐘前"
     },
     {
-      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T22:27:00.000Z",
+      "published": "2026-12-12T17:00:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "52 分鐘前"
     },
     {
-      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T22:23:00.000Z",
+      "published": "2026-12-12T16:35:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "1 小時前"
     },
     {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-11T22:08:00.000Z",
+      "published": "2026-12-12T16:06:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-12T15:33:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
     }
   ],
   "errors": [
