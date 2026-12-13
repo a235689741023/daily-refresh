@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-13T09:42:48.051Z",
-  "updatedLocal": "2026/12/13 17:42:48",
+  "updated": "2026-12-13T17:11:03.397Z",
+  "updatedLocal": "2026/12/14 01:11:03",
   "digest": null,
   "watch": [],
   "items": [
@@ -19,25 +19,14 @@
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-      "summary": "Originally posted 12/9/2026, updated 12-10-2026 On December 9, 2026, Searchlight Cyber/AssetNote and OpenAI security researchers announced a critical severity vulnerability in ASP.",
+      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "The Most Observed Planet is our Earth from Space",
-      "summary": "The Most Observed Planet is our Earth from Space # The Most Observed Planet is our Earth from Space Ahead of the ** **, taking place in New Delhi this December, **Dr. Naoko Sugita, Program Manager, Earth Observation Program Strategy Office / Earth Observation Research Center, JAXA**, speaks with Yash Agarwal about three decades of observing Earth from orbit.",
-      "url": "https://geospatialworld.net/videos/the-most-observed-planet-is-our-earth-from-space/",
-      "source": "Geospatial World",
-      "tag": "產業",
-      "group": "gis",
-      "published": "2026-12-08T10:22:09.000Z",
-      "why": null,
-      "ago": "5 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -59,7 +48,18 @@
       "group": "ai",
       "published": "2026-12-13T09:06:45.000Z",
       "why": null,
-      "ago": "36 分鐘前"
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Andy Burnham heads to G20 summit seeking global AI safety deal as Britain targets 2027 agreement",
+      "summary": null,
+      "url": "https://t.co/Z8mfDInjuC",
+      "source": "Howl.Link",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-13T15:24:24.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "Carney puts frontier AI risk cooperation on Canada’s Miami G20 agenda",
@@ -70,7 +70,18 @@
       "group": "ai",
       "published": "2026-12-12T20:21:39.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "21 小時前"
+    },
+    {
+      "title": "Gavin Weinberg and Jasmine Wang bring AI safety to Encode",
+      "summary": "Gavin Weinberg and Jasmine Wang announced on December 7 their move to Encode, an organization that pushes for AI safety laws in the United States.",
+      "url": "https://observatorioblockchain.com/en/ai/gavin-weinberg-jasmine-wang-seguridad-ia-encode/",
+      "source": "Observatorio Blockchain",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-13T15:12:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "Former OpenAI and Anthropic staff join Encode to press for AI safety laws",
@@ -81,7 +92,18 @@
       "group": "ai",
       "published": "2026-12-12T22:32:54.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "19 小時前"
+    },
+    {
+      "title": "Carney heading to Miami today for Trump’s G20 summit to push for AI safety",
+      "summary": "* Show Northern Ontario sub sections Northern Ontario * Show CTV Shopping Trends sub sections CTV Shopping Trends Share current article via Email Share current article via X Share current article via Reddit Share current article via LinkedIn # Carney heading to Miami today for Trump’s G20 summit to push for AI safety Published:December 13, 2026 at 7:28a.",
+      "url": "https://www.ctvnews.ca/canada/article/carney-heading-to-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/",
+      "source": "CTV News",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-13T12:28:36.000Z",
+      "why": null,
+      "ago": "5 小時前"
     }
   ],
   "errors": []
