@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-13T04:57:05.839Z",
-  "updatedLocal": "2026/12/13 12:57:05",
+  "updated": "2026-12-13T09:42:48.051Z",
+  "updatedLocal": "2026/12/13 17:42:48",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-11T17:24:26.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "打造低碳轉型營運環境 玉山再度榮獲淨零標章銀級肯定",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-12T08:17:59.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "UK Government sets out energy resilience plan as global warming intensifies",
@@ -73,39 +73,6 @@
       "ago": "2 天前"
     },
     {
-      "title": "Building resiliency: Two-thirds of sustainability practitioners concerned about the value of their work",
-      "summary": null,
-      "url": "https://www.edie.net/building-resiliency-two-thirds-of-sustainability-practitioners-concerned-about-the-value-of-their-work/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-11T09:00:36.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Apply now: Entries open for the edie Awards 2027",
-      "summary": null,
-      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-11T08:32:41.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "THIS JANUARY: How to scale renewable electricity across the value chain",
-      "summary": null,
-      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-11T07:18:05.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
       "title": "從碳費走向碳市場！台灣啟動碳交易試行平台 為期兩年",
       "summary": "台灣碳權交易所今舉辦「台灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，環境部表示，試行兩年期間的拍賣及交易均不涉及實際金流收付，未來ETS制度正式上路時，將做好與碳費制度的銜接，確保同一事業無須同時承擔碳費與排放交易制度的遵約負擔。",
       "url": "https://money.udn.com/money/story/5607/9935158",
@@ -113,6 +80,39 @@
       "tag": "台灣",
       "group": null,
       "published": "2026-12-11T14:00:03.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "台灣碳市場邁新里程碑 明年3月19家企業優先試行拍賣 2028年正式交易",
+      "summary": "Learn More]( \"Search for new SUV prices\") Learn More]( \"Search for top senior phone plans\") * 發佈時間：2026/12/11 20:00 更新時間：2026/12/11 20:00 * 加入 Google 首選 請點選打勾將民視新聞網設為首選來源，在 Google 上查看更多我們的精彩報導。",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C11F08M1",
+      "source": "民視新聞網",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-11T12:00:03.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "助攻減碳ETS試行平台啟動 明年拍賣先行",
+      "summary": null,
+      "url": "https://www.sjtv.com.tw/articles/131621?lang\\=en",
+      "source": "信吉衛視+",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-11T11:56:08.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "彭啓明：減碳從成本變機會提升淨零競爭力| 生活",
+      "summary": "（中央社記者 汪淑芬 台北11日電）環境部長彭啓明今天出席「台灣碳交易試行平台啟動典禮」，他說，希望將減碳從成本變成機會，讓台灣的淨零轉型，走成一條有競爭力的路。彭啓明說，碳費制度建立後，台灣第一次讓碳排放有了明確的價格，企業在做每一個決策時都必須把碳成本算進去。",
+      "url": "https://www.cna.com.tw/news/ahel/202612110246.aspx",
+      "source": "中央社 CNA",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-11T11:18:00.000Z",
       "why": null,
       "ago": "2 天前"
     }
