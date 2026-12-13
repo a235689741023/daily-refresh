@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-12T17:51:39.532Z",
-  "updatedLocal": "2026/12/13 01:51:39",
+  "updated": "2026-12-13T04:57:05.839Z",
+  "updatedLocal": "2026/12/13 12:57:05",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-08T10:22:09.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -51,81 +51,59 @@
       "ago": "4 天前"
     },
     {
-      "title": "Cardinal Directions and Ordinal Directions",
-      "summary": "Cardinal directions are the four main points of a compass: north (N), east (E), south (S), and west (W). These four directions are also known as cardinal points.",
-      "url": "https://www.geographyrealm.com/cardinal-directions-ordinal-directions/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-07T18:23:22.000Z",
-      "why": null,
-      "ago": "5 天前"
-    },
-    {
       "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
       "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
       "url": "https://alignment.anthropic.com/2026/hhh-robots/",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-12T05:43:47.000Z",
+      "published": "2026-12-12T22:45:59.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "6 小時前"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "Carney puts frontier AI risk cooperation on Canada’s Miami G20 agenda",
+      "summary": "Editorial · CASRAI · AI and ML research outputs Canada will push for international cooperation on frontier AI risks at the December 14–15 G20 summit in Miami.",
+      "url": "https://casrai.org/news/carney-g20-miami-frontier-ai-risk-cooperation-2026",
+      "source": "CASRAI",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-11T19:00:00.000Z",
+      "published": "2026-12-12T20:21:39.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "9 小時前"
     },
     {
-      "title": "Inside Anthropic \\ Episode 1",
-      "summary": "Hey, I’m Alex Albert, and I’ve been here at Anthropic for a few years. Back when I started, the company was really small, like roughly 150 to 200 people.",
-      "url": "https://www.anthropic.com/podcast/welcome-to-anthropic",
-      "source": "Anthropic",
-      "tag": "模型",
+      "title": "White House weighs industry-funded AI safety institute, Politico reports",
+      "summary": "Editorial · CASRAI · AI and ML research outputs Politico reports the White House is reviewing an industry-funded AI safety institute proposed by Hoover’s Philip Zelikow.",
+      "url": "https://casrai.org/news/white-house-industry-funded-ai-safety-institute-review-2026",
+      "source": "CASRAI",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-11T14:04:16.000Z",
+      "published": "2026-12-12T23:38:03.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Former OpenAI and Anthropic staff join Encode to press for AI safety laws",
+      "summary": "Editorial · CASRAI · AI and ML research outputs Gavin Weinberg and Jasmine Wang joined Encode to support AI safety legislation and pacing, with California an immediate focus.",
+      "url": "https://casrai.org/news/encode-safety-insiders-legislation-2026",
+      "source": "CASRAI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-12T22:32:54.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Unions Back Frontier AI Freeze Letter to Schumer (Dec 2026)",
+      "summary": "On December 10, 2026, a coalition of labor unions and progressive groups told incoming Democratic leaders to freeze frontier artificial intelligence development until federal safeguards exist.",
+      "url": "https://explainx.ai/blog/labor-unions-guardrails-action-frontier-ai-freeze-letter-december-2026",
+      "source": "explainx.ai",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-12T00:00:00.000Z",
       "why": null,
       "ago": "昨日"
-    },
-    {
-      "title": "Inside Anthropic \\ Episode 2",
-      "summary": "With Alex Albert, Stuart Ritchie, Eric Kauderer-Abrams, Nick Perry, Matt Durrant, Peter Yoon, and Emmanuel Ameisen This is the story of how one of the mightiest weapons against disease was forged.",
-      "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-11T14:04:15.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Inside Anthropic \\ Our new podcast",
-      "summary": "On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way.",
-      "url": "https://www.anthropic.com/podcast",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-11T13:58:45.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-11T18:23:07.000Z",
-      "why": null,
-      "ago": "23 小時前"
     }
   ],
   "errors": []
