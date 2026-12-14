@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-14T04:01:20.084Z",
-  "updatedLocal": "2026/12/14 12:01:20",
+  "updated": "2026-12-14T10:03:29.518Z",
+  "updatedLocal": "2026/12/14 18:03:29",
   "digest": null,
   "watch": [],
   "items": [
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-08T19:58:18.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "Cardinal Directions and Ordinal Directions",
@@ -59,7 +59,40 @@
       "group": "gis",
       "published": "2026-12-07T18:23:22.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "7 天前"
+    },
+    {
+      "title": "What the EU AI Act means for hospitals - healthcare-in-europe.com",
+      "summary": "The session was hosted and moderated by Dmitry Etin, founder of etza GmbH, a health data governance advisory firm based in Austria.",
+      "url": "https://healthcare-in-europe.com/en/news/eu-ai-act-meaning-for-hospitals.html",
+      "source": "AI 政策",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-14T07:01:07.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "State Governments Take Direct Action on AI Safety Regulation",
+      "summary": "State governments including California and Virginia are taking direct action as the Donald Trump administration and Congress have shown passivity toward artificial intelligence (AI) safety regulation.",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/14/6PS3PSKNGFEZ3CE5LMZF4GSTPM/",
+      "source": "조선일보",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-14T06:03:22.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "SAFE AI Act Draft Would Hold AI Labs Liable Regardless of Care as Coalition Urges Congress to Act",
+      "summary": "Civil society groups sent congressional leaders a letter urging the 120th Congress on Friday, Dec. 11, to take up the SAFE AI Act, a House discussion draft that would hold developers of the largest AI models liable \"regardless of the degree of care exercised\" for reasonably foreseeable injuries to third parties.",
+      "url": "https://www.techtimes.com/articles/332538/20261214/safe-ai-act-draft-would-hold-ai-labs-liable-regardless-care-coalition-urges-congress-act.htm",
+      "source": "Tech Times",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-14T06:55:16.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Microsoft wants a US AI safety law, with government tests, by mid-2027",
@@ -70,18 +103,18 @@
       "group": "ai",
       "published": "2026-12-13T21:02:08.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Andy Burnham heads to G20 summit seeking global AI safety deal as Britain targets 2027 agreement",
-      "summary": null,
+      "summary": "British Prime Minister Andy Burnham is travelling to the United States on December 13, 2026, seeking to build international support for stronger artificial intelligence safety standards at the Group of Twenty leaders’ summit in Miami.",
       "url": "https://t.co/Z8mfDInjuC",
       "source": "Howl.Link",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-13T15:24:24.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Gavin Weinberg and Jasmine Wang bring AI safety to Encode",
@@ -92,40 +125,7 @@
       "group": "ai",
       "published": "2026-12-13T15:12:00.000Z",
       "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Microsoft Urges Congress to Accelerate AI Safety Laws",
-      "summary": "### If you are a visitor of this website: ### If you are the owner of this website: There is an issue between Cloudflare's cache and your origin web server.",
-      "url": "https://demokratis.co.id/en/microsoft-ai-safety-regulation-congress",
-      "source": "Demokratis.co.id",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-13T23:44:00.000Z",
-      "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "Adobe Stock Leads Cash Generative Software Plays as AI Safety Rules Bite",
-      "summary": "AI safety has suddenly moved from tech conferences to prime-time TV, and that spotlight is reshaping how investors think about risk, regulation and which companies could keep generating cash if AI enthusiasm cools.",
-      "url": "https://simplywall.st/stocks/us/software/nasdaq-adbe/adobe/news/adobe-stock-leads-cash-generative-software-plays-as-ai-safet",
-      "source": "Simply Wall St",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-13T19:08:41.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "UK PM Andy Burnham pushes for global AI safety rules at G20",
-      "summary": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution.",
-      "url": "https://twaslnews1.twaslnews.com/9429500/",
-      "source": "شبكة تواصل الإخبارية",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-13T02:29:38.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "19 小時前"
     }
   ],
   "errors": []
