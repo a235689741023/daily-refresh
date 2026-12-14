@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-13T17:11:03.397Z",
-  "updatedLocal": "2026/12/14 01:11:03",
+  "updated": "2026-12-14T04:01:20.084Z",
+  "updatedLocal": "2026/12/14 12:01:20",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,11 +15,11 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
+      "summary": "Originally posted 12/9/2026, updated 12-10-2026 On December 9, 2026, Searchlight Cyber/AssetNote and OpenAI security researchers announced a critical severity vulnerability in ASP.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
       "source": "Esri",
       "tag": "平台",
@@ -27,6 +27,17 @@
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
       "ago": "4 天前"
+    },
+    {
+      "title": "The Most Observed Planet is our Earth from Space",
+      "summary": "The Most Observed Planet is our Earth from Space # The Most Observed Planet is our Earth from Space Ahead of the ** **, taking place in New Delhi this December, **Dr. Naoko Sugita, Program Manager, Earth Observation Program Strategy Office / Earth Observation Research Center, JAXA**, speaks with Yash Agarwal about three decades of observing Earth from orbit.",
+      "url": "https://geospatialworld.net/videos/the-most-observed-planet-is-our-earth-from-space/",
+      "source": "Geospatial World",
+      "tag": "產業",
+      "group": "gis",
+      "published": "2026-12-08T10:22:09.000Z",
+      "why": null,
+      "ago": "6 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -40,15 +51,26 @@
       "ago": "5 天前"
     },
     {
-      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
-      "summary": "Work done during the Anthropic Fellows Program. tl;dr We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios.",
-      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-13T09:06:45.000Z",
+      "title": "Cardinal Directions and Ordinal Directions",
+      "summary": "Cardinal directions are the four main points of a compass: north (N), east (E), south (S), and west (W). These four directions are also known as cardinal points.",
+      "url": "https://www.geographyrealm.com/cardinal-directions-ordinal-directions/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-07T18:23:22.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "6 天前"
+    },
+    {
+      "title": "Microsoft wants a US AI safety law, with government tests, by mid-2027",
+      "summary": null,
+      "url": "https://ppc.land/microsoft-wants-a-us-ai-safety-law-with-government-tests-by-mid-2027/",
+      "source": "PPC Land",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-13T21:02:08.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "Andy Burnham heads to G20 summit seeking global AI safety deal as Britain targets 2027 agreement",
@@ -59,18 +81,7 @@
       "group": "ai",
       "published": "2026-12-13T15:24:24.000Z",
       "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Carney puts frontier AI risk cooperation on Canada’s Miami G20 agenda",
-      "summary": "Editorial · CASRAI · AI and ML research outputs Canada will push for international cooperation on frontier AI risks at the December 14–15 G20 summit in Miami.",
-      "url": "https://casrai.org/news/carney-g20-miami-frontier-ai-risk-cooperation-2026",
-      "source": "CASRAI",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-12T20:21:39.000Z",
-      "why": null,
-      "ago": "21 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Gavin Weinberg and Jasmine Wang bring AI safety to Encode",
@@ -81,29 +92,40 @@
       "group": "ai",
       "published": "2026-12-13T15:12:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Former OpenAI and Anthropic staff join Encode to press for AI safety laws",
-      "summary": "Editorial · CASRAI · AI and ML research outputs Gavin Weinberg and Jasmine Wang joined Encode to support AI safety legislation and pacing, with California an immediate focus.",
-      "url": "https://casrai.org/news/encode-safety-insiders-legislation-2026",
-      "source": "CASRAI",
+      "title": "Microsoft Urges Congress to Accelerate AI Safety Laws",
+      "summary": "### If you are a visitor of this website: ### If you are the owner of this website: There is an issue between Cloudflare's cache and your origin web server.",
+      "url": "https://demokratis.co.id/en/microsoft-ai-safety-regulation-congress",
+      "source": "Demokratis.co.id",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-12T22:32:54.000Z",
+      "published": "2026-12-13T23:44:00.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "4 小時前"
     },
     {
-      "title": "Carney heading to Miami today for Trump’s G20 summit to push for AI safety",
-      "summary": "* Show Northern Ontario sub sections Northern Ontario * Show CTV Shopping Trends sub sections CTV Shopping Trends Share current article via Email Share current article via X Share current article via Reddit Share current article via LinkedIn # Carney heading to Miami today for Trump’s G20 summit to push for AI safety Published:December 13, 2026 at 7:28a.",
-      "url": "https://www.ctvnews.ca/canada/article/carney-heading-to-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/",
-      "source": "CTV News",
+      "title": "Adobe Stock Leads Cash Generative Software Plays as AI Safety Rules Bite",
+      "summary": "AI safety has suddenly moved from tech conferences to prime-time TV, and that spotlight is reshaping how investors think about risk, regulation and which companies could keep generating cash if AI enthusiasm cools.",
+      "url": "https://simplywall.st/stocks/us/software/nasdaq-adbe/adobe/news/adobe-stock-leads-cash-generative-software-plays-as-ai-safet",
+      "source": "Simply Wall St",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-13T12:28:36.000Z",
+      "published": "2026-12-13T19:08:41.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "9 小時前"
+    },
+    {
+      "title": "UK PM Andy Burnham pushes for global AI safety rules at G20",
+      "summary": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution.",
+      "url": "https://twaslnews1.twaslnews.com/9429500/",
+      "source": "شبكة تواصل الإخبارية",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-13T02:29:38.000Z",
+      "why": null,
+      "ago": "昨日"
     }
   ],
   "errors": []

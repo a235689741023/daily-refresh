@@ -1,32 +1,54 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-13T17:11:03.397Z",
-  "updatedLocal": "2026/12/14 01:11:03",
+  "updated": "2026-12-14T04:01:20.084Z",
+  "updatedLocal": "2026/12/14 12:01:20",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "summary": "The bull market may be showing signs of late-cycle behavior, according to Janus Henderson Investors' Michael Contopoulos.",
-      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "summary": "An unprecedented White House hearing scheduled for Monday to weigh mortgage fraud allegations against Federal Reserve Governor Lisa Cook will put the spotlight on President Donald Trump 's continued challenges to Fed independence.",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-12T18:00:01.000Z",
+      "published": "2026-12-13T22:47:31.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "5 小時前"
     },
     {
-      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's head of short-term portfolio management.",
-      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "source": "CNBC Markets",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-12T16:00:01.000Z",
+      "published": "2026-12-13T18:15:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-13T18:00:00.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
+    {
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-13T17:30:00.000Z",
+      "why": null,
+      "ago": "11 小時前"
     },
     {
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -37,7 +59,7 @@
       "group": null,
       "published": "2026-12-13T17:00:00.000Z",
       "why": null,
-      "ago": "11 分鐘前"
+      "ago": "11 小時前"
     },
     {
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
@@ -48,7 +70,7 @@
       "group": null,
       "published": "2026-12-13T16:25:00.000Z",
       "why": null,
-      "ago": "46 分鐘前"
+      "ago": "12 小時前"
     },
     {
       "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
@@ -59,62 +81,40 @@
       "group": null,
       "published": "2026-12-13T15:56:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-      "summary": "## Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch Choose MarketWatch as a favorite source of financial news Micron Technology is expected to be the biggest driver of profit gains for the S&P 500 index this year.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-13T15:00:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-      "summary": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-13T14:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "14 小時前"
     },
     {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
+      "url": "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/",
+      "source": "Reuters",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-12T23:00:00.000Z",
+      "published": "2026-12-13T16:46:35.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "summary": "## ‘I finally decided on two separate brokerage accounts’ Choose MarketWatch as a favorite source of financial news Last May, I emailed you seeking guidance on the best ways to prepare gifts for my grandsons ( ).",
-      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-12T22:30:00.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-12T19:50:00.000Z",
-      "why": null,
-      "ago": "21 小時前"
+      "ago": "11 小時前"
     }
   ],
   "errors": [
