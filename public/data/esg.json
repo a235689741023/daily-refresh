@@ -1,11 +1,88 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-14T10:03:29.518Z",
-  "updatedLocal": "2026/12/14 18:03:29",
+  "updated": "2026-12-14T18:45:42.273Z",
+  "updatedLocal": "2026/12/15 02:45:42",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Climate risk is a translation problem. Here’s what CSOs need to know",
+      "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis .",
+      "url": "https://trellis.net/article/climate-risk-translation-problem-csos-need-know/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T18:45:14.000Z",
+      "why": null,
+      "ago": "剛剛"
+    },
+    {
+      "title": "Why DuPont is creating carbon footprints for every product",
+      "summary": "DuPont’s decision to adopt a second round of science-based emissions reduction targets was largely motivated by customer interest.",
+      "url": "https://trellis.net/article/dupont-product-carbon-footprints/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T13:56:08.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "How could Reform UK’s plan to scrap clean energy subsidies cost the UK £18.8bn a year?",
+      "summary": null,
+      "url": "https://www.edie.net/how-could-reform-uks-plan-to-scrap-clean-energy-subsidies-cost-the-uk-18-8bn-a-year/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T16:59:02.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "In numbers: How are supermarkets progressing on plastic?",
+      "summary": null,
+      "url": "https://www.edie.net/in-numbers-how-are-supermarkets-progressing-on-plastic/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T15:53:13.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "CBI calls on Burnham to cut energy costs in 10-Year Plan",
+      "summary": null,
+      "url": "https://www.edie.net/cbi-calls-on-burnham-to-cut-energy-costs-in-10-year-plan/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T13:22:21.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Apply now: Entries open for the edie Awards 2027",
+      "summary": null,
+      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T08:32:41.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
+    {
+      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
+      "summary": null,
+      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-14T07:18:05.000Z",
+      "why": null,
+      "ago": "11 小時前"
+    },
     {
       "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
       "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry.",
@@ -15,7 +92,7 @@
       "group": null,
       "published": "2026-12-14T01:01:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "樹冠危機：寸土寸金的東京，留下都市林有多難？",
@@ -26,7 +103,7 @@
       "group": null,
       "published": "2026-12-14T02:00:10.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "二氧化碳捕捉後封存場址政策環評通過 八大面向把關場址開發",
@@ -37,85 +114,14 @@
       "group": null,
       "published": "2026-12-14T06:49:53.000Z",
       "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "離岸風電開發不再靠躉購 直接售電給企業將成主流",
-      "summary": "台灣透過「先示範、次潛力、後區塊」3階段策略推動離岸風電發展，自2017年完成首2座示範風機以來，如今已設置超過500座風機、總裝置容量來到5GW（百萬瓩）。隨著產業規模擴大，第三階段區塊開發案場已不再由躉購制度（FIT）支持，轉向由企業購售電契約（CPPA）支撐收益的商業模式。",
-      "url": "https://e-info.org.tw/node/244191",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T06:49:53.000Z",
-      "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "明年首度推示範案 浮動式風電躉購費率草案每度8.4266元 業者指不易融資",
-      "summary": "離岸風電持續往深水海域拓展，政府首度公布浮動式離岸風電躉購費率。台灣浮動式離岸風電示範計畫預計明（2027）年選商，經濟部提出每度8.4266元的躉購費率草案。不過多家業者認為費率低於國際水準，且台灣須面對颱風、地震及強烈海流等挑戰，呼籲費率充分反映開發風險與通膨成本，避免影響示範案融資及業者參標。",
-      "url": "https://e-info.org.tw/node/244201",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T05:29:46.000Z",
-      "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "花蓮檢出10例野生動物狂犬病陽性、日本獼猴寶寶Panchi驟逝、英國再發五張離岸碳封存新執照",
-      "summary": "台東焚化爐9日深夜排放黑煙，縣議員簡維國指排放一氧化碳飆破法規標準4倍，要求停爐全面檢修；台東縣環保局表示，1個爐已完成檢修，11日早先啟動。台東縣垃圾焚化廠9日晚間再發生排放超標事件，根據台東縣廢棄物能資源中心即時監測數據顯示，P101排放口一氧化碳（CO）於9日晚上7時30分飆升至518.14ppm，超過法規標準120ppm，達4.3倍，更超過環評承諾標準60ppm，達8.6倍。",
-      "url": "https://e-info.org.tw/node/244199",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T02:39:37.000Z",
-      "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "「台灣全民安全包」來了！ 買了空包還要裝哪些東西？ 三種情境一次看",
-      "summary": "面對出奇不意的災害，你準備好防災包了嗎？經濟部產業發展署11日推出「台灣全民安全包」，由台灣設計研究院參考俗稱「小橘書」的《臺灣全民安全指引》設計，18日起在全家、全聯、萬家福開放預購。包款為空包販售，物資須自行準備。防災專家則分享三種準備方式，並強調物資應每半年檢查、更新，也要依個人需求配置。",
-      "url": "https://e-info.org.tw/node/244202",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T05:49:46.000Z",
-      "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "台灣開徵碳費 碳匯市場與部落關係一次看",
-      "summary": "臺灣今年已經正式啟動碳費制度，首波針對年碳排2.5萬噸以上的大廠開徵，原民會也開始實施碳匯示範場域計畫，而碳匯市場和部落又有什麼關係，部落是否能一步步走向碳權交易，我們請Iku用淺顯易懂的方式，來告訴族人朋友。全球暖化造成極端氣候，這幾年大家一定都很有感覺，颱風一來雨就下得特別急，常常一夕之間，部落的路就斷掉，農作物也跟著泡湯了。",
-      "url": "https://news.ipcf.org.tw/217624",
-      "source": "原住民族文化事業基金會",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T04:23:00.000Z",
-      "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "亞泥加入綠色成長聯盟 率先參與ETS試行 迎接碳交易新制",
-      "summary": "【理財周刊記者顏瓊真報導】環境部規劃於2027至2028年試行台灣排放交易制度，並透過「TW ETS試行平台」進行模擬拍賣及交易，目前已號召19家企業共同宣布「TW ETS試行平台」啟用，亞泥積極響應，加入碳交易制度模擬試行行列。",
-      "url": "https://www.taiwanhot.net/news/1157047/%E4%BA%9E%E6%B3%A5%E5%8A%A0%E5%85%A5%E7%B6%A0%E8%89%B2%E6%88%90%E9%95%B7%E8%81%AF%E7%9B%9F+%E7%8E%87%E5%85%88%E5%8F%83%E8%88%87ETS%E8%A9%A6%E8%A1%8C+%E8%BF%8E%E6%8E%A5%E7%A2%B3%E4%BA%A4%E6%98%93%E6%96%B0%E5%88%B6",
-      "source": "台灣好新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T09:01:31.000Z",
-      "why": null,
-      "ago": "1 小時前"
-    },
-    {
-      "title": "台灣能源9成5靠進口，減碳成了國安題！清大學者5大建議，看懂淨零路徑如何調整",
-      "summary": "2026年9月聯合國氣候高峰會落幕後，全球減碳承諾仍不足以達成溫控目標。聯合國環境規畫署（UNEP）在10月報告指出，若維持現行政策，這個世紀升溫可能達2.8℃；即使各國自定貢獻（NDC）全數落實，並持續類似努力，也只能將升溫限制在2.6℃，而美國退出《巴黎協定》正是預測惡化的原因之一。",
-      "url": "https://www.bnext.com.tw/article/93459/taiwan-energy-security-net-zero-pathway",
-      "source": "數位時代",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-14T04:30:00.000Z",
-      "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ESG Today",
+      "url": "https://news.google.com/rss/search?q=site%3Aesgtoday.com&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 429 Too Many Requests"
+    }
+  ]
 }

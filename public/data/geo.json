@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-14T10:03:29.518Z",
-  "updatedLocal": "2026/12/14 18:03:29",
+  "updated": "2026-12-14T18:45:42.273Z",
+  "updatedLocal": "2026/12/15 02:45:42",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "The Most Observed Planet is our Earth from Space",
@@ -51,81 +51,70 @@
       "ago": "6 天前"
     },
     {
-      "title": "Cardinal Directions and Ordinal Directions",
-      "summary": "Cardinal directions are the four main points of a compass: north (N), east (E), south (S), and west (W). These four directions are also known as cardinal points.",
-      "url": "https://www.geographyrealm.com/cardinal-directions-ordinal-directions/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-07T18:23:22.000Z",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s ⁠ (opens in a new window) journey across the globe.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-14T20:00:00.000Z",
       "why": null,
-      "ago": "7 天前"
+      "ago": "剛剛"
     },
     {
-      "title": "What the EU AI Act means for hospitals - healthcare-in-europe.com",
-      "summary": "The session was hosted and moderated by Dmitry Etin, founder of etza GmbH, a health data governance advisory firm based in Austria.",
-      "url": "https://healthcare-in-europe.com/en/news/eu-ai-act-meaning-for-hospitals.html",
-      "source": "AI 政策",
-      "tag": "政策",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-14T07:01:07.000Z",
-      "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "State Governments Take Direct Action on AI Safety Regulation",
-      "summary": "State governments including California and Virginia are taking direct action as the Donald Trump administration and Congress have shown passivity toward artificial intelligence (AI) safety regulation.",
-      "url": "https://www.chosun.com/english/industry-en/2026/12/14/6PS3PSKNGFEZ3CE5LMZF4GSTPM/",
-      "source": "조선일보",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-14T06:03:22.000Z",
-      "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "SAFE AI Act Draft Would Hold AI Labs Liable Regardless of Care as Coalition Urges Congress to Act",
-      "summary": "Civil society groups sent congressional leaders a letter urging the 120th Congress on Friday, Dec. 11, to take up the SAFE AI Act, a House discussion draft that would hold developers of the largest AI models liable \"regardless of the degree of care exercised\" for reasonably foreseeable injuries to third parties.",
-      "url": "https://www.techtimes.com/articles/332538/20261214/safe-ai-act-draft-would-hold-ai-labs-liable-regardless-care-coalition-urges-congress-act.htm",
-      "source": "Tech Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-14T06:55:16.000Z",
-      "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "Microsoft wants a US AI safety law, with government tests, by mid-2027",
-      "summary": null,
-      "url": "https://ppc.land/microsoft-wants-a-us-ai-safety-law-with-government-tests-by-mid-2027/",
-      "source": "PPC Land",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-13T21:02:08.000Z",
-      "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Andy Burnham heads to G20 summit seeking global AI safety deal as Britain targets 2027 agreement",
-      "summary": "British Prime Minister Andy Burnham is travelling to the United States on December 13, 2026, seeking to build international support for stronger artificial intelligence safety standards at the Group of Twenty leaders’ summit in Miami.",
-      "url": "https://t.co/Z8mfDInjuC",
-      "source": "Howl.Link",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-13T15:24:24.000Z",
+      "published": "2026-12-14T00:00:00.000Z",
       "why": null,
       "ago": "19 小時前"
     },
     {
-      "title": "Gavin Weinberg and Jasmine Wang bring AI safety to Encode",
-      "summary": "Gavin Weinberg and Jasmine Wang announced on December 7 their move to Encode, an organization that pushes for AI safety laws in the United States.",
-      "url": "https://observatorioblockchain.com/en/ai/gavin-weinberg-jasmine-wang-seguridad-ia-encode/",
-      "source": "Observatorio Blockchain",
+      "title": "The AI clone economy",
+      "summary": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-14T18:07:49.000Z",
+      "why": null,
+      "ago": "38 分鐘前"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-14T10:00:00.000Z",
+      "why": null,
+      "ago": "9 小時前"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms.",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA Blog",
+      "tag": "基建",
+      "group": "ai",
+      "published": "2026-12-14T17:00:57.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "White House Weighs $200 Million AI Safety Institute",
+      "summary": "The White House is reviewing a proposal that would put technology companies on the hook for at least $200 million next year to fund an independent nonprofit that would set safety standards for artificial intelligence (AI) and examine how developers test their most powerful models.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/white-house-weighs-200-million-ai-safety-institute/",
+      "source": "PYMNTS.com",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-13T15:12:00.000Z",
+      "published": "2026-12-14T16:47:54.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "2 小時前"
     }
   ],
   "errors": []
