@@ -1,11 +1,33 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-14T18:45:42.273Z",
-  "updatedLocal": "2026/12/15 02:45:42",
+  "updated": "2026-12-15T10:22:20.108Z",
+  "updatedLocal": "2026/12/15 18:22:20",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected across various portions of the world's second largest economy.",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-15T03:30:00.000Z",
+      "why": null,
+      "ago": "7 小時前"
+    },
+    {
+      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "summary": "A bipartisan coalition of 24 states on Monday sued the Commodity Futures Trading Commission over its newly finalized rules for prediction markets.",
+      "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-15T00:06:26.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
     {
       "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
       "summary": "The massive surge in artificial intelligence infrastructure spending underpinning U.S. economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert , JPMorgan Chase global head of mergers and acquisitions, told CNBC.",
@@ -15,7 +37,7 @@
       "group": null,
       "published": "2026-12-14T14:35:08.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
@@ -26,7 +48,7 @@
       "group": null,
       "published": "2026-12-14T14:31:33.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -37,7 +59,7 @@
       "group": null,
       "published": "2026-12-14T11:07:32.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
@@ -48,7 +70,7 @@
       "group": null,
       "published": "2026-12-14T14:21:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
@@ -59,62 +81,40 @@
       "group": null,
       "published": "2026-12-14T13:08:20.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+      "summary": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook Choose MarketWatch as a favorite source of financial news # JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook ## Why Wall Street’s bullish 2027 stock-market forecasts are starting to crack before the new year even begins Choose MarketWatch as a favorite source of financial news JPMorgan and Jefferies decided their initial takes on the S&P 500 for 2027 looked off target.",
+      "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-14T18:45:00.000Z",
+      "published": "2026-12-15T10:16:00.000Z",
       "why": null,
-      "ago": "剛剛"
+      "ago": "6 分鐘前"
     },
     {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-14T18:00:00.000Z",
+      "published": "2026-12-15T10:15:00.000Z",
       "why": null,
-      "ago": "46 分鐘前"
+      "ago": "7 分鐘前"
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "summary": "Why Oracle’s earnings beat could bring good news for the AI trade Choose MarketWatch as a favorite source of financial news # Why Oracle’s earnings beat could bring good news for the AI trade ## Oracle’s second-quarter results show investors that the company is executing quickly on building data centers and bringing them online Choose MarketWatch as a favorite source of financial news Oracle removed certain contracts under U.S. Commerce Department rules restricting remote access to advanced chips, though management said it has since replaced the full amount with new signings.",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-14T17:31:00.000Z",
+      "published": "2026-12-15T09:34:00.000Z",
       "why": null,
-      "ago": "1 小時前"
-    },
-    {
-      "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-14T17:00:00.000Z",
-      "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-14T16:46:00.000Z",
-      "why": null,
-      "ago": "2 小時前"
+      "ago": "48 分鐘前"
     }
   ],
   "errors": [
