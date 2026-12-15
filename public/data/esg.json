@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-15T16:06:04.084Z",
-  "updatedLocal": "2026/12/16 00:06:04",
+  "updated": "2026-12-15T22:46:57.399Z",
+  "updatedLocal": "2026/12/16 06:46:57",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Updated: Sustainability tools to use in 2026",
+      "summary": "Welcome to the Trellis roundup of new products and services for sustainability professionals, as chosen by our editorial team.",
+      "url": "https://trellis.net/article/corporate-sustainability-tools-to-use/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T22:00:58.000Z",
+      "why": null,
+      "ago": "46 分鐘前"
+    },
     {
       "title": "What the bellwether profession is saying about sustainability in 2027",
       "summary": "Want to know what’s ahead? Try asking a recruiter. Hiring trends can be a bellwether for a sector’s prospects. And recruiters are in regular contact with the communities they serve.",
@@ -15,29 +26,40 @@
       "group": null,
       "published": "2026-12-15T11:00:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Climate risk is a translation problem. Here’s what CSOs need to know",
-      "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis .",
+      "summary": "In 2024, ski travel company Vail Resorts cut its full-year net income guidance twice, by roughly $100 million in all, or about 40 percent of its original forecast.",
       "url": "https://trellis.net/article/climate-risk-translation-problem-csos-need-know/",
       "source": "Trellis",
       "tag": "國際",
       "group": null,
       "published": "2026-12-14T18:45:14.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Why DuPont is creating carbon footprints for every product",
-      "summary": "DuPont’s decision to adopt a second round of science-based emissions reduction targets was largely motivated by customer interest.",
-      "url": "https://trellis.net/article/dupont-product-carbon-footprints/",
-      "source": "Trellis",
+      "title": "‘A Limited Waste Act’: Green groups say EU Circular Economy Act starts too late",
+      "summary": null,
+      "url": "https://www.edie.net/a-limited-waste-act-green-groups-say-eu-circular-economy-act-starts-too-late/",
+      "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-14T13:56:08.000Z",
+      "published": "2026-12-15T17:19:28.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Kew launches global seed bank initiative to strengthen food resilience against climate change",
+      "summary": null,
+      "url": "https://www.edie.net/kew-launches-global-seed-bank-initiative-to-strengthen-food-resilience-against-climate-change/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T16:34:10.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Can the UK and EU afford to weaken their EV ambitions?",
@@ -48,7 +70,7 @@
       "group": null,
       "published": "2026-12-15T14:54:45.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "UN Global Compact: Businesses boost ESG governance but lag on Scope 3 action",
@@ -59,7 +81,7 @@
       "group": null,
       "published": "2026-12-15T13:48:04.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "UK shifts Hydrogen Strategy to target hard-to-abate industries",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-15T12:08:55.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-15T10:18:05.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-15T08:32:41.000Z",
       "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "Mars-Danone’s $2.8m regen ag programme and BYD’s ultra-rapid EV chargers UK rollout: The sustainability success stories of the week",
-      "summary": null,
-      "url": "https://www.edie.net/mars-danones-2-8m-regen-ag-programme-and-byds-ultra-rapid-ev-chargers-uk-rollout-the-sustainability-success-stories-of-the-week/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-15T00:28:58.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "How could Reform UK’s plan to scrap clean energy subsidies cost the UK £18.8bn a year?",
-      "summary": null,
-      "url": "https://www.edie.net/how-could-reform-uks-plan-to-scrap-clean-energy-subsidies-cost-the-uk-18-8bn-a-year/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-14T16:59:02.000Z",
-      "why": null,
-      "ago": "23 小時前"
+      "ago": "14 小時前"
     }
   ],
   "errors": []

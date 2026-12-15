@@ -1,11 +1,33 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-15T16:06:04.084Z",
-  "updatedLocal": "2026/12/16 00:06:04",
+  "updated": "2026-12-15T22:46:57.399Z",
+  "updatedLocal": "2026/12/16 06:46:57",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "summary": "As the major U.S. stock averages continue to sell off and notable tech names falter , traders on prediction market platforms see lower odds of the S&P 500 closing out 2026 with a gain.",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-15T19:25:23.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "summary": "New York Federal Reserve President John Williams expressed confidence Tuesday that inflation will continue to drift lower, but said he also sees the central bank needing to continue to raise interest rates.",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-15T20:34:26.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
     {
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected across various portions of the world's second largest economy.",
@@ -15,7 +37,7 @@
       "group": null,
       "published": "2026-12-15T03:30:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
@@ -26,29 +48,7 @@
       "group": null,
       "published": "2026-12-15T00:06:26.000Z",
       "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "summary": "The massive surge in artificial intelligence infrastructure spending underpinning U.S. economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert , JPMorgan Chase global head of mergers and acquisitions, told CNBC.",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-14T14:35:08.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "summary": "St. Louis Fed President Alberto Musalem said Monday he expects additional interest rate hikes will be necessary to get inflation back down to the central bank's goal.",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-14T14:31:33.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "23 小時前"
     },
     {
       "title": "The economy isn't doing Main Street many favors",
@@ -57,9 +57,9 @@
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-15T14:45:59.000Z",
+      "published": "2026-12-15T17:00:32.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "6 小時前"
     },
     {
       "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -70,51 +70,51 @@
       "group": null,
       "published": "2026-12-15T15:45:12.000Z",
       "why": null,
-      "ago": "21 分鐘前"
+      "ago": "7 小時前"
     },
     {
       "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-      "summary": "## Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts Choose MarketWatch as a favorite source of financial news Principal Financial said on Tuesday that its retirement customers can again make transactions following a more than 10-day outage caused by to “ ” on the financial-services company’s network.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T15:47:00.000Z",
+      "published": "2026-12-15T22:30:00.000Z",
       "why": null,
-      "ago": "19 分鐘前"
+      "ago": "17 分鐘前"
     },
     {
-      "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T15:28:00.000Z",
+      "published": "2026-12-15T22:20:00.000Z",
       "why": null,
-      "ago": "38 分鐘前"
+      "ago": "27 分鐘前"
     },
     {
-      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+      "summary": "## The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt Choose MarketWatch as a favorite source of financial news Retirees aren’t the only people who can receive Social Security benefits — their spouses and dependent children can also be eligible for retirement benefits on their records.",
+      "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T15:23:00.000Z",
+      "published": "2026-12-15T21:44:00.000Z",
       "why": null,
-      "ago": "43 分鐘前"
+      "ago": "1 小時前"
     },
     {
-      "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+      "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+      "summary": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger Choose MarketWatch as a favorite source of financial news # Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger ## In public discussions with the president on Tuesday, Energy Secretary Chris Wright said the fusion industry is ‘going to be huge’ Choose MarketWatch as a favorite source of financial news President Donald Trump hosted a plenary session on energy abundance at the 2026 G-20 Leaders’ Summit at Trump National Doral Miami on Tuesday Photo: Getty Images President Donald Trump on Tuesday talked up the potential of the nuclear-fusion industry at an international summit, with his remarks coming one day after his Trump Media & Technology Group took a big step toward merging with a fusion company.",
+      "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T15:22:00.000Z",
+      "published": "2026-12-15T21:24:00.000Z",
       "why": null,
-      "ago": "44 分鐘前"
+      "ago": "1 小時前"
     }
   ],
   "errors": [

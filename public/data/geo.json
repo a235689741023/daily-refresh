@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-15T16:06:04.084Z",
-  "updatedLocal": "2026/12/16 00:06:04",
+  "updated": "2026-12-15T22:46:57.399Z",
+  "updatedLocal": "2026/12/16 06:46:57",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
+      "summary": "NVIDIA has announced an open toolkit called GeoNeMo , which, it says, will helps developers build agents to speed geospatial intelligence by developing agents that run aboard satellites for time-critical missions.",
+      "url": "https://www.spatialsource.com.au/nvidia-announces-geospatial-agent-toolkit-for-geoint/",
+      "source": "Spatial Source",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-15T21:59:52.000Z",
+      "why": null,
+      "ago": "47 分鐘前"
+    },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
       "summary": "Earth observation imagery provides an extraordinary view of our changing planet.",
@@ -15,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
@@ -29,15 +40,26 @@
       "ago": "6 天前"
     },
     {
-      "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
-      "summary": "The Earth’s surface is constantly shifting. One process that illustrates this is isostatic rebound , also referred to as post-glacial rebound or glacial isostatic adjustment .",
-      "url": "https://www.geographyrealm.com/isostatic-rebound-glaciers/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-08T19:58:18.000Z",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "summary": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T21:42:11.000Z",
       "why": null,
-      "ago": "7 天前"
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Disrupting a deceptive recruitment operation",
+      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T17:12:04.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Anthropic Economic Index report: Undercurrents",
@@ -48,18 +70,7 @@
       "group": "ai",
       "published": "2026-12-15T10:12:09.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "Anthropic Economic Index data release: December 2026",
-      "summary": "We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy.",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T10:12:09.000Z",
-      "why": null,
-      "ago": "6 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Evidence from scaling agents at Anthropic",
@@ -70,40 +81,29 @@
       "group": "ai",
       "published": "2026-12-15T07:59:43.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
+    },
+    {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "summary": "We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy.",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T10:12:09.000Z",
+      "why": null,
+      "ago": "13 小時前"
     },
     {
       "title": "Physical AI",
-      "summary": "We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
+      "summary": "Monitored instruments remotely and ran an agent-supervised qPCR. Ran qPCRs to profile pollution in a California creek.",
       "url": "https://www.anthropic.com/news/physical-ai",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
       "published": "2026-12-15T02:16:33.000Z",
       "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "The Anthropic Dialogues: The year ahead",
-      "summary": "The Anthropic Dialogues is coming to London on 15 December.",
-      "url": "https://www.anthropic.com/events/the-anthropic-dialogues-the-year-ahead",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T10:42:37.000Z",
-      "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "Social Media Disclosure",
-      "summary": "Investors and others should note that we announce material information to the public through our SEC filings, this investor relations website, blog posts on , press releases, and public conference calls and webcasts.",
-      "url": "https://investor.anthropic.com/resources/social-media-disclosure/default.aspx",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-14T23:44:25.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "21 小時前"
     }
   ],
   "errors": []
