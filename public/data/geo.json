@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-15T10:22:20.108Z",
-  "updatedLocal": "2026/12/15 18:22:20",
+  "updated": "2026-12-15T16:06:04.084Z",
+  "updatedLocal": "2026/12/16 00:06:04",
   "digest": null,
   "watch": [],
   "items": [
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "Isostatic Rebound: How Earth’s Surface Rises after Glaciers Retreat",
@@ -40,6 +40,28 @@
       "ago": "7 天前"
     },
     {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "summary": "Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI.",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T10:12:09.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "summary": "We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy.",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T10:12:09.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
       "title": "Evidence from scaling agents at Anthropic",
       "summary": "Claude is doing more and more of the work at Anthropic.",
       "url": "https://www.anthropic.com/institute/scaling-agents",
@@ -48,7 +70,29 @@
       "group": "ai",
       "published": "2026-12-15T07:59:43.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Physical AI",
+      "summary": "We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
+      "url": "https://www.anthropic.com/news/physical-ai",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T02:16:33.000Z",
+      "why": null,
+      "ago": "14 小時前"
+    },
+    {
+      "title": "The Anthropic Dialogues: The year ahead",
+      "summary": "The Anthropic Dialogues is coming to London on 15 December.",
+      "url": "https://www.anthropic.com/events/the-anthropic-dialogues-the-year-ahead",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T10:42:37.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "Social Media Disclosure",
@@ -58,50 +102,6 @@
       "tag": "模型",
       "group": "ai",
       "published": "2026-12-14T23:44:25.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s ⁠ (opens in a new window) journey across the globe.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-14T20:00:00.000Z",
-      "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "Meet Skydive",
-      "summary": "Use your computer at the speed of thought. Skydive is a new interface for your computer that turns words into actions.",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-14T18:00:00.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity.",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-14T12:00:00.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "summary": "Author’s note: This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees.",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-14T18:00:00.000Z",
       "why": null,
       "ago": "16 小時前"
     }

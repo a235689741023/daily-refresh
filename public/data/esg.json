@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-15T10:22:20.108Z",
-  "updatedLocal": "2026/12/15 18:22:20",
+  "updated": "2026-12-15T16:06:04.084Z",
+  "updatedLocal": "2026/12/16 00:06:04",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "What the bellwether profession is saying about sustainability in 2027",
+      "summary": "Want to know what’s ahead? Try asking a recruiter. Hiring trends can be a bellwether for a sector’s prospects. And recruiters are in regular contact with the communities they serve.",
+      "url": "https://trellis.net/article/what-the-bellwether-profession-is-saying-about-sustainability-in-2027/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T11:00:00.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
     {
       "title": "Climate risk is a translation problem. Here’s what CSOs need to know",
       "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis .",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-14T18:45:14.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Why DuPont is creating carbon footprints for every product",
@@ -26,7 +37,62 @@
       "group": null,
       "published": "2026-12-14T13:56:08.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Can the UK and EU afford to weaken their EV ambitions?",
+      "summary": null,
+      "url": "https://www.edie.net/can-europe-afford-to-weaken-ev-policies-as-businesses-push-for-electrification/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T14:54:45.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "UN Global Compact: Businesses boost ESG governance but lag on Scope 3 action",
+      "summary": null,
+      "url": "https://www.edie.net/un-global-compact-businesses-boost-esg-governance-but-lag-on-scope-3-action/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T13:48:04.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "UK shifts Hydrogen Strategy to target hard-to-abate industries",
+      "summary": null,
+      "url": "https://www.edie.net/uk-shifts-hydrogen-strategy-to-target-hard-to-abate-industries/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T12:08:55.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
+      "summary": null,
+      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T10:18:05.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Apply now: Entries open for the edie Awards 2027",
+      "summary": null,
+      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-15T08:32:41.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Mars-Danone’s $2.8m regen ag programme and BYD’s ultra-rapid EV chargers UK rollout: The sustainability success stories of the week",
@@ -37,7 +103,7 @@
       "group": null,
       "published": "2026-12-15T00:28:58.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "How could Reform UK’s plan to scrap clean energy subsidies cost the UK £18.8bn a year?",
@@ -48,73 +114,7 @@
       "group": null,
       "published": "2026-12-14T16:59:02.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "In numbers: How are supermarkets progressing on plastic?",
-      "summary": null,
-      "url": "https://www.edie.net/in-numbers-how-are-supermarkets-progressing-on-plastic/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-14T15:53:13.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "CBI calls on Burnham to cut energy costs in 10-Year Plan",
-      "summary": null,
-      "url": "https://www.edie.net/cbi-calls-on-burnham-to-cut-energy-costs-in-10-year-plan/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-14T13:22:21.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "卓榮泰：乾貯不算核廢有解 社會若接受核三核廢暫存「也有解」",
-      "summary": "行政院10日拍板刪除非核家園目標，提出修法草案，納入「核安無虞、核廢有解、社會共識」核電三原則。「核廢有解」如何認定？行政院長卓榮泰11日在立法院答詢時表示，乾式貯存並非核廢有解，但若社會接受核三既有核廢暫存於燃料池方式作為階段性方案，「那也有解」。",
-      "url": "https://e-info.org.tw/node/244209",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-15T09:18:26.000Z",
-      "why": null,
-      "ago": "1 小時前"
-    },
-    {
-      "title": "天然欸尚好？宮脇森林半世紀實驗看見「不管理」的代價",
-      "summary": "2012年一個晴朗的秋日，750多名東京世田谷的居民與中小學生，在多摩川岸一塊比籃球場還小的地方，種下1400多棵樹苗。眾人懷抱理想：「希望十年、二十年後，這些樹能成長茁壯，成為我們留給下一代的美好的森林」，將之命名為「生命之森」（いのちの森）。",
-      "url": "https://www.e-info.org.tw/node/244204",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-15T01:42:31.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Unlocking a single sustainability report for ESRS and ISSB Standards",
-      "summary": "M ultinational organizations that are subject to multiple sustainability reporting frameworks, such as IFRS Sustainability Disclosure Standards (ISSB Standards) and European Sustainability Reporting Standards (ESRS), face growing reporting complexity.",
-      "url": "https://www.ey.com/en_it/insights/ifrs/unlocking-a-single-sustainability-report-esrs-and-issb-standards",
-      "source": "EY",
-      "tag": "法規",
-      "group": null,
-      "published": "2026-12-14T22:31:30.000Z",
-      "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Apply now: Entries open for the edie Awards 2027",
-      "summary": null,
-      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-14T08:32:41.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "23 小時前"
     }
   ],
   "errors": []
