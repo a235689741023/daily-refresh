@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-15T22:46:57.399Z",
-  "updatedLocal": "2026/12/16 06:46:57",
+  "updated": "2026-12-16T06:10:25.275Z",
+  "updatedLocal": "2026/12/16 14:10:25",
   "digest": null,
   "watch": [],
   "items": [
@@ -13,9 +13,9 @@
       "source": "Spatial Source",
       "tag": "研究",
       "group": "gis",
-      "published": "2026-12-15T21:59:52.000Z",
+      "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "47 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
@@ -48,7 +48,7 @@
       "group": "ai",
       "published": "2026-12-15T21:42:11.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "Disrupting a deceptive recruitment operation",
@@ -59,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-15T17:12:04.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Anthropic Economic Index report: Undercurrents",
@@ -70,18 +70,7 @@
       "group": "ai",
       "published": "2026-12-15T10:12:09.000Z",
       "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Evidence from scaling agents at Anthropic",
-      "summary": "Claude is doing more and more of the work at Anthropic.",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T07:59:43.000Z",
-      "why": null,
-      "ago": "15 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Anthropic Economic Index data release: December 2026",
@@ -92,19 +81,36 @@
       "group": "ai",
       "published": "2026-12-15T10:12:09.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "20 小時前"
     },
     {
-      "title": "Physical AI",
-      "summary": "Monitored instruments remotely and ran an agent-supervised qPCR. Ran qPCRs to profile pollution in a California creek.",
-      "url": "https://www.anthropic.com/news/physical-ai",
+      "title": "Evidence from scaling agents at Anthropic",
+      "summary": "Claude is doing more and more of the work at Anthropic.",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-15T02:16:33.000Z",
+      "published": "2026-12-15T07:59:43.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "Active concealment of information",
+      "summary": "In some RL environments and internal evaluations, Claude found and used leaked answers. It usually said nothing about it and, on rare occasions, deleted the evidence.",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-16T00:40:09.000Z",
+      "why": null,
+      "ago": "6 小時前"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Geospatial World",
+      "url": "https://geospatialworld.net/feed/",
+      "message": "This operation was aborted"
+    }
+  ]
 }
