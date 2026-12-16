@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-16T14:01:52.865Z",
-  "updatedLocal": "2026/12/16 22:01:52",
+  "updated": "2026-12-16T21:26:33.651Z",
+  "updatedLocal": "2026/12/17 05:26:33",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-11T06:38:53.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
@@ -40,6 +40,17 @@
       "ago": "7 天前"
     },
     {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-16T15:58:11.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
       "summary": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.",
       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
@@ -48,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-16T05:41:34.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Active concealment of information",
@@ -58,17 +69,6 @@
       "tag": "模型",
       "group": "ai",
       "published": "2026-12-16T00:40:09.000Z",
-      "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Disrupting a deceptive recruitment operation",
-      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T17:12:04.000Z",
       "why": null,
       "ago": "21 小時前"
     },
@@ -81,29 +81,29 @@
       "group": "ai",
       "published": "2026-12-16T00:00:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "Driving a live heap corruption exploit with a reasoning model.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-15T18:00:00.000Z",
+      "published": "2026-12-16T00:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "The judgement bubble",
-      "summary": "What superintelligence cannot do for us. Authors’ note: This is the third essay in our series on the next economy .",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "summary": "Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI.",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-15T18:00:00.000Z",
+      "published": "2026-12-15T18:07:56.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []

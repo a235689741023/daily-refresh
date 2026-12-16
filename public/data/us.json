@@ -1,21 +1,32 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-16T14:01:52.865Z",
-  "updatedLocal": "2026/12/16 22:01:52",
+  "updated": "2026-12-16T21:26:33.651Z",
+  "updatedLocal": "2026/12/17 05:26:33",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "summary": "As the major U.S. stock averages continue to sell off and notable tech names falter , traders on prediction market platforms see lower odds of the S&P 500 closing out 2026 with a gain.",
-      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "summary": "U.S. Attorney for the District of Columbia Jeanine Pirro on Wednesday accused JPMorgan Chase and Capital One of improperly cutting off services to President Donald Trump after he lost the 2020 election, while acknowledging that the banks didn't violate any federal laws.",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T19:25:23.000Z",
+      "published": "2026-12-16T20:13:36.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "summary": "The bank sector's plunge into a bear market is raising concerns about the health of the bull market, as stocks continue their stumble into year-end.",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-16T19:37:50.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -26,7 +37,18 @@
       "group": null,
       "published": "2026-12-15T20:34:26.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "summary": "As the major U.S. stock averages continue to sell off and notable tech names falter , traders on prediction market platforms see lower odds of the S&P 500 closing out 2026 with a gain.",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-15T19:25:23.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -37,29 +59,40 @@
       "group": null,
       "published": "2026-12-16T01:30:39.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "20 小時前"
     },
     {
-      "title": "The economy isn't doing Main Street many favors",
-      "summary": "The U.S. economy keeps growing, but economists and policymakers are worried that a big chunk of the country is missing out.",
-      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T17:00:32.000Z",
+      "published": "2026-12-16T21:15:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "12 分鐘前"
     },
     {
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "summary": "A sharp drop in gasoline prices pushed wholesale inflation lower in November, though underlying price pressures were stronger than expected, according to a Bureau of Labor Statistics report Tuesday.",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+      "summary": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says Choose MarketWatch as a favorite source of financial news # These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says ## Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient Choose MarketWatch as a favorite source of financial news Apple’s stock could be a “safe haven” for investors in the event of an AI downturn, but other hardware stocks also promise some resilience, according to Bernstein analysts.",
+      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-12-15T15:45:12.000Z",
+      "published": "2026-12-16T21:13:00.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "14 分鐘前"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-16T21:00:00.000Z",
+      "why": null,
+      "ago": "27 分鐘前"
     },
     {
       "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
@@ -68,53 +101,20 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T14:00:00.000Z",
+      "published": "2026-12-16T20:46:00.000Z",
       "why": null,
-      "ago": "2 分鐘前"
+      "ago": "41 分鐘前"
     },
     {
-      "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
+      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T13:46:00.000Z",
+      "published": "2026-12-16T20:23:00.000Z",
       "why": null,
-      "ago": "16 分鐘前"
-    },
-    {
-      "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-16T13:45:00.000Z",
-      "why": null,
-      "ago": "17 分鐘前"
-    },
-    {
-      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-16T13:33:00.000Z",
-      "why": null,
-      "ago": "29 分鐘前"
-    },
-    {
-      "title": "Is Warren Buffett’s will transparent in a good way — or ‘a little crazy’?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-16T13:32:00.000Z",
-      "why": null,
-      "ago": "30 分鐘前"
+      "ago": "1 小時前"
     }
   ],
   "errors": [
