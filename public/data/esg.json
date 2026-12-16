@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-16T09:54:30.166Z",
-  "updatedLocal": "2026/12/16 17:54:30",
+  "updated": "2026-12-16T14:01:52.865Z",
+  "updatedLocal": "2026/12/16 22:01:52",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-16T07:10:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "7 小時前"
     },
     {
       "title": "Updated: Sustainability tools to use in 2026",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-15T22:00:58.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "What the bellwether profession is saying about sustainability in 2027",
@@ -37,7 +37,40 @@
       "group": null,
       "published": "2026-12-15T11:00:00.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Investors in wealthy nations fuel nature loss in Global South, study reveals",
+      "summary": null,
+      "url": "https://www.edie.net/investors-in-wealthy-nations-fuel-nature-loss-in-global-south-study-reveals/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-16T12:50:19.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
+      "summary": null,
+      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-16T10:18:05.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Apply now: Entries open for the edie Awards 2027",
+      "summary": null,
+      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-16T08:32:41.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "EU installs record 70GW of solar amid electrification employment boom",
@@ -48,7 +81,7 @@
       "group": null,
       "published": "2026-12-16T00:22:31.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "‘A Limited Waste Act’: Green groups say EU Circular Economy Act starts too late",
@@ -59,7 +92,7 @@
       "group": null,
       "published": "2026-12-15T17:19:28.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Kew launches global seed bank initiative to strengthen food resilience against climate change",
@@ -70,7 +103,7 @@
       "group": null,
       "published": "2026-12-15T16:34:10.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Can the UK and EU afford to weaken their EV ambitions?",
@@ -81,40 +114,7 @@
       "group": null,
       "published": "2026-12-15T14:54:45.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "UN Global Compact: Businesses boost ESG governance but lag on Scope 3 action",
-      "summary": null,
-      "url": "https://www.edie.net/un-global-compact-businesses-boost-esg-governance-but-lag-on-scope-3-action/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-15T13:48:04.000Z",
-      "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "UK shifts Hydrogen Strategy to target hard-to-abate industries",
-      "summary": null,
-      "url": "https://www.edie.net/uk-shifts-hydrogen-strategy-to-target-hard-to-abate-industries/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-15T12:08:55.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
-      "summary": null,
-      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-15T10:18:05.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "23 小時前"
     }
   ],
   "errors": []

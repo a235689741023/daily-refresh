@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-16T09:54:30.166Z",
-  "updatedLocal": "2026/12/16 17:54:30",
+  "updated": "2026-12-16T14:01:52.865Z",
+  "updatedLocal": "2026/12/16 22:01:52",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-10T00:09:37.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "7 天前"
     },
     {
       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
@@ -48,40 +48,7 @@
       "group": "ai",
       "published": "2026-12-16T05:41:34.000Z",
       "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "Disrupting a deceptive recruitment operation",
-      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T17:12:04.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "summary": "Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI.",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T10:12:09.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "Anthropic Economic Index data release: December 2026",
-      "summary": "We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy.",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T10:12:09.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "Active concealment of information",
@@ -92,18 +59,51 @@
       "group": "ai",
       "published": "2026-12-16T00:40:09.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "13 小時前"
     },
     {
-      "title": "The Anthropic Dialogues: The year ahead",
-      "summary": "The Anthropic Dialogues is coming to London on 15 December.",
-      "url": "https://www.anthropic.com/events/the-anthropic-dialogues-the-year-ahead",
+      "title": "Disrupting a deceptive recruitment operation",
+      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-15T10:42:37.000Z",
+      "published": "2026-12-15T17:12:04.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "21 小時前"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-16T00:00:00.000Z",
+      "why": null,
+      "ago": "14 小時前"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "Driving a live heap corruption exploit with a reasoning model.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T18:00:00.000Z",
+      "why": null,
+      "ago": "20 小時前"
+    },
+    {
+      "title": "The judgement bubble",
+      "summary": "What superintelligence cannot do for us. Authors’ note: This is the third essay in our series on the next economy .",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T18:00:00.000Z",
+      "why": null,
+      "ago": "20 小時前"
     }
   ],
   "errors": []
