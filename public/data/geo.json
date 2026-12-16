@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-16T06:10:25.275Z",
-  "updatedLocal": "2026/12/16 14:10:25",
+  "updated": "2026-12-16T09:54:30.166Z",
+  "updatedLocal": "2026/12/16 17:54:30",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
@@ -46,9 +46,9 @@
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-15T21:42:11.000Z",
+      "published": "2026-12-16T05:41:34.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "4 小時前"
     },
     {
       "title": "Disrupting a deceptive recruitment operation",
@@ -59,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-15T17:12:04.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Anthropic Economic Index report: Undercurrents",
@@ -70,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-15T10:12:09.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "Anthropic Economic Index data release: December 2026",
@@ -81,18 +81,7 @@
       "group": "ai",
       "published": "2026-12-15T10:12:09.000Z",
       "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "Evidence from scaling agents at Anthropic",
-      "summary": "Claude is doing more and more of the work at Anthropic.",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-15T07:59:43.000Z",
-      "why": null,
-      "ago": "22 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "Active concealment of information",
@@ -103,14 +92,19 @@
       "group": "ai",
       "published": "2026-12-16T00:40:09.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "9 小時前"
+    },
+    {
+      "title": "The Anthropic Dialogues: The year ahead",
+      "summary": "The Anthropic Dialogues is coming to London on 15 December.",
+      "url": "https://www.anthropic.com/events/the-anthropic-dialogues-the-year-ahead",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-15T10:42:37.000Z",
+      "why": null,
+      "ago": "23 小時前"
     }
   ],
-  "errors": [
-    {
-      "source": "Geospatial World",
-      "url": "https://geospatialworld.net/feed/",
-      "message": "This operation was aborted"
-    }
-  ]
+  "errors": []
 }
