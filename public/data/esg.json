@@ -1,65 +1,43 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-17T09:24:26.428Z",
-  "updatedLocal": "2026/12/17 17:24:26",
+  "updated": "2026-12-17T18:07:24.946Z",
+  "updatedLocal": "2026/12/18 02:07:24",
   "digest": null,
   "watch": [],
   "items": [
     {
+      "title": "A new way to measure AI’s water footprint",
+      "summary": "Sustainable AI Group, the consultancy founded by former Salesforce and Hugging Face subject matter experts, has created an open-source resource to help companies understand the full spectrum of AI’s water impacts.",
+      "url": "https://trellis.net/article/sustainable-ai-water-methodology/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-17T14:00:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
       "title": "Don’t wait for a mandate: What sustainability teams can learn from Alaska’s microgrids",
-      "summary": "Most people think of Alaska as a leading global exporter of fossil fuels.",
+      "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis or its editors .",
       "url": "https://trellis.net/article/dont-wait-for-a-mandate-what-sustainability-teams-can-learn-from-alaskas-microgrids/",
       "source": "Trellis",
       "tag": "國際",
       "group": null,
       "published": "2026-12-16T15:33:50.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "The math behind Crocs’ recycled materials milestone",
-      "summary": "Close to one-third of all Crocs shoes now contain recycled materials, a claim based on a new batch of certifications the footwear company disclosed in early November.",
-      "url": "https://trellis.net/article/mass-balance-crocs-recycled-materials-milestone/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-16T07:10:00.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "IKEA, Polestar and Octopus urge Government to maintain EV ambitions",
+      "title": "Apply now: Entries open for the edie Awards 2027",
       "summary": null,
-      "url": "https://www.edie.net/ikea-polestar-and-octopus-urge-government-to-maintain-ev-ambitions/",
+      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-16T16:31:10.000Z",
+      "published": "2026-12-17T16:41:41.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Will the UK put climate back on an AI-focused G20 agenda?",
-      "summary": null,
-      "url": "https://www.edie.net/will-the-uk-put-climate-back-on-an-ai-focused-g20-agenda/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-16T15:59:34.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Investors in wealthy nations fuel nature loss in Global South, study reveals",
-      "summary": null,
-      "url": "https://www.edie.net/investors-in-wealthy-nations-fuel-nature-loss-in-global-south-study-reveals/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-16T12:50:19.000Z",
-      "why": null,
-      "ago": "21 小時前"
+      "ago": "1 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -68,9 +46,31 @@
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-16T10:18:05.000Z",
+      "published": "2026-12-17T16:40:05.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "1 小時前"
+    },
+    {
+      "title": "What’s in the Prime Minister’s 10-year plan for climate and sustainability?",
+      "summary": null,
+      "url": "https://www.edie.net/whats-in-the-prime-ministers-10-year-plan-for-climate-and-sustainability/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-17T15:58:15.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+      "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
+      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+      "source": "Carbon Brief",
+      "tag": "氣候",
+      "group": null,
+      "published": "2026-12-17T17:56:27.000Z",
+      "why": null,
+      "ago": "11 分鐘前"
     },
     {
       "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
@@ -81,7 +81,7 @@
       "group": null,
       "published": "2026-12-16T23:01:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "大里掩埋場周邊遭控砍樹堆垃圾、鯨鯊誤闖台東定置漁場野放、G20多羅宣言打破慣例未提氣候變遷",
@@ -92,7 +92,7 @@
       "group": null,
       "published": "2026-12-17T02:41:25.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "近90公頃農場開發引進半導體產業 屏東海豐園區環評補正再審",
@@ -103,7 +103,7 @@
       "group": null,
       "published": "2026-12-17T02:41:24.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "讓部落以自己的方式被認識——「故火工作」與「土坂時間」的地方實踐",
@@ -114,7 +114,7 @@
       "group": null,
       "published": "2026-12-17T01:20:49.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "17 小時前"
     }
   ],
   "errors": []

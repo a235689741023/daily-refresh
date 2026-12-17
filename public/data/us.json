@@ -1,11 +1,44 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-17T09:24:26.428Z",
-  "updatedLocal": "2026/12/17 17:24:26",
+  "updated": "2026-12-17T18:07:24.946Z",
+  "updatedLocal": "2026/12/18 02:07:24",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "summary": "JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-17T14:30:01.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "summary": "Chicago Federal Reserve President Austan Goolsbee warned Thursday that inflationary pressures from artificial intelligence are becoming embedded in the U.S. economy.",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-17T16:27:31.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "summary": "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks.",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-17T13:51:23.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
     {
       "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
       "summary": "From goat herders to bars , small businesses are using prediction markets to cushion losses — but thin trading can limit that protection, analysts say.",
@@ -15,7 +48,7 @@
       "group": null,
       "published": "2026-12-17T05:07:40.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
@@ -26,7 +59,7 @@
       "group": null,
       "published": "2026-12-16T22:11:21.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
@@ -37,7 +70,7 @@
       "group": null,
       "published": "2026-12-16T23:48:39.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -48,7 +81,18 @@
       "group": null,
       "published": "2026-12-16T22:44:02.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "19 小時前"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady.",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-17T15:09:51.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -59,7 +103,7 @@
       "group": null,
       "published": "2026-12-17T08:56:23.000Z",
       "why": null,
-      "ago": "28 分鐘前"
+      "ago": "9 小時前"
     },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -70,51 +114,7 @@
       "group": null,
       "published": "2026-12-17T03:52:12.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "summary": "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-17T00:01:01.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-17T01:30:00.000Z",
-      "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-17T01:16:00.000Z",
-      "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-17T01:15:00.000Z",
-      "why": null,
-      "ago": "8 小時前"
+      "ago": "14 小時前"
     }
   ],
   "errors": [

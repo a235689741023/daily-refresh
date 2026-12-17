@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-17T09:24:26.428Z",
-  "updatedLocal": "2026/12/17 17:24:26",
+  "updated": "2026-12-17T18:07:24.946Z",
+  "updatedLocal": "2026/12/18 02:07:24",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "2026: A Year of Growth for Esri Community Maps - More Than 735 New and Updated Community Contributions",
+      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/2026-a-year-of-growth-for-esri-community-maps-more-than-735-new-and-updated-community-contributions",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-17T05:59:07.000Z",
+      "why": null,
+      "ago": "12 小時前"
+    },
     {
       "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
       "summary": "NVIDIA has announced an open toolkit called GeoNeMo , which, it says, will helps developers build agents to speed geospatial intelligence by developing agents that run aboard satellites for time-critical missions.",
@@ -15,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
@@ -30,7 +41,7 @@
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
-      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
+      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
       "source": "Esri",
       "tag": "平台",
@@ -40,24 +51,46 @@
       "ago": "4 天前"
     },
     {
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-17T17:02:10.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-17T17:00:00.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a growing team make more of its own ideas.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-17T00:00:00.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
       "title": "Advancing the Model Hardware Standard with Arm",
       "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-16T15:58:11.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "summary": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T05:41:34.000Z",
+      "published": "2026-12-16T15:58:28.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -70,40 +103,18 @@
       "group": "ai",
       "published": "2026-12-16T20:03:38.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T16:00:35.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "source": "MIT Tech Review",
       "tag": "趨勢",
       "group": "ai",
-      "published": "2026-12-16T14:00:00.000Z",
+      "published": "2026-12-17T09:40:09.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "In association with Hitachi Vantara and Cisco For 15 years, cloud-first was the prevailing approach for enterprise IT.",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-16T13:30:00.000Z",
-      "why": null,
-      "ago": "20 小時前"
+      "ago": "8 小時前"
     }
   ],
   "errors": []
