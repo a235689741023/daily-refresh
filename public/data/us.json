@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-16T21:26:33.651Z",
-  "updatedLocal": "2026/12/17 05:26:33",
+  "updated": "2026-12-17T02:36:29.444Z",
+  "updatedLocal": "2026/12/17 10:36:29",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "summary": "Charles Schwab is experiencing issues with the desktop version of its online trading platform Thinkorswim, the company said Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-16T22:11:21.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
     {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "summary": "U.S. Attorney for the District of Columbia Jeanine Pirro on Wednesday accused JPMorgan Chase and Capital One of improperly cutting off services to President Donald Trump after he lost the 2020 election, while acknowledging that the banks didn't violate any federal laws.",
@@ -13,9 +24,9 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T20:13:36.000Z",
+      "published": "2026-12-16T23:48:39.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "3 小時前"
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -24,42 +35,20 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T19:37:50.000Z",
+      "published": "2026-12-16T22:44:02.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "4 小時前"
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "summary": "New York Federal Reserve President John Williams expressed confidence Tuesday that inflation will continue to drift lower, but said he also sees the central bank needing to continue to raise interest rates.",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-15T20:34:26.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "summary": "As the major U.S. stock averages continue to sell off and notable tech names falter , traders on prediction market platforms see lower odds of the S&P 500 closing out 2026 with a gain.",
-      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-15T19:25:23.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed.",
-      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "summary": "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
       "source": "CNBC Economy",
       "tag": "總經",
       "group": null,
-      "published": "2026-12-16T01:30:39.000Z",
+      "published": "2026-12-17T00:01:01.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "3 小時前"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -68,53 +57,64 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T21:15:00.000Z",
+      "published": "2026-12-17T01:30:00.000Z",
       "why": null,
-      "ago": "12 分鐘前"
+      "ago": "1 小時前"
     },
     {
-      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-      "summary": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says Choose MarketWatch as a favorite source of financial news # These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says ## Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient Choose MarketWatch as a favorite source of financial news Apple’s stock could be a “safe haven” for investors in the event of an AI downturn, but other hardware stocks also promise some resilience, according to Bernstein analysts.",
-      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-16T21:13:00.000Z",
-      "why": null,
-      "ago": "14 分鐘前"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T21:00:00.000Z",
+      "published": "2026-12-17T01:16:00.000Z",
       "why": null,
-      "ago": "27 分鐘前"
+      "ago": "1 小時前"
     },
     {
-      "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "summary": null,
       "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T20:46:00.000Z",
+      "published": "2026-12-17T01:15:00.000Z",
       "why": null,
-      "ago": "41 分鐘前"
+      "ago": "1 小時前"
     },
     {
-      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-16T20:23:00.000Z",
+      "published": "2026-12-16T23:27:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-16T22:48:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-16T22:46:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
     }
   ],
   "errors": [

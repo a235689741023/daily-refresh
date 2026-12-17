@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-16T21:26:33.651Z",
-  "updatedLocal": "2026/12/17 05:26:33",
+  "updated": "2026-12-17T02:36:29.444Z",
+  "updatedLocal": "2026/12/17 10:36:29",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-16T15:33:50.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "The math behind Crocs’ recycled materials milestone",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-16T07:10:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Updated: Sustainability tools to use in 2026",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-15T22:00:58.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
     },
     {
       "title": "IKEA, Polestar and Octopus urge Government to maintain EV ambitions",
@@ -48,7 +48,7 @@
       "group": null,
       "published": "2026-12-16T16:31:10.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Will the UK put climate back on an AI-focused G20 agenda?",
@@ -59,7 +59,7 @@
       "group": null,
       "published": "2026-12-16T15:59:34.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Investors in wealthy nations fuel nature loss in Global South, study reveals",
@@ -70,7 +70,7 @@
       "group": null,
       "published": "2026-12-16T12:50:19.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -81,7 +81,7 @@
       "group": null,
       "published": "2026-12-16T10:18:05.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -92,29 +92,29 @@
       "group": null,
       "published": "2026-12-16T08:32:41.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "EU installs record 70GW of solar amid electrification employment boom",
-      "summary": null,
-      "url": "https://www.edie.net/eu-installs-record-70gw-of-solar-amid-electrification-employment-boom/",
-      "source": "edie",
-      "tag": "國際",
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis.",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "source": "Carbon Brief",
+      "tag": "氣候",
       "group": null,
-      "published": "2026-12-16T00:22:31.000Z",
+      "published": "2026-12-16T23:01:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "4 小時前"
     },
     {
-      "title": "台南發現40萬年前鹹水鱷化石、斐濟小鎮百年首度11月無雨、中國甘肅規模5.8地震已釀62死",
-      "summary": "經濟部15日公布離岸風電區塊開發3-3選商結果，由沃旭能源旗下大肚一號離岸風電計畫取得第一順位，獲配840MW開發容量。沃旭能源表示，後續將推進大肚一號風場的技術、商務及許可相關作業，包括與經濟部簽訂行政契約、啟動海域場址調查、完成環境影響評估審查及取得電業籌設許可，並同步洽談及簽署企業購售電合約。",
-      "url": "https://e-info.org.tw/node/244210",
+      "title": "韓國珊瑚塌陷拉警報 東亞公民科學家齊聚論壇討論對策",
+      "summary": "韓國濟州島擁有美麗的海洋風光與豐富海產。但當地列入世界遺產的軟珊瑚，近年卻因海水升溫面臨危險。在極端海洋熱浪與低鹽度淡水流入的雙重環境壓力下，濟州正面臨水下硬珊瑚白化與軟珊瑚「塌陷」（Slumping）現象；另一方面，熱帶及亞熱帶珊瑚正逐漸擴散並進駐原本屬於海藻的棲地。",
+      "url": "https://e-info.org.tw/node/244180",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-16T02:44:37.000Z",
+      "published": "2026-12-16T09:19:56.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "17 小時前"
     }
   ],
   "errors": []

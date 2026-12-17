@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-16T21:26:33.651Z",
-  "updatedLocal": "2026/12/17 05:26:33",
+  "updated": "2026-12-17T02:36:29.444Z",
+  "updatedLocal": "2026/12/17 10:36:29",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
@@ -29,17 +29,6 @@
       "ago": "6 天前"
     },
     {
-      "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
-      "summary": "Originally posted 12/9/2026, updated 12-10-2026 On December 9, 2026, Searchlight Cyber/AssetNote and OpenAI security researchers announced a critical severity vulnerability in ASP.",
-      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-10T00:09:37.000Z",
-      "why": null,
-      "ago": "7 天前"
-    },
-    {
       "title": "Advancing the Model Hardware Standard with Arm",
       "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
@@ -48,7 +37,7 @@
       "group": "ai",
       "published": "2026-12-16T15:58:11.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
@@ -59,7 +48,7 @@
       "group": "ai",
       "published": "2026-12-16T05:41:34.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "Active concealment of information",
@@ -70,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-16T00:40:09.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -81,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-16T00:00:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "How Brex is testing Daybreak to speed up security reviews",
@@ -92,18 +81,18 @@
       "group": "ai",
       "published": "2026-12-16T00:00:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "summary": "Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory In this report, we take stock of key indicators of the economic impacts of AI.",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "source": "Anthropic",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1.",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-15T18:07:56.000Z",
+      "published": "2026-12-16T20:03:38.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "7 小時前"
     }
   ],
   "errors": []
