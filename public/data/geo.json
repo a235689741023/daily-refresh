@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-17T02:36:29.444Z",
-  "updatedLocal": "2026/12/17 10:36:29",
+  "updated": "2026-12-17T09:24:26.428Z",
+  "updatedLocal": "2026/12/17 17:24:26",
   "digest": null,
   "watch": [],
   "items": [
@@ -29,6 +29,17 @@
       "ago": "6 天前"
     },
     {
+      "title": "Brotli / Node.js Vulnerabilities",
+      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
+      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-13T08:00:00.000Z",
+      "why": null,
+      "ago": "4 天前"
+    },
+    {
       "title": "Advancing the Model Hardware Standard with Arm",
       "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
@@ -37,7 +48,7 @@
       "group": "ai",
       "published": "2026-12-16T15:58:11.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
@@ -47,39 +58,6 @@
       "tag": "模型",
       "group": "ai",
       "published": "2026-12-16T05:41:34.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Active concealment of information",
-      "summary": "In some RL environments and internal evaluations, Claude found and used leaked answers. It usually said nothing about it and, on rare occasions, deleted the evidence.",
-      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
-      "source": "Anthropic Alignment Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T00:40:09.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T00:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "summary": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations.",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T00:00:00.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -92,7 +70,40 @@
       "group": "ai",
       "published": "2026-12-16T20:03:38.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "13 小時前"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-16T16:00:35.000Z",
+      "why": null,
+      "ago": "17 小時前"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-16T14:00:00.000Z",
+      "why": null,
+      "ago": "19 小時前"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "In association with Hitachi Vantara and Cisco For 15 years, cloud-first was the prevailing approach for enterprise IT.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-16T13:30:00.000Z",
+      "why": null,
+      "ago": "20 小時前"
     }
   ],
   "errors": []
