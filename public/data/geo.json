@@ -1,21 +1,32 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-17T18:07:24.946Z",
-  "updatedLocal": "2026/12/18 02:07:24",
+  "updated": "2026-12-18T01:35:46.290Z",
+  "updatedLocal": "2026/12/18 09:35:46",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "2026: A Year of Growth for Esri Community Maps - More Than 735 New and Updated Community Contributions",
-      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
+      "summary": "In 2026, Esri’s Community Maps Program continued to grow, strengthening the world’s basemaps through the collective knowledge of organizations that know their communities best.",
       "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/2026-a-year-of-growth-for-esri-community-maps-more-than-735-new-and-updated-community-contributions",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-17T05:59:07.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "20 小時前"
+    },
+    {
+      "title": "Extratropical Cyclones in the United States",
+      "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
+      "url": "https://www.geographyrealm.com/extratropical-cyclones-in-the-united-states/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-17T18:14:35.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
@@ -29,26 +40,15 @@
       "ago": "2 天前"
     },
     {
-      "title": "Introducing EO-DINO: Esri's Multisensor Earth Observation Foundation Model",
-      "summary": "Earth observation imagery provides an extraordinary view of our changing planet.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-enterprise/geoai/eo-dino-esri-earth-observation-foundation-model",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-11T06:38:53.000Z",
-      "why": null,
-      "ago": "6 天前"
-    },
-    {
       "title": "Brotli / Node.js Vulnerabilities",
-      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
+      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-13T08:00:00.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Introducing Claude Conjectures",
@@ -59,7 +59,18 @@
       "group": "ai",
       "published": "2026-12-17T17:02:10.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "9 小時前"
+    },
+    {
+      "title": "Inside Anthropic \\ Episode 3",
+      "summary": "With Alex Albert, Larissa Anderson, Eric Kauderer-Abrams, Matt Durrant, and Nick Perry Hey, I’m Alex Albert, and you’re listening to Inside Anthropic.",
+      "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-17T17:44:23.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Global post-election report",
@@ -70,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-17T17:00:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -81,29 +92,7 @@
       "group": "ai",
       "published": "2026-12-17T00:00:00.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T15:58:28.000Z",
-      "why": null,
       "ago": "昨日"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1.",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-16T20:03:38.000Z",
-      "why": null,
-      "ago": "22 小時前"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -114,7 +103,18 @@
       "group": "ai",
       "published": "2026-12-17T09:40:09.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "16 小時前"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1.",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-16T20:03:38.000Z",
+      "why": null,
+      "ago": "昨日"
     }
   ],
   "errors": []

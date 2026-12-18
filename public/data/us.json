@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-17T18:07:24.946Z",
-  "updatedLocal": "2026/12/18 02:07:24",
+  "updated": "2026-12-18T01:35:46.290Z",
+  "updatedLocal": "2026/12/18 09:35:46",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-17T14:30:01.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -24,9 +24,9 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-17T16:27:31.000Z",
+      "published": "2026-12-17T19:40:59.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "6 小時前"
     },
     {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-17T13:51:23.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -47,17 +47,6 @@
       "tag": "大盤",
       "group": null,
       "published": "2026-12-17T05:07:40.000Z",
-      "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "summary": "Charles Schwab is experiencing issues with the desktop version of its online trading platform Thinkorswim, the company said Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-16T22:11:21.000Z",
       "why": null,
       "ago": "20 小時前"
     },
@@ -70,7 +59,7 @@
       "group": null,
       "published": "2026-12-16T23:48:39.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -81,7 +70,29 @@
       "group": null,
       "published": "2026-12-16T22:44:02.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "summary": "Charles Schwab is experiencing issues with the desktop version of its online trading platform Thinkorswim, the company said Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-16T22:11:21.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "summary": "Japan's core inflation hit its highest level in a year, coming in at 2.6% in November, as high oil prices continued to feed through to durable goods in the country.",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-18T00:00:10.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -92,7 +103,7 @@
       "group": null,
       "published": "2026-12-17T15:09:51.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -103,18 +114,7 @@
       "group": null,
       "published": "2026-12-17T08:56:23.000Z",
       "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "summary": "Singapore's non-oil domestic exports growth plunged sharply in November, missing estimates by a wide margin, government data released Thursday showed.",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-17T03:52:12.000Z",
-      "why": null,
-      "ago": "14 小時前"
+      "ago": "17 小時前"
     }
   ],
   "errors": [
