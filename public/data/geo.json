@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-18T01:35:46.290Z",
-  "updatedLocal": "2026/12/18 09:35:46",
+  "updated": "2026-12-18T09:16:37.114Z",
+  "updatedLocal": "2026/12/18 17:16:37",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-17T05:59:07.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Extratropical Cyclones in the United States",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-17T18:14:35.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
@@ -59,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-17T17:02:10.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Inside Anthropic \\ Episode 3",
@@ -70,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-17T17:44:23.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Global post-election report",
@@ -81,16 +81,16 @@
       "group": "ai",
       "published": "2026-12-17T17:00:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a growing team make more of its own ideas.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
+      "title": "Your thoughts on AI",
+      "summary": "In October 2026, we interviewed 490,074 people about what they wanted from AI. We asked people what Anthropic should do differently.",
+      "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/",
+      "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-17T00:00:00.000Z",
+      "published": "2026-12-17T06:22:15.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -103,18 +103,18 @@
       "group": "ai",
       "published": "2026-12-17T09:40:09.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "24 小時前"
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1.",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-16T20:03:38.000Z",
+      "published": "2026-12-17T17:00:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "16 小時前"
     }
   ],
   "errors": []
