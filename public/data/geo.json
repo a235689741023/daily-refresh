@@ -1,15 +1,15 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-18T09:16:37.114Z",
-  "updatedLocal": "2026/12/18 17:16:37",
+  "updated": "2026-12-18T17:55:09.072Z",
+  "updatedLocal": "2026/12/19 01:55:09",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "2026: A Year of Growth for Esri Community Maps - More Than 735 New and Updated Community Contributions",
-      "summary": "In 2026, Esri’s Community Maps Program continued to grow, strengthening the world’s basemaps through the collective knowledge of organizations that know their communities best.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/2026-a-year-of-growth-for-esri-community-maps-more-than-735-new-and-updated-community-contributions",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRS0yVEpOOG1ZVEtMTlZYdjU5SDBHby1yNzZwZWEtTWk3eHNaaUR5OUw4OVkzZ1RYOWdBcm5SRUxqRlJGRVd2b1dxZmExeEhSNzRzclg3d3NILVhfa1Q2d0hEYjNXZUdHRF94cVdEMkRZbGc2VEo5RWl3VFRLMHRpMWdoY1hrSGJMbWtKX1RmaXE3ODlVd2k0OUYtNkNTVzA2cnU3blFZbm5MMnRZTHVYck56UUFLR2xTMjBVWFd0MXN0Z2JCZVZyYnpmdnNvaHZzdlZ0eGc3eEdINHFDOVB3SDdQYnJqTmdoTmpWaTZ4a1JSRnd1RHc?oc=5",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
@@ -26,18 +26,7 @@
       "group": "gis",
       "published": "2026-12-17T18:14:35.000Z",
       "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
-      "summary": "NVIDIA has announced an open toolkit called GeoNeMo , which, it says, will helps developers build agents to speed geospatial intelligence by developing agents that run aboard satellites for time-critical missions.",
-      "url": "https://www.spatialsource.com.au/nvidia-announces-geospatial-agent-toolkit-for-geoint/",
-      "source": "Spatial Source",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-15T22:00:42.000Z",
-      "why": null,
-      "ago": "2 天前"
+      "ago": "24 小時前"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -51,6 +40,61 @@
       "ago": "5 天前"
     },
     {
+      "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
+      "summary": "NVIDIA has announced an open toolkit called GeoNeMo , which, it says, will helps developers build agents to speed geospatial intelligence by developing agents that run aboard satellites for time-critical missions.",
+      "url": "https://www.spatialsource.com.au/nvidia-announces-geospatial-agent-toolkit-for-geoint/",
+      "source": "Spatial Source",
+      "tag": "研究",
+      "group": "gis",
+      "published": "2026-12-15T22:00:42.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T08:00:00.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T08:00:00.000Z",
+      "why": null,
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Market beyond your means",
+      "summary": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team.",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T00:00:00.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
+      "title": "Inside Anthropic \\ Episode 3",
+      "summary": null,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-17T17:44:23.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
       "title": "Introducing Claude Conjectures",
       "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
       "url": "https://www.anthropic.com/conjectures",
@@ -59,18 +103,7 @@
       "group": "ai",
       "published": "2026-12-17T17:02:10.000Z",
       "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Inside Anthropic \\ Episode 3",
-      "summary": "With Alex Albert, Larissa Anderson, Eric Kauderer-Abrams, Matt Durrant, and Nick Perry Hey, I’m Alex Albert, and you’re listening to Inside Anthropic.",
-      "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-17T17:44:23.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Global post-election report",
@@ -81,41 +114,14 @@
       "group": "ai",
       "published": "2026-12-17T17:00:00.000Z",
       "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Your thoughts on AI",
-      "summary": "In October 2026, we interviewed 490,074 people about what they wanted from AI. We asked people what Anthropic should do differently.",
-      "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-17T06:22:15.000Z",
-      "why": null,
       "ago": "昨日"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-17T09:40:09.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-17T17:00:00.000Z",
-      "why": null,
-      "ago": "16 小時前"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "AI 政策",
+      "url": "https://news.google.com/rss/search?q=%22AI%20Act%22%20OR%20%22frontier%20AI%22%20OR%20%22AI%20safety%22%20OR%20%22export%20controls%22%20AI%20regulation&hl=en-US&gl=US&ceid=US:en",
+      "message": "HTTP 429 Too Many Requests"
+    }
+  ]
 }

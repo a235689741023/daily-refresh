@@ -1,21 +1,43 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-18T09:16:37.114Z",
-  "updatedLocal": "2026/12/18 17:16:37",
+  "updated": "2026-12-18T17:55:09.072Z",
+  "updatedLocal": "2026/12/19 01:55:09",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "summary": "JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.",
-      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "summary": "Commerce Secretary Howard Lutnick's testimony in front of the Senate Banking Committee on Thursday appears to have made traders on prediction markets think his footing in the Trump administration is stronger than before.",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-17T14:30:01.000Z",
+      "published": "2026-12-18T17:09:50.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "45 分鐘前"
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "One of the Federal Reserve's key guides for where it sees interest rates heading could be in for a major overhaul next year — if it manages to survive at all.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-18T17:11:02.000Z",
+      "why": null,
+      "ago": "44 分鐘前"
+    },
+    {
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "New York Federal Reserve President John Williams said Friday that artificial intelligence is creating demand in the economy that is driving up prices and likely will require higher interest rates .",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-18T14:48:16.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -26,7 +48,18 @@
       "group": null,
       "published": "2026-12-17T19:40:59.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "summary": "JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-17T14:30:01.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
@@ -36,17 +69,6 @@
       "tag": "大盤",
       "group": null,
       "published": "2026-12-17T13:51:23.000Z",
-      "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "summary": "From goat herders to bars , small businesses are using prediction markets to cushion losses — but thin trading can limit that protection, analysts say.",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-17T05:07:40.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -59,62 +81,40 @@
       "group": null,
       "published": "2026-12-18T03:58:03.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "14 小時前"
     },
     {
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady.",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
-      "group": null,
-      "published": "2026-12-17T15:09:51.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-      "summary": "Why Micron’s stock is dropping after earnings —and weighing down the broader AI trade Choose MarketWatch as a favorite source of financial news # Why Micron’s stock is dropping after earnings —and weighing down the broader AI trade ## Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking Choose MarketWatch as a favorite source of financial news Micron Technology announced an additional $36 billion buyback authorization on Thursday.",
-      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T09:07:00.000Z",
-      "why": null,
-      "ago": "10 分鐘前"
-    },
-    {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-18T02:46:00.000Z",
+      "published": "2026-12-18T17:51:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "4 分鐘前"
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "summary": "Here’s the setup for tech stocks to rally through the end of the year Choose MarketWatch as a favorite source of financial news # Here’s the setup for tech stocks to rally through the end of the year ## Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist Choose MarketWatch as a favorite source of financial news The S&P 500’s information-technology sector was up 8.2% for the two days through Thursday, Dec. 17.",
+      "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-18T01:45:00.000Z",
+      "published": "2026-12-18T17:44:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "11 分鐘前"
     },
     {
-      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-18T01:07:00.000Z",
+      "published": "2026-12-18T17:15:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "40 分鐘前"
     }
   ],
   "errors": [

@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-18T09:16:37.114Z",
-  "updatedLocal": "2026/12/18 17:16:37",
+  "updated": "2026-12-18T17:55:09.072Z",
+  "updatedLocal": "2026/12/19 01:55:09",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-17T18:09:10.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "A new way to measure AI’s water footprint",
@@ -26,7 +26,18 @@
       "group": null,
       "published": "2026-12-17T14:00:00.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "New edie Extra podcast: What happens to our old tech when we trade it in?",
+      "summary": null,
+      "url": "https://www.edie.net/new-edie-extra-podcast-what-happens-to-our-old-tech-when-we-trade-it-in/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-18T17:29:22.000Z",
+      "why": null,
+      "ago": "26 分鐘前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -35,9 +46,9 @@
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-17T16:41:41.000Z",
+      "published": "2026-12-18T17:21:41.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "33 分鐘前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -46,20 +57,31 @@
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-17T16:40:05.000Z",
+      "published": "2026-12-18T17:20:05.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "35 分鐘前"
     },
     {
-      "title": "What’s in the Prime Minister’s 10-year plan for climate and sustainability?",
+      "title": "AI could increase global carbon emissions by 11% by 2040, study finds",
       "summary": null,
-      "url": "https://www.edie.net/whats-in-the-prime-ministers-10-year-plan-for-climate-and-sustainability/",
+      "url": "https://www.edie.net/ai-could-increase-global-carbon-emissions-by-11-by-2040-study-finds/",
       "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-17T15:58:15.000Z",
+      "published": "2026-12-18T17:14:51.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "40 分鐘前"
+    },
+    {
+      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+      "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+      "source": "Carbon Brief",
+      "tag": "氣候",
+      "group": null,
+      "published": "2026-12-18T12:10:52.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-18T07:00:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-17T17:56:27.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "台日韓等多地高溫刷新紀錄、石虎野放3個月遭路殺、全球野火碳排放創24年新低",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-18T02:08:13.000Z",
       "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "《大地藝術新社運》之二：聚落的陪伴行動",
-      "summary": "在Mattauw大地藝術季，是一場延續的藝術行動。在曾文溪的淺山地帶，藝術家進駐蹲點，陪伴聚落共創願景。行駛長長的山路，來到台南六甲山區的匏仔寮聚落，旁邊圍繞蜿蜒的河道，名為「曲流擺」。在藝術季展開前，專案執行林竹方就進入聚落，展開訪查、建立關係，發現聚落保存百年的烘龍眼乾產業。",
-      "url": "https://e-info.org.tw/node/244157",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-18T01:57:43.000Z",
-      "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "《大地藝術新社運》之一：流域的環境藝術",
-      "summary": "2026年第二屆台南Mattauw大地藝術季以麻豆為名，以曾文溪中下游流域過去原住民麻豆社的生活場域為基地，透過一系列藝術行動，呈現流域的地理環境、聚落樣貌與文化特色，並藉由藝術開啟人與土地、環境之間的對話與思考。在曾文溪上游區域，邀請鄒族藝術家巴蘇雅進行創作，呈現部落與河流的關係。",
-      "url": "https://e-info.org.tw/node/244156",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-18T01:57:43.000Z",
-      "why": null,
-      "ago": "7 小時前"
+      "ago": "16 小時前"
     }
   ],
   "errors": []
