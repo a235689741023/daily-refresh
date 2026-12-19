@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-19T08:57:41.977Z",
-  "updatedLocal": "2026/12/19 16:57:41",
+  "updated": "2026-12-19T17:23:15.393Z",
+  "updatedLocal": "2026/12/20 01:23:15",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-19T04:28:46.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -26,18 +26,7 @@
       "group": null,
       "published": "2026-12-18T22:43:03.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "summary": "One of the Federal Reserve's key guides for where it sees interest rates heading could be in for a major overhaul next year — if it manages to survive at all.",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T17:11:02.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -48,18 +37,18 @@
       "group": null,
       "published": "2026-12-18T19:54:20.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "One of the Federal Reserve's key guides for where it sees interest rates heading could be in for a major overhaul next year — if it manages to survive at all.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-19T00:15:00.000Z",
+      "published": "2026-12-18T17:11:02.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "昨日"
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -68,9 +57,53 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-18T23:45:00.000Z",
+      "published": "2026-12-19T15:30:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-19T15:13:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-19T15:00:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-19T15:00:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-19T15:00:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -79,42 +112,9 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-18T23:32:00.000Z",
+      "published": "2026-12-19T14:30:00.000Z",
       "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T23:12:00.000Z",
-      "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T22:01:00.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T21:47:00.000Z",
-      "why": null,
-      "ago": "11 小時前"
+      "ago": "3 小時前"
     }
   ],
   "errors": [

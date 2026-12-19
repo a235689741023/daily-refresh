@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-19T08:57:41.977Z",
-  "updatedLocal": "2026/12/19 16:57:41",
+  "updated": "2026-12-19T17:23:15.393Z",
+  "updatedLocal": "2026/12/20 01:23:15",
   "digest": null,
   "watch": [],
   "items": [
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Expanding our safeguards on AI research",
@@ -59,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-19T01:45:19.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -69,28 +69,6 @@
       "tag": "模型",
       "group": "ai",
       "published": "2026-12-18T11:30:00.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-18T08:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-18T08:00:00.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -103,7 +81,18 @@
       "group": "ai",
       "published": "2026-12-18T16:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "License To Model: Emerging US Rules Impact Global Access To Frontier AI",
+      "summary": "Putting aside its earlier permissive, innovation-fostering position on AI, the US government has pivoted hard toward building up a national security framework for regulating advanced AI.",
+      "url": "https://www.legal500.com/intelligence/united-states/technology/license-to-model-emerging-us-rules-impact-global-access-to-frontier-ai",
+      "source": "Legal 500",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-18T19:21:13.000Z",
+      "why": null,
+      "ago": "22 小時前"
     },
     {
       "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
@@ -114,7 +103,18 @@
       "group": "ai",
       "published": "2026-12-18T19:31:12.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
+      "summary": "Imagine being paid to find out how an AI chatbot could leak your company's confidential information, discriminate against customers, give dangerous advice or make a decision that could land your employer in court.",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
+      "source": "India Today",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-19T02:30:00.000Z",
+      "why": null,
+      "ago": "15 小時前"
     }
   ],
   "errors": []
