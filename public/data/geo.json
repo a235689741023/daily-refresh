@@ -1,22 +1,11 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-18T17:55:09.072Z",
-  "updatedLocal": "2026/12/19 01:55:09",
+  "updated": "2026-12-19T01:27:34.717Z",
+  "updatedLocal": "2026/12/19 09:27:34",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "2026: A Year of Growth for Esri Community Maps - More Than 735 New and Updated Community Contributions",
-      "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRS0yVEpOOG1ZVEtMTlZYdjU5SDBHby1yNzZwZWEtTWk3eHNaaUR5OUw4OVkzZ1RYOWdBcm5SRUxqRlJGRVd2b1dxZmExeEhSNzRzclg3d3NILVhfa1Q2d0hEYjNXZUdHRF94cVdEMkRZbGc2VEo5RWl3VFRLMHRpMWdoY1hrSGJMbWtKX1RmaXE3ODlVd2k0OUYtNkNTVzA2cnU3blFZbm5MMnRZTHVYck56UUFLR2xTMjBVWFd0MXN0Z2JCZVZyYnpmdnNvaHZzdlZ0eGc3eEdINHFDOVB3SDdQYnJqTmdoTmpWaTZ4a1JSRnd1RHc?oc=5",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-17T05:59:07.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
     {
       "title": "Extratropical Cyclones in the United States",
       "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
@@ -26,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-17T18:14:35.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -37,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-13T08:00:00.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
@@ -51,6 +40,17 @@
       "ago": "3 天前"
     },
     {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "We believe that people must remain in control of the future ⁠ —including the future of AI development.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T11:30:00.000Z",
+      "why": null,
+      "ago": "14 小時前"
+    },
+    {
       "title": "How we built Intelligent UI in ChatGPT",
       "summary": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -59,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-18T08:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -70,7 +70,29 @@
       "group": "ai",
       "published": "2026-12-18T08:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T00:00:00.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5, while GPT‑6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T00:00:00.000Z",
+      "why": null,
+      "ago": "昨日"
     },
     {
       "title": "Market beyond your means",
@@ -81,47 +103,8 @@
       "group": "ai",
       "published": "2026-12-18T00:00:00.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Inside Anthropic \\ Episode 3",
-      "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-17T17:44:23.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Introducing Claude Conjectures",
-      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-17T17:02:10.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Global post-election report",
-      "summary": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026.",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-17T17:00:00.000Z",
-      "why": null,
       "ago": "昨日"
     }
   ],
-  "errors": [
-    {
-      "source": "AI 政策",
-      "url": "https://news.google.com/rss/search?q=%22AI%20Act%22%20OR%20%22frontier%20AI%22%20OR%20%22AI%20safety%22%20OR%20%22export%20controls%22%20AI%20regulation&hl=en-US&gl=US&ceid=US:en",
-      "message": "HTTP 429 Too Many Requests"
-    }
-  ]
+  "errors": []
 }

@@ -1,32 +1,43 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-18T17:55:09.072Z",
-  "updatedLocal": "2026/12/19 01:55:09",
+  "updated": "2026-12-19T01:27:34.717Z",
+  "updatedLocal": "2026/12/19 09:27:34",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "How Lime decarbonized at scale after starting with a single journey",
-      "summary": "The opinions expressed here by Trellis expert contributors are their own, not those of Trellis or its editors .",
-      "url": "https://trellis.net/article/how-lime-decarbonized-at-scale-after-starting-with-a-single-journey/",
+      "title": "Updated: Sustainability leadership moves",
+      "summary": "As corporate sustainability matures, some long-time leaders are leaving the profession, while others are tackling a broader set of responsibilities following reorganizations or layoffs.",
+      "url": "https://trellis.net/article/sustainability-leadership-moves/",
       "source": "Trellis",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-17T18:09:10.000Z",
+      "published": "2026-12-18T19:09:54.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "6 小時前"
     },
     {
-      "title": "A new way to measure AI’s water footprint",
-      "summary": "Sustainable AI Group, the consultancy founded by former Salesforce and Hugging Face subject matter experts, has created an open-source resource to help companies understand the full spectrum of AI’s water impacts.",
-      "url": "https://trellis.net/article/sustainable-ai-water-methodology/",
+      "title": "Updated: Sustainable AI tools, frameworks and best practices",
+      "summary": "Sustainability professionals are scrambling to understand how AI adoption will impact environmental goals.",
+      "url": "https://trellis.net/article/sustainable-ai-tools-frameworks-best-practices/",
       "source": "Trellis",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-17T14:00:00.000Z",
+      "published": "2026-12-18T17:24:26.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Renewables supply more than half of UK electricity in record quarter",
+      "summary": null,
+      "url": "https://www.edie.net/renewables-supply-more-than-half-of-uk-electricity-in-record-quarter/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-18T18:10:17.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "New edie Extra podcast: What happens to our old tech when we trade it in?",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-18T17:29:22.000Z",
       "why": null,
-      "ago": "26 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-18T17:21:41.000Z",
       "why": null,
-      "ago": "33 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-18T17:20:05.000Z",
       "why": null,
-      "ago": "35 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "AI could increase global carbon emissions by 11% by 2040, study finds",
@@ -70,7 +81,7 @@
       "group": null,
       "published": "2026-12-18T17:14:51.000Z",
       "why": null,
-      "ago": "40 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
@@ -81,7 +92,7 @@
       "group": null,
       "published": "2026-12-18T12:10:52.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
@@ -92,27 +103,16 @@
       "group": null,
       "published": "2026-12-18T07:00:00.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
-      "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
-      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
-      "source": "Carbon Brief",
-      "tag": "氣候",
-      "group": null,
-      "published": "2026-12-17T17:56:27.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "台日韓等多地高溫刷新紀錄、石虎野放3個月遭路殺、全球野火碳排放創24年新低",
-      "summary": "氣象署表示，今年冬天受到超強聖嬰現象影響，東亞地區的偏暖程度甚至更為顯著，除台北氣象站連續4天高溫達30℃以上，刷新紀錄外，日韓、中國等多處地區也創下高溫紀錄。（ 報導） 台中市出現首例本土茲卡病毒感染症個案，市府衛生局17日表示，個案發病前曾頻繁前往太平區咬人狗坑登山步道運動，17日已全數完成化學防治。",
-      "url": "https://e-info.org.tw/node/244221",
+      "title": "沙崙保育台積電願出力 政院組OECM示範小組 鳥會籲勿為草鴞犧牲森林",
+      "summary": "國科會推動南科沙崙園區，但開發涉及草鴞等保育物種棲地。國科會昨（17）日在行政院會報告，台積電已表達保育合作意願，後續將與台糖等單位研議簽署合作備忘錄，行政院也已成立「沙崙保育共生示範專區推動小組」，跨部會推動沙崙及周遭棲地營造及保育。",
+      "url": "https://e-info.org.tw/node/244224",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-18T02:08:13.000Z",
+      "published": "2026-12-18T09:18:19.000Z",
       "why": null,
       "ago": "16 小時前"
     }
