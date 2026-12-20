@@ -1,33 +1,11 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-20T09:07:13.510Z",
-  "updatedLocal": "2026/12/20 17:07:13",
+  "updated": "2026-12-20T17:32:11.654Z",
+  "updatedLocal": "2026/12/21 01:32:11",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "Updated: Sustainability leadership moves",
-      "summary": "As corporate sustainability matures, some long-time leaders are leaving the profession, while others are tackling a broader set of responsibilities following reorganizations or layoffs.",
-      "url": "https://trellis.net/article/sustainability-leadership-moves/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-18T19:09:54.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Updated: Sustainable AI tools, frameworks and best practices",
-      "summary": "Sustainability professionals are scrambling to understand how AI adoption will impact environmental goals.",
-      "url": "https://trellis.net/article/sustainable-ai-tools-frameworks-best-practices/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-18T17:24:26.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
     {
       "title": "碳費剛入袋49.7億！台灣再推ETS 台積電、中鋼等19家率先練兵- 要聞",
       "summary": "台灣今年才剛完成首次碳費徵收，碳定價政策就迎來新的轉折。12月11日，環境部與台灣碳權交易所（TCX）正式啟動台灣總量管制與排放交易制度（TW ETS）試行平台，首波鎖定台積電、中鋼、台電等19家大型企業、127座工廠，預計2027年、2028年展開為期兩年的模擬交易，為2030年碳費與ETS雙軌並行預作準備。",
@@ -37,7 +15,7 @@
       "group": null,
       "published": "2026-12-20T00:01:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "韓國取經台灣淨零建築 建研所攜手睿田能源推動立面光電實證",
@@ -48,7 +26,7 @@
       "group": null,
       "published": "2026-12-19T12:58:59.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
       "title": "邀企業加入淨零綠生活 南環局召開綠色研習會",
@@ -59,62 +37,18 @@
       "group": null,
       "published": "2026-12-19T12:13:15.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Renewables supply more than half of UK electricity in record quarter",
-      "summary": null,
-      "url": "https://www.edie.net/renewables-supply-more-than-half-of-uk-electricity-in-record-quarter/",
-      "source": "edie",
+      "title": "ESG Today: Week in Review",
+      "summary": "See below for the highlights of the past week, and get all your ESG news at ESG Today: Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste Iberdrola Acquires More than 400 MW of Wind Capacity in Greece Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms BCG, Bain Sign Reforestation-based Carbon Removal Deals with Mombak Apple Signs its First Offshore Wind Deal to Power Devices with Renewable Energy Plugging Into a More Affordable and Competitive Future Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries EU Commission Launches Circular Economy Act Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project India Proposes Easing Regulatory Burden for ESG Ratings Providers EU Countries Fail to Reach Agreement on ETS Carbon Market ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures How Tariffs Inflate the Carbon Emissions that Companies Report Assurance Is Coming: Is Your ESG Data Audit-Ready?",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-288/",
+      "source": "ESG Today",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-18T18:10:17.000Z",
+      "published": "2026-12-20T10:19:13.000Z",
       "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "New edie Extra podcast: What happens to our old tech when we trade it in?",
-      "summary": null,
-      "url": "https://www.edie.net/new-edie-extra-podcast-what-happens-to-our-old-tech-when-we-trade-it-in/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-18T17:29:22.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Apply now: Entries open for the edie Awards 2027",
-      "summary": null,
-      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-18T17:21:41.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
-      "summary": null,
-      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-18T17:20:05.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "AI could increase global carbon emissions by 11% by 2040, study finds",
-      "summary": null,
-      "url": "https://www.edie.net/ai-could-increase-global-carbon-emissions-by-11-by-2040-study-finds/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-18T17:14:51.000Z",
-      "why": null,
-      "ago": "2 天前"
+      "ago": "7 小時前"
     }
   ],
   "errors": []
