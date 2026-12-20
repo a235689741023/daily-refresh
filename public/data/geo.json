@@ -1,32 +1,32 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-19T17:23:15.393Z",
-  "updatedLocal": "2026/12/20 01:23:15",
+  "updated": "2026-12-20T01:13:06.140Z",
+  "updatedLocal": "2026/12/20 09:13:06",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "Java4Shell Vulnerability",
-      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
+      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/cve-2026-114938-aka-java4shell",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-17T08:00:00.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
-      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
+      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-13T08:00:00.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "7 天前"
     },
     {
       "title": "Extratropical Cyclones in the United States",
@@ -59,27 +59,27 @@
       "group": "ai",
       "published": "2026-12-19T01:45:19.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "We believe that people must remain in control of the future ⁠ —including the future of AI development.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "tag": "模型",
+      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
+      "summary": "Imagine being paid to find out how an AI chatbot could leak your company's confidential information, discriminate against customers, give dangerous advice or make a decision that could land your employer in court.",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
+      "source": "India Today",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-18T11:30:00.000Z",
+      "published": "2026-12-19T02:30:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "23 小時前"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "This year, advances at the frontier transformed how people work, create, and solve problems.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "tag": "模型",
+      "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+      "summary": "New Jersey Gov. Mikie Sherrill is calling for stronger oversight of advanced artificial intelligence systems, unveiling a five-part safety framework that would give the state greater authority to intervene when AI technology threatens public safety.",
+      "url": "https://statescoop.com/new-jersey-governor-unveils-ai-safety-framework-with-focus-on-emergency-shutdowns-accountability/",
+      "source": "StateScoop",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-18T16:00:00.000Z",
+      "published": "2026-12-18T19:31:12.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -92,29 +92,7 @@
       "group": "ai",
       "published": "2026-12-18T19:21:13.000Z",
       "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
-      "summary": "New Jersey Gov. Mikie Sherrill is calling for stronger oversight of advanced artificial intelligence systems, unveiling a five-part safety framework that would give the state greater authority to intervene when AI technology threatens public safety.",
-      "url": "https://statescoop.com/new-jersey-governor-unveils-ai-safety-framework-with-focus-on-emergency-shutdowns-accountability/",
-      "source": "StateScoop",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-18T19:31:12.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
-      "summary": "Imagine being paid to find out how an AI chatbot could leak your company's confidential information, discriminate against customers, give dangerous advice or make a decision that could land your employer in court.",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
-      "source": "India Today",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-19T02:30:00.000Z",
-      "why": null,
-      "ago": "15 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []

@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-19T17:23:15.393Z",
-  "updatedLocal": "2026/12/20 01:23:15",
+  "updated": "2026-12-20T01:13:06.140Z",
+  "updatedLocal": "2026/12/20 09:13:06",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-18T19:09:54.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Updated: Sustainable AI tools, frameworks and best practices",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-18T17:24:26.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Renewables supply more than half of UK electricity in record quarter",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-18T18:10:17.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
     },
     {
       "title": "New edie Extra podcast: What happens to our old tech when we trade it in?",
@@ -48,7 +48,7 @@
       "group": null,
       "published": "2026-12-18T17:29:22.000Z",
       "why": null,
-      "ago": "24 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -84,15 +84,26 @@
       "ago": "昨日"
     },
     {
-      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-      "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
-      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
-      "source": "Carbon Brief",
-      "tag": "氣候",
+      "title": "ISSB Issues Inaugural Global Sustainability Disclosure Standards",
+      "summary": "The first draft versions of the Standards were published on 31 March 2022 and were made available for public consultation until 29 July 2022.",
+      "url": "https://www.legal500.com/intelligence/united-states/corporate-commercial-law/issb-issues-inaugural-global-sustainability-disclosure-standards",
+      "source": "Legal 500",
+      "tag": "法規",
       "group": null,
-      "published": "2026-12-18T12:10:52.000Z",
+      "published": "2026-12-18T16:50:09.000Z",
       "why": null,
       "ago": "昨日"
+    },
+    {
+      "title": "碳費剛入袋49.7億！台灣再推ETS 台積電、中鋼等19家率先練兵- 要聞",
+      "summary": "台灣今年才剛完成首次碳費徵收，碳定價政策就迎來新的轉折。12月11日，環境部與台灣碳權交易所（TCX）正式啟動台灣總量管制與排放交易制度（TW ETS）試行平台，首波鎖定台積電、中鋼、台電等19家大型企業、127座工廠，預計2027年、2028年展開為期兩年的模擬交易，為2030年碳費與ETS雙軌並行預作準備。",
+      "url": "https://www.ctee.com.tw/news/20261220700006-430104",
+      "source": "工商時報",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-20T00:01:00.000Z",
+      "why": null,
+      "ago": "1 小時前"
     },
     {
       "title": "韓國取經台灣淨零建築 建研所攜手睿田能源推動立面光電實證",
@@ -101,20 +112,9 @@
       "source": "蕃新聞",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-19T12:48:05.000Z",
+      "published": "2026-12-19T12:58:59.000Z",
       "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "邀企業加入淨零綠生活 南環局召開綠色研習會",
-      "summary": "南市環保局召開綠色辦公與綠色採購實務研習會，邀臺南企業加入淨零綠生活大聯盟，共享資源共創永續商機。（記者李嘉祥攝） ▲南市環保局召開綠色辦公與綠色採購實務研習會，邀臺南企業加入淨零綠生活大聯盟，共享資源共創永續商機。",
-      "url": "https://tw.news.yahoo.com/%E9%82%80%E4%BC%81%E6%A5%AD%E5%8A%A0%E5%85%A5%E6%B7%A8%E9%9B%B6%E7%B6%A0%E7%94%9F%E6%B4%BB-%E5%8D%97%E7%92%B0%E5%B1%80%E5%8F%AC%E9%96%8B%E7%B6%A0%E8%89%B2%E7%A0%94%E7%BF%92%E6%9C%83-121315048.html",
-      "source": "Yahoo新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-19T12:13:15.000Z",
-      "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     }
   ],
   "errors": []
