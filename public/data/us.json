@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-20T01:13:06.140Z",
-  "updatedLocal": "2026/12/20 09:13:06",
+  "updated": "2026-12-20T09:07:13.510Z",
+  "updatedLocal": "2026/12/20 17:07:13",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,28 +15,6 @@
       "group": null,
       "published": "2026-12-19T04:28:46.000Z",
       "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "summary": "Commerce Secretary Howard Lutnick's testimony in front of the Senate banking committee on Thursday appears to have made traders on prediction markets think his footing in the Trump administration is stronger than before.",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T22:43:03.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "summary": "New York Federal Reserve President John Williams said Friday that artificial intelligence is creating demand in the economy that is driving up prices and likely will require higher interest rates .",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-18T19:54:20.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
@@ -48,7 +26,7 @@
       "group": null,
       "published": "2026-12-19T23:00:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -59,7 +37,7 @@
       "group": null,
       "published": "2026-12-19T22:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -70,7 +48,7 @@
       "group": null,
       "published": "2026-12-19T22:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -81,7 +59,7 @@
       "group": null,
       "published": "2026-12-19T21:30:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -92,7 +70,7 @@
       "group": null,
       "published": "2026-12-19T20:15:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
@@ -103,18 +81,40 @@
       "group": null,
       "published": "2026-12-19T20:00:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "summary": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA Choose MarketWatch as a favorite source of financial news # Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA ## ‘Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,’ an analyst says Choose MarketWatch as a favorite source of financial news Bank of America projects the cybersecurity market to more than double to $412 billion by 2030, up from $209 billion in 2025.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-19T19:31:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "14 小時前"
+    },
+    {
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-19T15:13:00.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-19T15:00:00.000Z",
+      "why": null,
+      "ago": "18 小時前"
     }
   ],
   "errors": [

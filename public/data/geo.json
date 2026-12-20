@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-20T01:13:06.140Z",
-  "updatedLocal": "2026/12/20 09:13:06",
+  "updated": "2026-12-20T09:07:13.510Z",
+  "updatedLocal": "2026/12/20 17:07:13",
   "digest": null,
   "watch": [],
   "items": [
@@ -18,28 +18,6 @@
       "ago": "3 天前"
     },
     {
-      "title": "Brotli / Node.js Vulnerabilities",
-      "summary": "]( The most trusted mapping and analytics platform used by Fortune 500 companies. It is enterprise-ready and scalable for small teams and large organizations.",
-      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-13T08:00:00.000Z",
-      "why": null,
-      "ago": "7 天前"
-    },
-    {
-      "title": "Extratropical Cyclones in the United States",
-      "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
-      "url": "https://www.geographyrealm.com/extratropical-cyclones-in-the-united-states/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-17T18:14:35.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
       "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
       "summary": "NVIDIA has announced an open toolkit called GeoNeMo , which, it says, will helps developers build agents to speed geospatial intelligence by developing agents that run aboard satellites for time-critical missions.",
       "url": "https://www.spatialsource.com.au/nvidia-announces-geospatial-agent-toolkit-for-geoint/",
@@ -51,6 +29,17 @@
       "ago": "4 天前"
     },
     {
+      "title": "Extratropical Cyclones in the United States",
+      "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
+      "url": "https://www.geographyrealm.com/extratropical-cyclones-in-the-united-states/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-17T18:14:35.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
       "title": "Expanding our safeguards on AI research",
       "summary": "We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -59,18 +48,40 @@
       "group": "ai",
       "published": "2026-12-19T01:45:19.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "We believe that people must remain in control of the future ⁠ —including the future of AI development.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T11:30:00.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "This year, advances at the frontier transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-18T16:00:00.000Z",
+      "why": null,
+      "ago": "2 天前"
     },
     {
       "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
-      "summary": "Imagine being paid to find out how an AI chatbot could leak your company's confidential information, discriminate against customers, give dangerous advice or make a decision that could land your employer in court.",
+      "summary": null,
       "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
       "source": "India Today",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-19T02:30:00.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
     },
     {
       "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
@@ -81,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-18T19:31:12.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "License To Model: Emerging US Rules Impact Global Access To Frontier AI",
@@ -92,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-18T19:21:13.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     }
   ],
   "errors": []
