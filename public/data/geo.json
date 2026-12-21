@@ -1,11 +1,33 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-21T10:13:49.125Z",
-  "updatedLocal": "2026/12/21 18:13:49",
+  "updated": "2026-12-21T21:20:19.054Z",
+  "updatedLocal": "2026/12/22 05:20:19",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Greenwich Mean Time and the Geography of Time Zones",
+      "summary": "Greenwich Mean Time (GMT) is the time zone with a zero-hour difference from Coordinated Universal Time (UTC) , the international standard for timekeeping.",
+      "url": "https://www.geographyrealm.com/geography-time-zones/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-21T19:30:52.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Which Country Has the Most Time Zones?",
+      "summary": "The boundaries on a world time zone map often follow political borders rather than lines of longitude. The size of a country is not a reliable guide to how many time zones it uses.",
+      "url": "https://www.geographyrealm.com/country-time-zones/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-21T18:30:36.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
     {
       "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
       "summary": "The U.S. Census Bureau has released a new statistical grid that divides the United States and its territories into squares measuring one kilometer on each side.",
@@ -15,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-21T05:42:36.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Java4Shell Vulnerability",
@@ -26,18 +48,7 @@
       "group": "gis",
       "published": "2026-12-17T08:00:00.000Z",
       "why": null,
-      "ago": "4 天前"
-    },
-    {
-      "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
-      "summary": "NVIDIA has announced an open toolkit called GeoNeMo , which, it says, will helps developers build agents to speed geospatial intelligence by developing agents that run aboard satellites for time-critical missions.",
-      "url": "https://www.spatialsource.com.au/nvidia-announces-geospatial-agent-toolkit-for-geoint/",
-      "source": "Spatial Source",
-      "tag": "研究",
-      "group": "gis",
-      "published": "2026-12-15T22:00:42.000Z",
-      "why": null,
-      "ago": "6 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Extratropical Cyclones in the United States",
@@ -51,48 +62,70 @@
       "ago": "4 天前"
     },
     {
-      "title": "Timothée Chalamet Urges AI Safety Measures on SNL",
-      "summary": "Published 2026.12.21.10:12 Updated 2026.12.21.",
-      "url": "https://www.chosun.com/english/industry-en/2026/12/21/6WSJ65JEYRECPGBQAM4RAI4E2I/",
-      "source": "조선일보",
-      "tag": "政策",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-21T01:16:48.000Z",
+      "published": "2026-12-21T20:02:35.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "1 小時前"
     },
     {
-      "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA)",
-      "summary": "The U.S. Senate on Sunday approved legislation intended to further restrict China's access to advanced artificial intelligence processors and semiconductor manufacturing equipment, raising the prospect of additional export limitations for Nvidia ( NVDA ) and other U.S. technology companies.",
-      "url": "https://seekingalpha.com/news/4684857-senate-passes-tougher-ai-chip-export-controls-raising-risks-for-nvidia",
-      "source": "Seeking Alpha",
-      "tag": "政策",
+      "title": "Sharing our current approach to aligning Claude",
+      "summary": "Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning.",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "source": "Anthropic",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-20T14:33:56.000Z",
+      "published": "2026-12-21T17:54:12.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "3 小時前"
     },
     {
-      "title": "'We don’t all want to f***ing die': Timothée Chalamet makes unexpected AI safety appeal on Saturday Night Live",
-      "summary": "Hollywood actor Timothée Chalamet has called on the artificial intelligence (AI) industry to introduce stronger safety measures, warning about the risks of unchecked AI development.",
-      "url": "https://www.livemint.com/ai/we-dont-all-want-to-die-timoth-e-chalamet-makes-unexpected-ai-safety-appeal-during-saturday-night-live-11797823705562.html",
-      "source": "Livemint",
-      "tag": "政策",
+      "title": "Updating Claude’s constitution",
+      "summary": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-21T03:36:05.000Z",
+      "published": "2026-12-21T18:03:22.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "3 小時前"
     },
     {
-      "title": "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher",
-      "summary": "Add ANI As A Trusted Source For Reliable Information ]( Monday, December 21, 2026 Updated 15:39 IST > >AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher # AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher Artificial intelligence (AI) is advancing so rapidly that researchers may not have enough time to develop safeguards to keep the technology under control, former Google DeepMind researcher Neel Nanda has warned, calling for greater urgency in addressing risks associated with increasingly capable AI systems.",
-      "url": "https://www.aninews.in/news/business/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher20261221090959/",
-      "source": "ANI News",
-      "tag": "政策",
+      "title": "Anthropic’s alignment evaluations",
+      "summary": "We describe the four main types of evaluation that guide alignment training at Anthropic: replays of internal deployment sessions, automated audits, static targeted evaluations, and held-out training tasks.",
+      "url": "https://alignment.anthropic.com/training/evaluations/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
       "group": "ai",
-      "published": "2026-12-21T03:39:00.000Z",
+      "published": "2026-12-21T17:56:14.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Anthropic’s alignment training interventions",
+      "summary": "We describe the main alignment interventions we use in Claude’s training.",
+      "url": "https://alignment.anthropic.com/training/interventions/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-21T17:57:35.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Training process",
+      "summary": "Inoculation prompting reduces some kinds of bad generalization when training-time hack rates are high, but has no substantial effect at the low hack rates of our current production runs, so we have decided to remove our global inoculation prompt.",
+      "url": "https://alignment.anthropic.com/training/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-21T17:47:31.000Z",
+      "why": null,
+      "ago": "4 小時前"
     }
   ],
   "errors": []
