@@ -1,14 +1,25 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-21T01:24:19.730Z",
-  "updatedLocal": "2026/12/21 09:24:19",
+  "updated": "2026-12-21T10:13:49.125Z",
+  "updatedLocal": "2026/12/21 18:13:49",
   "digest": null,
   "watch": [],
   "items": [
     {
+      "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
+      "summary": "The U.S. Census Bureau has released a new statistical grid that divides the United States and its territories into squares measuring one kilometer on each side.",
+      "url": "https://www.geographyrealm.com/census-statistical-grid/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-21T05:42:36.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
       "title": "Java4Shell Vulnerability",
-      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
+      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/cve-2026-114938-aka-java4shell",
       "source": "Esri",
       "tag": "平台",
@@ -26,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-15T22:00:42.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "Extratropical Cyclones in the United States",
@@ -37,18 +48,18 @@
       "group": "gis",
       "published": "2026-12-17T18:14:35.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "summary": "We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Anthropic",
-      "tag": "模型",
+      "title": "Timothée Chalamet Urges AI Safety Measures on SNL",
+      "summary": "Published 2026.12.21.10:12 Updated 2026.12.21.",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/21/6WSJ65JEYRECPGBQAM4RAI4E2I/",
+      "source": "조선일보",
+      "tag": "政策",
       "group": "ai",
-      "published": "2026-12-19T01:45:19.000Z",
+      "published": "2026-12-21T01:16:48.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "9 小時前"
     },
     {
       "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA)",
@@ -59,18 +70,29 @@
       "group": "ai",
       "published": "2026-12-20T14:33:56.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "20 小時前"
     },
     {
-      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
-      "summary": "Imagine being paid to find out how an AI chatbot could leak your company's confidential information, discriminate against customers, give dangerous advice or make a decision that could land your employer in court.",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
-      "source": "India Today",
+      "title": "'We don’t all want to f***ing die': Timothée Chalamet makes unexpected AI safety appeal on Saturday Night Live",
+      "summary": "Hollywood actor Timothée Chalamet has called on the artificial intelligence (AI) industry to introduce stronger safety measures, warning about the risks of unchecked AI development.",
+      "url": "https://www.livemint.com/ai/we-dont-all-want-to-die-timoth-e-chalamet-makes-unexpected-ai-safety-appeal-during-saturday-night-live-11797823705562.html",
+      "source": "Livemint",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-19T02:30:00.000Z",
+      "published": "2026-12-21T03:36:05.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "7 小時前"
+    },
+    {
+      "title": "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher",
+      "summary": "Add ANI As A Trusted Source For Reliable Information ]( Monday, December 21, 2026 Updated 15:39 IST > >AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher # AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher Artificial intelligence (AI) is advancing so rapidly that researchers may not have enough time to develop safeguards to keep the technology under control, former Google DeepMind researcher Neel Nanda has warned, calling for greater urgency in addressing risks associated with increasingly capable AI systems.",
+      "url": "https://www.aninews.in/news/business/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher20261221090959/",
+      "source": "ANI News",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-21T03:39:00.000Z",
+      "why": null,
+      "ago": "7 小時前"
     }
   ],
   "errors": []
