@@ -1,21 +1,21 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-20T17:32:11.654Z",
-  "updatedLocal": "2026/12/21 01:32:11",
+  "updated": "2026-12-21T01:24:19.730Z",
+  "updatedLocal": "2026/12/21 09:24:19",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "Java4Shell Vulnerability",
-      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
+      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
       "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/cve-2026-114938-aka-java4shell",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
       "published": "2026-12-17T08:00:00.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "NVIDIA announces geospatial agent toolkit for GEOINT",
@@ -51,6 +51,17 @@
       "ago": "2 天前"
     },
     {
+      "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA)",
+      "summary": "The U.S. Senate on Sunday approved legislation intended to further restrict China's access to advanced artificial intelligence processors and semiconductor manufacturing equipment, raising the prospect of additional export limitations for Nvidia ( NVDA ) and other U.S. technology companies.",
+      "url": "https://seekingalpha.com/news/4684857-senate-passes-tougher-ai-chip-export-controls-raising-risks-for-nvidia",
+      "source": "Seeking Alpha",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-20T14:33:56.000Z",
+      "why": null,
+      "ago": "11 小時前"
+    },
+    {
       "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
       "summary": "Imagine being paid to find out how an AI chatbot could leak your company's confidential information, discriminate against customers, give dangerous advice or make a decision that could land your employer in court.",
       "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safety-careers-salaries-degrees-skills-and-how-to-enter-this-new-career-3064383-2026-12-19",
@@ -58,28 +69,6 @@
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-19T02:30:00.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
-      "summary": "New Jersey Gov. Mikie Sherrill is calling for stronger oversight of advanced artificial intelligence systems, unveiling a five-part safety framework that would give the state greater authority to intervene when AI technology threatens public safety.",
-      "url": "https://statescoop.com/new-jersey-governor-unveils-ai-safety-framework-with-focus-on-emergency-shutdowns-accountability/",
-      "source": "StateScoop",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-18T19:31:12.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "License To Model: Emerging US Rules Impact Global Access To Frontier AI",
-      "summary": "Putting aside its earlier permissive, innovation-fostering position on AI, the US government has pivoted hard toward building up a national security framework for regulating advanced AI.",
-      "url": "https://www.legal500.com/intelligence/united-states/technology/license-to-model-emerging-us-rules-impact-global-access-to-frontier-ai",
-      "source": "Legal 500",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-18T19:21:13.000Z",
       "why": null,
       "ago": "2 天前"
     }

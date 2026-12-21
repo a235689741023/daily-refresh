@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-20T17:32:11.654Z",
-  "updatedLocal": "2026/12/21 01:32:11",
+  "updated": "2026-12-21T01:24:19.730Z",
+  "updatedLocal": "2026/12/21 09:24:19",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "台灣航港新視野第三期發布 聚焦淨零浪潮轉型展現我航運永續實力",
+      "summary": "由財團法人驗船中心、交通部航港局與臺灣港務股份有限公司共同創立的期刊《台灣航港新視野》第三期(115年12月號)，於12月18日正式於三方官方網站發布。本期由驗船中心主辦，以「淨零浪潮中的船舶轉型」為主軸，呼應全球海運減碳趨勢，透過不同單元的深度採訪，完整呈現我國航運產業在面對能源轉型的策略布局，以及專業船舶檢驗如何守護航行安全，展現臺灣航運業的韌性與國際競爭力。",
+      "url": "https://www.cdns.com.tw/articles/1507517",
+      "source": "中華新聞雲／中華日報",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-21T00:58:17.000Z",
+      "why": null,
+      "ago": "26 分鐘前"
+    },
     {
       "title": "碳費剛入袋49.7億！台灣再推ETS 台積電、中鋼等19家率先練兵- 要聞",
       "summary": "台灣今年才剛完成首次碳費徵收，碳定價政策就迎來新的轉折。12月11日，環境部與台灣碳權交易所（TCX）正式啟動台灣總量管制與排放交易制度（TW ETS）試行平台，首波鎖定台積電、中鋼、台電等19家大型企業、127座工廠，預計2027年、2028年展開為期兩年的模擬交易，為2030年碳費與ETS雙軌並行預作準備。",
@@ -15,29 +26,18 @@
       "group": null,
       "published": "2026-12-20T00:01:00.000Z",
       "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "韓國取經台灣淨零建築 建研所攜手睿田能源推動立面光電實證",
-      "summary": "發布：2026/12/19 20:58（台灣時間）資料更新：2026/12/19 20:59（台灣時間） 【說新聞記者 朱郡儀／綜合 報導】臺灣立面光電有條件免請領雜項執照新制上路，韓國產業通商資源部前第一次長、現任韓國產業聯合論壇會長鄭晚基12月18日參訪內政部建築研究所材料實驗中心，肯定臺灣透過政府政策引導、研究機構實證與民間技術創新，推動既有建築淨零轉型，相關經驗值得韓國借鏡。",
-      "url": "https://n.yam.com/Article/20261219919461",
-      "source": "蕃新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-19T12:58:59.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "邀企業加入淨零綠生活 南環局召開綠色研習會",
-      "summary": "▲南市環保局召開綠色辦公與綠色採購實務研習會，邀臺南企業加入淨零綠生活大聯盟，共享資源共創永續商機。（記者李嘉祥攝） 臺南市環保局於南科育成中心國際會議廳辦理「臺南市企業綠色辦公與綠色採購實務研習會」，邀請企業加入環境部「淨零綠生活大聯盟」，透過資源共享、經驗交流及合作媒合，拓展永續商機，並經由專題講授及企業實務經驗分享，協助業者掌握綠色轉型的具體作法。",
-      "url": "https://tw.news.yahoo.com/%E9%82%80%E4%BC%81%E6%A5%AD%E5%8A%A0%E5%85%A5%E6%B7%A8%E9%9B%B6%E7%B6%A0%E7%94%9F%E6%B4%BB-%E5%8D%97%E7%92%B0%E5%B1%80%E5%8F%AC%E9%96%8B%E7%B6%A0%E8%89%B2%E7%A0%94%E7%BF%92%E6%9C%83-121315048.html",
-      "source": "Yahoo新聞",
-      "tag": "台灣",
+      "title": "Toyota New Zealand Lowers 2030 Tailpipe Emissions Goal to 27.5% From 46%",
+      "summary": "Toyota New Zealand has lowered its 2030 target for cutting tailpipe emissions from the new vehicles it sells. The goal is now a 27.5% reduction, compared with the 46% cut it announced in November 2022.",
+      "url": "https://esgnews.com/toyota-new-zealand-emissions-target-2030/",
+      "source": "ESG News",
+      "tag": "國際",
       "group": null,
-      "published": "2026-12-19T12:13:15.000Z",
+      "published": "2026-12-20T21:19:05.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "4 小時前"
     },
     {
       "title": "ESG Today: Week in Review",
@@ -48,7 +48,7 @@
       "group": null,
       "published": "2026-12-20T10:19:13.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     }
   ],
   "errors": []
