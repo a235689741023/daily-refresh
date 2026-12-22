@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-21T21:20:19.054Z",
-  "updatedLocal": "2026/12/22 05:20:19",
+  "updated": "2026-12-22T03:23:28.381Z",
+  "updatedLocal": "2026/12/22 11:23:28",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-21T15:03:38.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Chemical companies making questionable claims about avoided emissions, study finds",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-21T07:00:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Why energy storage is posting record growth",
@@ -37,7 +37,18 @@
       "group": null,
       "published": "2026-12-21T07:00:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "20 小時前"
+    },
+    {
+      "title": "UK packaging industry calls for sustainability rules to go beyond recyclability",
+      "summary": null,
+      "url": "https://www.edie.net/uk-packaging-industry-calls-for-sustainability-rules-to-go-beyond-recyclability/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-22T03:14:11.000Z",
+      "why": null,
+      "ago": "9 分鐘前"
     },
     {
       "title": "From the Hormuz energy shock to fossil fuel phase-outs: The 12 biggest sustainability stories of 2026 (Part One)",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-21T17:55:31.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Cleantech innovation in 2026: Three trends that defined the year",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-21T15:17:04.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "UK Government halts new connections as grid delays threaten Clean Power 2030",
@@ -70,7 +81,7 @@
       "group": null,
       "published": "2026-12-21T13:33:31.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -81,7 +92,7 @@
       "group": null,
       "published": "2026-12-21T10:21:41.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -92,29 +103,18 @@
       "group": null,
       "published": "2026-12-21T10:20:05.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
-      "title": "未來海域工程要繳「影響費」 海洋發展基金年收上看7億元",
-      "summary": "海委會17日公布「海洋發展基金」設置規劃，啟動財源預計由企業及港區經營單位挹注，預計每年收入3～5億元，部分收入也將成立「白海豚保育專戶」投入保育工作；預期中長期以法制收費銜接，屆時海域使用單位必須繳交海域開發影響費，年收入規模上看7.25億元。",
-      "url": "https://e-info.org.tw/node/244232",
+      "title": "桃園首創廢棄物處理機構風險燈號、美資料中心燃氣電廠八個月暴增76%、冰島農場附近發現北極熊",
+      "summary": "環保團體16日開記者會質疑台中市大里掩埋場涉嫌砍樹整地、堆放太空包污染水質等疑慮。市長盧秀燕18日上午親赴往視察，聽取環境保護局簡報，並表示，環境部訂定垃圾「零裸露」政策，要求須於今年12月31日前完成相關作業，市府已提前在11月29日完成，並將相關資料提報中央，肯定環保團隊的執行成果，也感謝同仁長期以來的辛勞與付出。",
+      "url": "https://www.e-info.org.tw/node/244236",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-21T07:13:20.000Z",
+      "published": "2026-12-22T02:44:13.000Z",
       "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "中國出現MERS死亡病例、台中步道入口設茲卡病毒篩檢站、德國電動汽車購車補貼1/4流向中國車廠",
-      "summary": "台中出現首例本土茲卡病毒感染症，台中市衛生局健康監測列同住者及密切接觸者共11人，目前均無症狀。個案發病前密集在咬人狗坑步道活動，市府也在入口張貼防疫管制公告，要求民眾2027年1月17日前暫時避免進步道，必要進入時須落實防蚊措施。",
-      "url": "https://e-info.org.tw/node/244230",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-21T02:23:12.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "39 分鐘前"
     }
   ],
   "errors": []

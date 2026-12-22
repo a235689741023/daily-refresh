@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-21T21:20:19.054Z",
-  "updatedLocal": "2026/12/22 05:20:19",
+  "updated": "2026-12-22T03:23:28.381Z",
+  "updatedLocal": "2026/12/22 11:23:28",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-21T19:30:52.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "Which Country Has the Most Time Zones?",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-21T18:30:36.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-21T05:42:36.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Java4Shell Vulnerability",
@@ -62,6 +62,28 @@
       "ago": "4 天前"
     },
     {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-21T23:57:16.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "How AI is changing AI research",
+      "summary": "We’re sharing an update on how AI is changing AI research at Anthropic.",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T00:03:23.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
       "summary": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -70,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-21T20:02:35.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "7 小時前"
     },
     {
       "title": "Sharing our current approach to aligning Claude",
@@ -81,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-21T17:54:12.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Updating Claude’s constitution",
@@ -92,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-21T18:03:22.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Anthropic’s alignment evaluations",
@@ -103,29 +125,7 @@
       "group": "ai",
       "published": "2026-12-21T17:56:14.000Z",
       "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "Anthropic’s alignment training interventions",
-      "summary": "We describe the main alignment interventions we use in Claude’s training.",
-      "url": "https://alignment.anthropic.com/training/interventions/",
-      "source": "Anthropic Alignment Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T17:57:35.000Z",
-      "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "Training process",
-      "summary": "Inoculation prompting reduces some kinds of bad generalization when training-time hack rates are high, but has no substantial effect at the low hack rates of our current production runs, so we have decided to remove our global inoculation prompt.",
-      "url": "https://alignment.anthropic.com/training/",
-      "source": "Anthropic Alignment Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T17:47:31.000Z",
-      "why": null,
-      "ago": "4 小時前"
+      "ago": "9 小時前"
     }
   ],
   "errors": []
