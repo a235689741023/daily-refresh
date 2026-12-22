@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-22T03:23:28.381Z",
-  "updatedLocal": "2026/12/22 11:23:28",
+  "updated": "2026-12-22T09:55:35.541Z",
+  "updatedLocal": "2026/12/22 17:55:35",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-21T19:30:52.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Which Country Has the Most Time Zones?",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-21T18:30:36.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
@@ -37,18 +37,7 @@
       "group": "gis",
       "published": "2026-12-21T05:42:36.000Z",
       "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Java4Shell Vulnerability",
-      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
-      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/cve-2026-114938-aka-java4shell",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-17T08:00:00.000Z",
-      "why": null,
-      "ago": "5 天前"
+      "ago": "昨日"
     },
     {
       "title": "Extratropical Cyclones in the United States",
@@ -59,18 +48,7 @@
       "group": "gis",
       "published": "2026-12-17T18:14:35.000Z",
       "why": null,
-      "ago": "4 天前"
-    },
-    {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "summary": "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI.",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T23:57:16.000Z",
-      "why": null,
-      "ago": "3 小時前"
+      "ago": "5 天前"
     },
     {
       "title": "How AI is changing AI research",
@@ -81,7 +59,18 @@
       "group": "ai",
       "published": "2026-12-22T00:03:23.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-21T23:57:16.000Z",
+      "why": null,
+      "ago": "10 小時前"
     },
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -92,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-21T20:02:35.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Sharing our current approach to aligning Claude",
@@ -103,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-21T17:54:12.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Updating Claude’s constitution",
@@ -114,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-21T18:03:22.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Anthropic’s alignment evaluations",
@@ -125,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-21T17:56:14.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     }
   ],
   "errors": []

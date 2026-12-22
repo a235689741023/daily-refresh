@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-22T03:23:28.381Z",
-  "updatedLocal": "2026/12/22 11:23:28",
+  "updated": "2026-12-22T09:55:35.541Z",
+  "updatedLocal": "2026/12/22 17:55:35",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Why business travel emissions remain high — and what your company can do about it",
+      "summary": "At first glance, the recent data on business travel emissions contains more than a few good-news stories. Take the four firms — Deloitte, EY, KPMG and PwC — that dominate auditing.",
+      "url": "https://trellis.net/article/reducing-business-travel-emissions/",
+      "source": "Trellis",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-22T07:00:00.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
     {
       "title": "The 10 biggest sustainability stories of 2026, according to Trellis staff",
       "summary": "What were the biggest sustainability stories of 2026?",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-21T15:03:38.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Chemical companies making questionable claims about avoided emissions, study finds",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-21T07:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Why energy storage is posting record growth",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-21T07:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
       "title": "UK packaging industry calls for sustainability rules to go beyond recyclability",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-22T03:14:11.000Z",
       "why": null,
-      "ago": "9 分鐘前"
+      "ago": "7 小時前"
     },
     {
       "title": "From the Hormuz energy shock to fossil fuel phase-outs: The 12 biggest sustainability stories of 2026 (Part One)",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-21T17:55:31.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Cleantech innovation in 2026: Three trends that defined the year",
@@ -70,7 +81,7 @@
       "group": null,
       "published": "2026-12-21T15:17:04.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "UK Government halts new connections as grid delays threaten Clean Power 2030",
@@ -81,7 +92,7 @@
       "group": null,
       "published": "2026-12-21T13:33:31.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -92,7 +103,7 @@
       "group": null,
       "published": "2026-12-21T10:21:41.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -103,18 +114,7 @@
       "group": null,
       "published": "2026-12-21T10:20:05.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "桃園首創廢棄物處理機構風險燈號、美資料中心燃氣電廠八個月暴增76%、冰島農場附近發現北極熊",
-      "summary": "環保團體16日開記者會質疑台中市大里掩埋場涉嫌砍樹整地、堆放太空包污染水質等疑慮。市長盧秀燕18日上午親赴往視察，聽取環境保護局簡報，並表示，環境部訂定垃圾「零裸露」政策，要求須於今年12月31日前完成相關作業，市府已提前在11月29日完成，並將相關資料提報中央，肯定環保團隊的執行成果，也感謝同仁長期以來的辛勞與付出。",
-      "url": "https://www.e-info.org.tw/node/244236",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-22T02:44:13.000Z",
-      "why": null,
-      "ago": "39 分鐘前"
+      "ago": "24 小時前"
     }
   ],
   "errors": []

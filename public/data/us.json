@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-22T03:23:28.381Z",
-  "updatedLocal": "2026/12/22 11:23:28",
+  "updated": "2026-12-22T09:55:35.541Z",
+  "updatedLocal": "2026/12/22 17:55:35",
   "digest": null,
   "watch": [],
   "items": [
@@ -13,9 +13,9 @@
       "source": "CNBC Markets",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-22T01:14:14.000Z",
+      "published": "2026-12-22T05:53:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "4 小時前"
     },
     {
       "title": "Christmas tree indicator points to cautious consumer spending",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-21T21:47:30.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Capital One to buy Cars.com for about $993 million",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-21T21:05:55.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -48,7 +48,7 @@
       "group": null,
       "published": "2026-12-22T01:08:17.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -59,7 +59,18 @@
       "group": null,
       "published": "2026-12-22T02:48:32.000Z",
       "why": null,
-      "ago": "35 分鐘前"
+      "ago": "7 小時前"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-22T05:35:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -70,29 +81,18 @@
       "group": null,
       "published": "2026-12-22T01:35:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "summary": "## ‘If they can afford a $1,000 dog, they don’t need my help’ Choose MarketWatch as a favorite source of financial news I read your column from the man whose brother asked him for money ( ).",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-21T23:45:00.000Z",
       "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-21T23:35:00.000Z",
-      "why": null,
-      "ago": "4 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
@@ -103,18 +103,18 @@
       "group": null,
       "published": "2026-12-21T23:25:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-      "summary": "## Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers Choose MarketWatch as a favorite source of financial news By now you’re probably familiar with buy-now-pay-later, the ubiquitous payment option that allows shoppers to split everyday purchases into short-term loans — and that threatens traditional credit-card models.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-21T22:47:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "11 小時前"
     }
   ],
   "errors": [
