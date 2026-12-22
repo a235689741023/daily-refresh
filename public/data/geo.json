@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-22T09:55:35.541Z",
-  "updatedLocal": "2026/12/22 17:55:35",
+  "updated": "2026-12-22T19:42:16.013Z",
+  "updatedLocal": "2026/12/23 03:42:16",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Webinar Q&A: Optimize Your ArcGIS Hub Site for Greater Usability and Impact",
+      "summary": "Hub sites work best when people can easily find, understand, and use what’s on them.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-hub/sharing-collaboration/webinar-qa-optimize-your-arcgis-hub-site-for-greater-usability-and-impact",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-22T00:03:39.000Z",
+      "why": null,
+      "ago": "20 小時前"
+    },
     {
       "title": "Greenwich Mean Time and the Geography of Time Zones",
       "summary": "Greenwich Mean Time (GMT) is the time zone with a zero-hour difference from Coordinated Universal Time (UTC) , the international standard for timekeeping.",
@@ -15,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-21T19:30:52.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Which Country Has the Most Time Zones?",
@@ -26,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-21T18:30:36.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "昨日"
     },
     {
       "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
@@ -37,29 +48,40 @@
       "group": "gis",
       "published": "2026-12-21T05:42:36.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
-      "title": "Extratropical Cyclones in the United States",
-      "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
-      "url": "https://www.geographyrealm.com/extratropical-cyclones-in-the-united-states/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-17T18:14:35.000Z",
-      "why": null,
-      "ago": "5 天前"
-    },
-    {
-      "title": "How AI is changing AI research",
-      "summary": "We’re sharing an update on how AI is changing AI research at Anthropic.",
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "summary": "When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be.",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
       "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-22T00:03:23.000Z",
+      "published": "2026-12-22T17:24:46.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "OSS Scanner: Early results and updates",
+      "summary": "Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches.",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T18:07:16.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Working around monitors with CoT control",
+      "summary": "In internal deployments, we found a few hundred cases of models attempting to control their chain of thought (CoT)—or instruct another model to do so—often to avoid being flagged by a monitor or filter.",
+      "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T17:24:10.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "Piloting a speed limit on AI self-improvement",
@@ -70,7 +92,18 @@
       "group": "ai",
       "published": "2026-12-21T23:57:16.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "20 小時前"
+    },
+    {
+      "title": "How AI is changing AI research",
+      "summary": "We’re sharing an update on how AI is changing AI research at Anthropic.",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T00:03:23.000Z",
+      "why": null,
+      "ago": "20 小時前"
     },
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -81,40 +114,7 @@
       "group": "ai",
       "published": "2026-12-21T20:02:35.000Z",
       "why": null,
-      "ago": "14 小時前"
-    },
-    {
-      "title": "Sharing our current approach to aligning Claude",
-      "summary": "Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning.",
-      "url": "https://www.anthropic.com/research/aligning-claude",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T17:54:12.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Updating Claude’s constitution",
-      "summary": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T18:03:22.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Anthropic’s alignment evaluations",
-      "summary": "We describe the four main types of evaluation that guide alignment training at Anthropic: replays of internal deployment sessions, automated audits, static targeted evaluations, and held-out training tasks.",
-      "url": "https://alignment.anthropic.com/training/evaluations/",
-      "source": "Anthropic Alignment Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T17:56:14.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "24 小時前"
     }
   ],
   "errors": []

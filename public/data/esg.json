@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-22T09:55:35.541Z",
-  "updatedLocal": "2026/12/22 17:55:35",
+  "updated": "2026-12-22T19:42:16.013Z",
+  "updatedLocal": "2026/12/23 03:42:16",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-22T07:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "The 10 biggest sustainability stories of 2026, according to Trellis staff",
@@ -26,29 +26,51 @@
       "group": null,
       "published": "2026-12-21T15:03:38.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "Chemical companies making questionable claims about avoided emissions, study finds",
-      "summary": "Should companies measure and take credit for the emissions their products help avoid? The idea is being explored by multiple groups, including the Greenhouse Gas Protocol.",
-      "url": "https://trellis.net/article/avoided-emissions-product-use-chemicals-companies/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-21T07:00:00.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "Why energy storage is posting record growth",
-      "summary": "The first nine months of 2026 were record-breaking for energy storage installations, fueled largely by developers racing to support power-hungry new data centers.",
-      "url": "https://trellis.net/article/energy-storage-record-growth/",
-      "source": "Trellis",
+      "title": "UK clears 15 major energy projects in 2026 as IEA warns tripling goal will slip to 2032",
+      "summary": null,
+      "url": "https://www.edie.net/uk-clears-15-major-energy-projects-in-2026-as-iea-warns-tripling-goal-will-slip-to-2032/",
+      "source": "edie",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-21T07:00:00.000Z",
+      "published": "2026-12-22T17:05:18.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Fewer than half of UK net-zero articles mention climate change, analysis finds",
+      "summary": null,
+      "url": "https://www.edie.net/fewer-than-half-of-uk-net-zero-articles-mention-climate-change-analysis-find/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-22T11:20:21.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Apply now: Entries open for the edie Awards 2027",
+      "summary": null,
+      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-22T10:21:41.000Z",
+      "why": null,
+      "ago": "9 小時前"
+    },
+    {
+      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
+      "summary": null,
+      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-22T10:20:05.000Z",
+      "why": null,
+      "ago": "9 小時前"
     },
     {
       "title": "UK packaging industry calls for sustainability rules to go beyond recyclability",
@@ -59,62 +81,40 @@
       "group": null,
       "published": "2026-12-22T03:14:11.000Z",
       "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "From the Hormuz energy shock to fossil fuel phase-outs: The 12 biggest sustainability stories of 2026 (Part One)",
-      "summary": null,
-      "url": "https://www.edie.net/from-the-hormuz-energy-shock-to-fossil-fuel-phase-outs-the-12-biggest-sustainability-stories-of-2026-part-one/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-21T17:55:31.000Z",
-      "why": null,
       "ago": "16 小時前"
     },
     {
-      "title": "Cleantech innovation in 2026: Three trends that defined the year",
-      "summary": null,
-      "url": "https://www.edie.net/cleantech-innovation-in-2026-three-trends-that-defined-the-year/",
-      "source": "edie",
-      "tag": "國際",
+      "title": "桃園首創廢棄物處理機構風險燈號、美資料中心燃氣電廠八個月暴增76%、冰島農場附近發現北極熊",
+      "summary": "環保團體16日開記者會質疑台中市大里掩埋場涉嫌砍樹整地、堆放太空包污染水質等疑慮。市長盧秀燕18日上午親赴往視察，聽取環境保護局簡報，並表示，環境部訂定垃圾「零裸露」政策，要求須於今年12月31日前完成相關作業，市府已提前在11月29日完成，並將相關資料提報中央，肯定環保團隊的執行成果，也感謝同仁長期以來的辛勞與付出。",
+      "url": "https://e-info.org.tw/node/244236",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-21T15:17:04.000Z",
+      "published": "2026-12-22T02:44:37.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "17 小時前"
     },
     {
-      "title": "UK Government halts new connections as grid delays threaten Clean Power 2030",
-      "summary": null,
-      "url": "https://www.edie.net/uk-government-halts-new-connections-as-grid-delays-threaten-clean-power-2030/",
-      "source": "edie",
-      "tag": "國際",
+      "title": "遊日別亂丟行李箱！東京豐島區明年擬開罰 回收、維修、轉售管道一次看",
+      "summary": "出國瘋狂大購物，逛到好看又CP值高的行李箱，忍不住想換新的？連日旅途奔波意外損毀行李箱輪子、把手？國際旅客將舊行李箱棄置街頭或旅館房間的事件頻傳，造成日韓困擾。不僅造成環境髒亂，甚至旅館要付費幫忙回收。東京池袋所在的豐島區打響第一炮，明年7月起將對街頭亂丟行李箱的NG行為開罰。",
+      "url": "https://e-info.org.tw/node/244231",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-21T13:33:31.000Z",
+      "published": "2026-12-22T01:14:41.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "18 小時前"
     },
     {
-      "title": "Apply now: Entries open for the edie Awards 2027",
-      "summary": null,
-      "url": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
-      "source": "edie",
-      "tag": "國際",
+      "title": "一生懸命跨海託付 日本收藏家沼田康夫2.5萬件蝶蛾標本捐給科博館",
+      "summary": "秋末時分，78歲的日本標本收藏家沼田康夫，風塵僕僕的來到台中自然科學博物館（下稱科博館），見證畢生所愛約2.5萬件、以鱗翅目的蝶蛾為主的珍藏標本，在科博館入庫。沼田康夫的捐贈迄今為二次，一次是2015年捐出1萬6927件，第二次便是今年10月捐出的8195件，規模僅次於已故的台灣博物學家王生鏗，其家族在2010年捐贈約10萬隻蝴蝶標本。",
+      "url": "https://www.e-info.org.tw/node/244238",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-21T10:21:41.000Z",
+      "published": "2026-12-22T06:44:22.000Z",
       "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
-      "summary": null,
-      "url": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-21T10:20:05.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "13 小時前"
     }
   ],
   "errors": []
