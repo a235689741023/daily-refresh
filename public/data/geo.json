@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-22T19:42:16.013Z",
-  "updatedLocal": "2026/12/23 03:42:16",
+  "updated": "2026-12-23T02:39:44.767Z",
+  "updatedLocal": "2026/12/23 10:39:44",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-22T00:03:39.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Greenwich Mean Time and the Geography of Time Zones",
@@ -51,17 +51,6 @@
       "ago": "2 天前"
     },
     {
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "summary": "When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be.",
-      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-22T17:24:46.000Z",
-      "why": null,
-      "ago": "2 小時前"
-    },
-    {
       "title": "OSS Scanner: Early results and updates",
       "summary": "Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches.",
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
@@ -70,7 +59,29 @@
       "group": "ai",
       "published": "2026-12-22T18:07:16.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
+    },
+    {
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "summary": "When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be.",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T17:24:46.000Z",
+      "why": null,
+      "ago": "9 小時前"
+    },
+    {
+      "title": "Trying to work around internal security or safety measures",
+      "summary": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task.",
+      "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T17:24:09.000Z",
+      "why": null,
+      "ago": "9 小時前"
     },
     {
       "title": "Working around monitors with CoT control",
@@ -81,40 +92,29 @@
       "group": "ai",
       "published": "2026-12-22T17:24:10.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "summary": "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI.",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "source": "Anthropic",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-21T23:57:16.000Z",
+      "published": "2026-12-22T19:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "8 小時前"
     },
     {
-      "title": "How AI is changing AI research",
-      "summary": "We’re sharing an update on how AI is changing AI research at Anthropic.",
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "source": "Anthropic",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "Since the Hugging Face incident , we have started requiring safety cases for novel research workloads.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-22T00:03:23.000Z",
+      "published": "2026-12-22T12:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-21T20:02:35.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "15 小時前"
     }
   ],
   "errors": []
