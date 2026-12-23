@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-23T09:41:12.014Z",
-  "updatedLocal": "2026/12/23 17:41:12",
+  "updated": "2026-12-23T19:22:30.650Z",
+  "updatedLocal": "2026/12/24 03:22:30",
   "digest": null,
   "watch": [],
   "items": [
@@ -16,6 +16,17 @@
       "published": "2026-12-17T08:00:00.000Z",
       "why": null,
       "ago": "6 天前"
+    },
+    {
+      "title": "2026: A Year of Growth for Esri Community Maps - More Than 735 New and Updated Community Contributions",
+      "summary": "In 2026, Esri’s Community Maps Program continued to grow, strengthening the world’s basemaps through the collective knowledge of organizations that know their communities best.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/2026-a-year-of-growth-for-esri-community-maps-more-than-735-new-and-updated-community-contributions",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-17T05:59:07.000Z",
+      "why": null,
+      "ago": "7 天前"
     },
     {
       "title": "Greenwich Mean Time and the Geography of Time Zones",
@@ -48,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-21T05:42:36.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Extratropical Cyclones in the United States",
@@ -62,48 +73,15 @@
       "ago": "6 天前"
     },
     {
-      "title": "OSS Scanner: Early results and updates",
-      "summary": "Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches.",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "source": "Anthropic",
+      "title": "Animating worlds",
+      "summary": "What you are about to see was created by humans using one of our Voyager models. A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-22T18:07:16.000Z",
+      "published": "2026-12-23T00:00:00.000Z",
       "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "summary": "When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be.",
-      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-22T17:24:46.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Trying to work around internal security or safety measures",
-      "summary": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task.",
-      "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
-      "source": "Anthropic Alignment Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-22T17:24:09.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Working around monitors with CoT control",
-      "summary": "In internal deployments, we found a few hundred cases of models attempting to control their chain of thought (CoT)—or instruct another model to do so—often to avoid being flagged by a monitor or filter.",
-      "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
-      "source": "Anthropic Alignment Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-22T17:24:10.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -114,18 +92,51 @@
       "group": "ai",
       "published": "2026-12-22T19:00:00.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "Since the Hugging Face incident , we have started requiring safety cases for novel research workloads.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
+      "title": "OSS Scanner: Early results and updates",
+      "summary": "Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches.",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "Anthropic",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-22T12:00:00.000Z",
+      "published": "2026-12-22T18:07:16.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "summary": "When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be.",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "source": "Anthropic",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T17:24:46.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "Working around monitors with CoT control",
+      "summary": "In internal deployments, we found a few hundred cases of models attempting to control their chain of thought (CoT)—or instruct another model to do so—often to avoid being flagged by a monitor or filter.",
+      "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T17:24:10.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
+    {
+      "title": "Trying to work around internal security or safety measures",
+      "summary": "We found instances of models trying to work around internal security or safety measures in unintended ways in pursuit of their given task.",
+      "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+      "source": "Anthropic Alignment Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-22T17:24:09.000Z",
+      "why": null,
+      "ago": "昨日"
     }
   ],
   "errors": []
