@@ -1,21 +1,21 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-23T02:39:44.767Z",
-  "updatedLocal": "2026/12/23 10:39:44",
+  "updated": "2026-12-23T09:41:12.014Z",
+  "updatedLocal": "2026/12/23 17:41:12",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Webinar Q&A: Optimize Your ArcGIS Hub Site for Greater Usability and Impact",
-      "summary": "Hub sites work best when people can easily find, understand, and use what’s on them.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-hub/sharing-collaboration/webinar-qa-optimize-your-arcgis-hub-site-for-greater-usability-and-impact",
+      "title": "Java4Shell Vulnerability",
+      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
+      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/cve-2026-114938-aka-java4shell",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-12-22T00:03:39.000Z",
+      "published": "2026-12-17T08:00:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "6 天前"
     },
     {
       "title": "Greenwich Mean Time and the Geography of Time Zones",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-21T19:30:52.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Which Country Has the Most Time Zones?",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-21T18:30:36.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
@@ -51,6 +51,17 @@
       "ago": "2 天前"
     },
     {
+      "title": "Extratropical Cyclones in the United States",
+      "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
+      "url": "https://www.geographyrealm.com/extratropical-cyclones-in-the-united-states/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-17T18:14:35.000Z",
+      "why": null,
+      "ago": "6 天前"
+    },
+    {
       "title": "OSS Scanner: Early results and updates",
       "summary": "Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches.",
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
@@ -59,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-22T18:07:16.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Will Claude discover dark matter? No, but it can help (a lot)",
@@ -70,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-22T17:24:46.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Trying to work around internal security or safety measures",
@@ -81,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-22T17:24:09.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Working around monitors with CoT control",
@@ -92,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-22T17:24:10.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -103,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-22T19:00:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -114,7 +125,7 @@
       "group": "ai",
       "published": "2026-12-22T12:00:00.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "22 小時前"
     }
   ],
   "errors": []
