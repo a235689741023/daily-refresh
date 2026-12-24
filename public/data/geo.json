@@ -1,32 +1,21 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-24T02:49:36.698Z",
-  "updatedLocal": "2026/12/24 10:49:36",
+  "updated": "2026-12-24T09:57:14.149Z",
+  "updatedLocal": "2026/12/24 17:57:14",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Java4Shell Vulnerability",
-      "summary": "On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed “Java4Shell”) with a CVSSv3.1 score of 8.1 (High).",
-      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/cve-2026-114938-aka-java4shell",
+      "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform",
+      "summary": "Esri is expanding support for Gaussian splats across the ArcGIS platform, making it easier for organizations to build and maintain realistic, geographically accurate digital twins that they can measure, connect to their operational data, and keep under their own control.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
       "source": "Esri",
       "tag": "平台",
       "group": "gis",
-      "published": "2026-12-17T08:00:00.000Z",
+      "published": "2026-12-23T19:04:46.000Z",
       "why": null,
-      "ago": "7 天前"
-    },
-    {
-      "title": "2026: A Year of Growth for Esri Community Maps - More Than 735 New and Updated Community Contributions",
-      "summary": "In 2026, Esri’s Community Maps Program continued to grow, strengthening the world’s basemaps through the collective knowledge of organizations that know their communities best.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/2026-a-year-of-growth-for-esri-community-maps-more-than-735-new-and-updated-community-contributions",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-17T05:59:07.000Z",
-      "why": null,
-      "ago": "7 天前"
+      "ago": "15 小時前"
     },
     {
       "title": "Greenwich Mean Time and the Geography of Time Zones",
@@ -37,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-21T19:30:52.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Which Country Has the Most Time Zones?",
@@ -48,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-21T18:30:36.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
@@ -62,17 +51,6 @@
       "ago": "3 天前"
     },
     {
-      "title": "Extratropical Cyclones in the United States",
-      "summary": "Extratropical cyclones are large-scale low-pressure systems that develop in the temperate zones, typically between 30° and 60° latitude.",
-      "url": "https://www.geographyrealm.com/extratropical-cyclones-in-the-united-states/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-17T18:14:35.000Z",
-      "why": null,
-      "ago": "6 天前"
-    },
-    {
       "title": "Tools for building a golden library for all of mathematics",
       "summary": "Like many mathematicians, I’ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation.",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
@@ -81,29 +59,7 @@
       "group": "ai",
       "published": "2026-12-23T20:49:09.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "Animating worlds",
-      "summary": "What you are about to see was created by humans using one of our Voyager models. A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-23T00:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "summary": "A report of surprising agent behavior in EIM-1. Soon, they were creating art for one another.",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-23T00:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "13 小時前"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
@@ -114,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-23T17:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -125,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-23T17:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "AI safety regulation looms for 2027, says Tusk Ventures' Bradley Tusk",
@@ -136,7 +92,29 @@
       "group": "ai",
       "published": "2026-12-23T16:58:23.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-23T22:19:38.000Z",
+      "why": null,
+      "ago": "12 小時前"
+    },
+    {
+      "title": "Sam Altman calls for new US federal agency to oversee AI safety",
+      "summary": "Altman further argued that the regulator should eventually be empowered to set limits on AI intelligence relative to human capabilities.",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/sam-altman-calls-for-new-us-federal-agency-to-oversee-ai-safety/137004927",
+      "source": "ET Enterprise AI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-24T09:17:08.000Z",
+      "why": null,
+      "ago": "40 分鐘前"
     }
   ],
   "errors": []

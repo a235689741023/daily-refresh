@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-24T02:49:36.698Z",
-  "updatedLocal": "2026/12/24 10:49:36",
+  "updated": "2026-12-24T09:57:14.149Z",
+  "updatedLocal": "2026/12/24 17:57:14",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-23T15:55:45.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -26,7 +26,18 @@
       "group": null,
       "published": "2026-12-23T15:56:31.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "18 小時前"
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "summary": "As South Koreans watched local election results come in on June 3, broadcaster SBS turned candidates into video-game fighters.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC Economy",
+      "tag": "總經",
+      "group": null,
+      "published": "2026-12-24T06:41:17.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -37,40 +48,51 @@
       "group": null,
       "published": "2026-12-23T15:16:06.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "summary": "Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-12-23T05:07:39.000Z",
+      "published": "2026-12-24T08:03:00.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-24T02:52:00.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "summary": "## ‘Her employer does not offer any retirement plan’ Choose MarketWatch as a favorite source of financial news I have a 39-year-old daughter who makes $115,000 annually.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-24T00:45:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "summary": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-24T00:45:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
@@ -81,18 +103,7 @@
       "group": null,
       "published": "2026-12-23T22:13:00.000Z",
       "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-23T22:03:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -103,18 +114,7 @@
       "group": null,
       "published": "2026-12-23T22:00:00.000Z",
       "why": null,
-      "ago": "5 小時前"
-    },
-    {
-      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-23T21:44:00.000Z",
-      "why": null,
-      "ago": "5 小時前"
+      "ago": "12 小時前"
     }
   ],
   "errors": [
