@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-24T09:57:14.149Z",
-  "updatedLocal": "2026/12/24 17:57:14",
+  "updated": "2026-12-24T19:17:44.523Z",
+  "updatedLocal": "2026/12/25 03:17:44",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Resolving network topology errors",
+      "summary": "In the Analyzing topology errors article, we showed you how you can use the new Analyze Network Data tool to identify topology errors in your utility network data.",
+      "url": "https://www.esri.com/arcgis-blog/products/utility-network/data-management/resolve-topology-errors",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-24T17:34:45.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
     {
       "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform",
       "summary": "Esri is expanding support for Gaussian splats across the ArcGIS platform, making it easier for organizations to build and maintain realistic, geographically accurate digital twins that they can measure, connect to their operational data, and keep under their own control.",
@@ -15,7 +26,40 @@
       "group": "gis",
       "published": "2026-12-23T19:04:46.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "昨日"
+    },
+    {
+      "title": "From Expressions to Experiences: What’s new in Arcade Assistant",
+      "summary": "The November 2026 ArcGIS Online update makes the Arcade assistant more powerful, more accurate, and better equipped to generate complex Arcade expressions.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/arcade/from-expressions-to-experiences-whats-new-in-arcade-assistant",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-22T03:19:59.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "Webinar Q&A: Optimize Your ArcGIS Hub Site for Greater Usability and Impact",
+      "summary": "Hub sites work best when people can easily find, understand, and use what’s on them.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-hub/sharing-collaboration/webinar-qa-optimize-your-arcgis-hub-site-for-greater-usability-and-impact",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-22T00:03:39.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "Using Christmas Trees for Habitat Restoration",
+      "summary": "In the weeks after Christmas , millions of households in the United States will be setting out their Christmas trees at the curb.",
+      "url": "https://www.geographyrealm.com/using-christmas-trees-for-habitat-restoration/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-24T16:50:26.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "Greenwich Mean Time and the Geography of Time Zones",
@@ -29,28 +73,6 @@
       "ago": "3 天前"
     },
     {
-      "title": "Which Country Has the Most Time Zones?",
-      "summary": "The boundaries on a world time zone map often follow political borders rather than lines of longitude. The size of a country is not a reliable guide to how many time zones it uses.",
-      "url": "https://www.geographyrealm.com/country-time-zones/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-21T18:30:36.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "U.S. Census Bureau Statistical Grid Introduces a Uniform Geography for Mapping Census Data",
-      "summary": "The U.S. Census Bureau has released a new statistical grid that divides the United States and its territories into squares measuring one kilometer on each side.",
-      "url": "https://www.geographyrealm.com/census-statistical-grid/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-21T05:42:36.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
       "title": "Tools for building a golden library for all of mathematics",
       "summary": "Like many mathematicians, I’ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation.",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
@@ -59,7 +81,18 @@
       "group": "ai",
       "published": "2026-12-23T20:49:09.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "tag": "趨勢",
+      "group": "ai",
+      "published": "2026-12-24T10:00:00.000Z",
+      "why": null,
+      "ago": "9 小時前"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
@@ -70,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-23T17:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -81,40 +114,29 @@
       "group": "ai",
       "published": "2026-12-23T17:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "AI safety regulation looms for 2027, says Tusk Ventures' Bradley Tusk",
-      "summary": "CNBC’s “Squawk on the Street” team discusses predictions for the tech trade and more with Bradley Tusk of Tusk Ventures.",
-      "url": "https://www.cnbc.com/video/2026/12/23/ai-safety-regulation-looms-for-2027-says-tusk-ventures-bradley-tusk.html",
-      "source": "CNBC",
+      "title": "Sam Altman Proposes U.S. Federal Agency to Regulate Frontier AI",
+      "summary": "Choose Clash Report as a preferred source and see our reporting first in Top Stories.",
+      "url": "https://clashreport.com/world/articles/sam-altman-calls-for-u-s-federal-agency-to-cap-how-smart-frontier-ai-gets-6q6sel1xubf",
+      "source": "ClashReport",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-23T16:58:23.000Z",
+      "published": "2026-12-24T13:47:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "6 小時前"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
-      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
+      "title": "India Asks If AI Models Need Pre-Release Tests",
+      "summary": "Editorial · CASRAI · AI and ML research outputs India’s IT ministry seeks views by 31 January on mandatory pre-release AI safety tests, open model weights and whether the country needs an AI law.",
+      "url": "https://casrai.org/news/india-ai-regulatory-framework-consultation-paper-2026",
+      "source": "CASRAI",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-23T22:19:38.000Z",
+      "published": "2026-12-24T16:31:28.000Z",
       "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Sam Altman calls for new US federal agency to oversee AI safety",
-      "summary": "Altman further argued that the regulator should eventually be empowered to set limits on AI intelligence relative to human capabilities.",
-      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/sam-altman-calls-for-new-us-federal-agency-to-oversee-ai-safety/137004927",
-      "source": "ET Enterprise AI",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-24T09:17:08.000Z",
-      "why": null,
-      "ago": "40 分鐘前"
+      "ago": "3 小時前"
     }
   ],
   "errors": []
