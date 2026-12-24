@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-23T19:22:30.650Z",
-  "updatedLocal": "2026/12/24 03:22:30",
+  "updated": "2026-12-24T02:49:36.698Z",
+  "updatedLocal": "2026/12/24 10:49:36",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,18 @@
       "group": null,
       "published": "2026-12-23T12:00:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
+    },
+    {
+      "title": "The green policies the UK Government failed to deliver in 2026",
+      "summary": "# The green policies the UK Government failed to deliver in 2026 The UK Government began 2026 with a series of commitments intended to shape the transition to a lower-carbon economy.",
+      "url": "https://www.edie.net/the-green-policies-the-uk-government-failed-to-deliver-in-2026/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-23T22:44:05.000Z",
+      "why": null,
+      "ago": "4 小時前"
     },
     {
       "title": "Apply now: Entries open for the edie Awards 2027",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-23T10:21:41.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
@@ -37,7 +48,7 @@
       "group": null,
       "published": "2026-12-23T10:20:05.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "A very Merry Christmas and a Happy New Year 2027 from edie!",
@@ -48,7 +59,7 @@
       "group": null,
       "published": "2026-12-23T03:52:44.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "From Burnham’s arrival to COP31’s collapse: The 12 biggest sustainability stories of 2026 (Part Two)",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-23T03:00:21.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "Bonaire climate ruling and global wind and solar milestones: The sustainability success stories of 2026",
@@ -70,18 +81,7 @@
       "group": null,
       "published": "2026-12-23T02:54:59.000Z",
       "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Government rules out budget increase for green gas scheme",
-      "summary": "# Government rules out budget increase for green gas scheme The UK Government has ruled out increasing the budget for its flagship biomethane support scheme.",
-      "url": "https://www.edie.net/government-rules-out-budget-increase-for-green-gas-scheme/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-23T00:23:02.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "企業綠電需求連兩年調升 經濟部預估2035年達833億度",
@@ -92,7 +92,18 @@
       "group": null,
       "published": "2026-12-23T03:32:11.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "台肥基隆一廠市府盼規劃AI資料中心、秘魯連日豪雨釀災逾31死、越南河內低排放區減排有成",
+      "summary": "南投沒有焚化廠，垃圾處理長期仰賴外縣市代燒，近3年雖透過外運、打包及委外篩分處理33.9萬噸垃圾，但每天仍新增約250噸，且打包的11萬噸垃圾仍堆置縣內掩埋場。目前還有7萬2078噸裸露垃圾，打包不等於真正去化，地方盼中央補助轉向實質處理。",
+      "url": "https://e-info.org.tw/node/244243",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-24T02:26:30.000Z",
+      "why": null,
+      "ago": "23 分鐘前"
     },
     {
       "title": "雲林國土計畫敲定送中央、南極海冰消融企鵝被迫遷徙、亞馬遜攜X-energy規劃建置12座SMR",
@@ -103,18 +114,7 @@
       "group": null,
       "published": "2026-12-23T02:40:18.000Z",
       "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "「濁藕荷色」成極端高溫新色階 WMO：聖嬰可能影響至2027年5月",
-      "summary": "2027年度代表色，Pantone選了「水漾藍」（aqua splash），一種揉合藍色與綠色的水漾色調。但對氣候科學家來說，更現實的選擇是「濁藕荷色」（muddy mauve）：一種帶白色調的紅色。因為暖化疊加史上最強聖嬰，原本的紅色色階已經用完！",
-      "url": "https://www.e-info.org.tw/node/244237",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-23T01:33:42.000Z",
-      "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []
