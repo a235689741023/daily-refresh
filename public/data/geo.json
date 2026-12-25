@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-24T19:17:44.523Z",
-  "updatedLocal": "2026/12/25 03:17:44",
+  "updated": "2026-12-25T02:40:21.735Z",
+  "updatedLocal": "2026/12/25 10:40:21",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-24T17:34:45.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform",
@@ -40,17 +40,6 @@
       "ago": "3 天前"
     },
     {
-      "title": "Webinar Q&A: Optimize Your ArcGIS Hub Site for Greater Usability and Impact",
-      "summary": "Hub sites work best when people can easily find, understand, and use what’s on them.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-hub/sharing-collaboration/webinar-qa-optimize-your-arcgis-hub-site-for-greater-usability-and-impact",
-      "source": "Esri",
-      "tag": "平台",
-      "group": "gis",
-      "published": "2026-12-22T00:03:39.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
       "title": "Using Christmas Trees for Habitat Restoration",
       "summary": "In the weeks after Christmas , millions of households in the United States will be setting out their Christmas trees at the curb.",
       "url": "https://www.geographyrealm.com/using-christmas-trees-for-habitat-restoration/",
@@ -59,18 +48,7 @@
       "group": "gis",
       "published": "2026-12-24T16:50:26.000Z",
       "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Greenwich Mean Time and the Geography of Time Zones",
-      "summary": "Greenwich Mean Time (GMT) is the time zone with a zero-hour difference from Coordinated Universal Time (UTC) , the international standard for timekeeping.",
-      "url": "https://www.geographyrealm.com/geography-time-zones/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-21T19:30:52.000Z",
-      "why": null,
-      "ago": "3 天前"
+      "ago": "10 小時前"
     },
     {
       "title": "Tools for building a golden library for all of mathematics",
@@ -81,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-23T20:49:09.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -92,40 +70,7 @@
       "group": "ai",
       "published": "2026-12-24T10:00:00.000Z",
       "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data .",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-23T17:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-23T17:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Sam Altman Proposes U.S. Federal Agency to Regulate Frontier AI",
-      "summary": "Choose Clash Report as a preferred source and see our reporting first in Top Stories.",
-      "url": "https://clashreport.com/world/articles/sam-altman-calls-for-u-s-federal-agency-to-cap-how-smart-frontier-ai-gets-6q6sel1xubf",
-      "source": "ClashReport",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-24T13:47:00.000Z",
-      "why": null,
-      "ago": "6 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "India Asks If AI Models Need Pre-Release Tests",
@@ -136,7 +81,40 @@
       "group": "ai",
       "published": "2026-12-24T16:31:28.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Sam Altman Proposes New US Federal Agency to Regulate Frontier AI, Urges \"Caps on AI Intelligence Relative to Humans\"",
+      "summary": "💡 Key Takeaways Key Takeaway 1: OpenAI CEO Sam Altman has called on the US federal government to establish a new regulatory agency dedicated to protecting the public from frontier AI harms while ensuring widespread access, emphasizing that models have crossed a qualitative threshold where they already surpass humans in certain areas.",
+      "url": "https://mashdigi.com/intl/en/sam-altman-federal-ai-regulation-agency/",
+      "source": "mashdigi.com",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-24T20:38:16.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Sam Altman calls for new US federal agency to oversee AI safety",
+      "summary": "Altman further argued that the regulator should eventually be empowered to set limits on AI intelligence relative to human capabilities.",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/sam-altman-calls-for-new-us-federal-agency-to-oversee-ai-safety/137004927",
+      "source": "ET Enterprise AI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-24T09:17:08.000Z",
+      "why": null,
+      "ago": "17 小時前"
+    },
+    {
+      "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
+      "summary": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch?",
+      "url": "https://www.ndtvprofit.com/technology/should-india-s-ai-safety-institute-get-powers-to-test-ai-models-before-launch-govt-seeks-views-12509441",
+      "source": "NDTV Profit",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-24T14:55:34.000Z",
+      "why": null,
+      "ago": "12 小時前"
     }
   ],
   "errors": []
