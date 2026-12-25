@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T09:59:37.815Z",
-  "updatedLocal": "2026/12/25 17:59:37",
+  "updated": "2026-12-25T19:05:39.568Z",
+  "updatedLocal": "2026/12/26 03:05:39",
   "us": {
     "indices": [
       {
@@ -255,7 +255,17 @@
         "changePct": 2.5056947608200453
       }
     ],
-    "otc": null,
+    "otc": {
+      "key": "otc",
+      "name": "櫃買市場",
+      "date": "2026-12-24",
+      "breadth": {
+        "up": 1779,
+        "down": 1996,
+        "flat": 485,
+        "total": 4260
+      }
+    },
     "adr": {
       "key": "tsm",
       "name": "台積電 ADR",

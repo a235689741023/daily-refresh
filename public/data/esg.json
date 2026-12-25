@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-25T09:59:37.815Z",
-  "updatedLocal": "2026/12/25 17:59:37",
+  "updated": "2026-12-25T19:05:39.568Z",
+  "updatedLocal": "2026/12/26 03:05:39",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-24T10:41:23.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Seeing it from the supplier’s side: from Scope 3 reporting to real change",
@@ -29,6 +29,28 @@
       "ago": "昨日"
     },
     {
+      "title": "台肥基隆一廠市府盼規劃AI資料中心、秘魯連日豪雨釀災逾31死、越南河內低排放區減排有成",
+      "summary": "南投沒有焚化廠，垃圾處理長期仰賴外縣市代燒，近3年雖透過外運、打包及委外篩分處理33.9萬噸垃圾，但每天仍新增約250噸，且打包的11萬噸垃圾仍堆置縣內掩埋場。目前還有7萬2078噸裸露垃圾，打包不等於真正去化，地方盼中央補助轉向實質處理。",
+      "url": "https://www.e-info.org.tw/node/244243",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-24T02:44:53.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "The green policies the UK Government failed to deliver in 2026",
+      "summary": "# The green policies the UK Government failed to deliver in 2026 The UK Government began 2026 with a series of commitments intended to shape the transition to a lower-carbon economy.",
+      "url": "https://www.edie.net/the-green-policies-the-uk-government-failed-to-deliver-in-2026/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-23T22:44:05.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
       "title": "讓百年農林底蘊成為淨零建築新力量 嘉大木構校友會館榮獲近零碳建築優選獎",
       "summary": "【本報記者范文華/嘉義報導】讓木材成為儲存碳的綠色資源，讓建築成為實踐永續的最佳場域！嘉義大學以「國立嘉義大學木構校友會館」榮獲內政部建築研究所辦理的「2026近零碳建築設計獎」產業組近零碳建築優選獎，透過木構建築技術、低碳材料應用及全生命週期設計思維，將百年農林教育底蘊轉化為永續建築的創新實踐，展現嘉大推動淨零轉型與綠色校園建設的具體成果。",
       "url": "https://www.allnews.tw/news/98579",
@@ -37,18 +59,7 @@
       "group": null,
       "published": "2026-12-24T06:35:01.000Z",
       "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "【永續新聞快訊】AI 生成影像引發真實性疑慮，Sony 與 Adobe 推動數位內容驗證",
-      "summary": "Sony與Adobe推動數位內容驗證技術，回應AI生成影像的真實性疑慮；亞馬遜遭正式提出勞動申訴，外包配送司機的雇主責任再引爭議。國際政策方面，G20峰會聚焦AI發展與治理，成果文件未納入氣候變遷及能源轉型議題；美國國會則通過1億美元礦業技術資金授權，將碳礦化列入支持範圍。",
-      "url": "https://csrone.com/news/10279",
-      "source": "CSRone 永續智庫",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T05:40:00.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "AI加速資安威脅！從營運中斷到供應鏈風險，企業如何強化資安韌性？",
@@ -59,7 +70,7 @@
       "group": null,
       "published": "2026-12-24T05:20:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Brimstone Regains $189 Million DOE Award",
@@ -70,18 +81,40 @@
       "group": null,
       "published": "2026-12-24T17:16:21.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "AI理財助攻企業經營與留才 工策會打造人才永續競爭力",
-      "summary": "(焦點時報/記者鄒志中報導) 面對產業轉型及缺工挑戰，如何善用科技提升財務管理效率、建立具競爭力的員工福利制度，已成為企業永續經營的重要課題。台中市工商發展投資策進會2026年12月24日舉辦「讓AI管好錢，讓企業留住人才」講座，邀請阿爾發金融科技股份有限公司董事長暨阿爾發機器人理財共同創辦人楊琇惠，分享AI金融科技在企業資產配置、風險控管及員工退休福利規劃的應用，協助企業布局新年度經營策略。",
-      "url": "https://life.tw/article/ai%E7%90%86%E8%B2%A1%E5%8A%A9%E6%94%BB%E4%BC%81%E6%A5%AD%E7%B6%93%E7%87%9F%E8%88%87%E7%95%99%E6%89%8D-%E5%B7%A5%E7%AD%96%E6%9C%83%E6%89%93%E9%80%A0%E4%BA%BA%E6%89%8D%E6%B0%B8%E7%BA%8C%E7%AB%B6%E7%88%AD%E5%8A%9B-3282024",
-      "source": "LIFE 生活網",
-      "tag": "人才",
+      "title": "迎戰淨零與AI新時代專訪台灣建築中心董事長麥仁華- 好生活",
+      "summary": null,
+      "url": "https://news.pchome.com.tw/magazine/report/li/iDSHOW/15693/179804160086901218005.htm",
+      "source": "PChome Online 新聞",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-24T09:46:16.000Z",
+      "published": "2026-12-24T03:00:47.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
+    },
+    {
+      "title": "Carbon Desk Daily: WCI Cuts Auction Supply 14%, RWE Sued Again",
+      "summary": "California and Quebec will offer 42,742,064 current allowances at their February 17, 2027 joint auction, a December 18 notice shows.",
+      "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-23T21:29:17.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "SDG Desk Daily: UNEP FI’s $170B Ocean Plan, $107M for Burkina Faso Farmers",
+      "summary": "The UN Environment Programme Finance Initiative (UNEP FI) is inviting private financial institutions to help design One Ocean Finance.",
+      "url": "https://esgnews.com/sdg-desk-daily-december-23-2026/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-23T21:16:18.000Z",
+      "why": null,
+      "ago": "2 天前"
     }
   ],
   "errors": []

@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-25T09:59:37.815Z",
-  "updatedLocal": "2026/12/25 17:59:37",
+  "updated": "2026-12-25T19:05:39.568Z",
+  "updatedLocal": "2026/12/26 03:05:39",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-24T17:34:45.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Map of All 64 U.S. National Parks and Geography Facts",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-25T05:20:34.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "A Guide to the Geography of U.S. National Parks",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-24T17:38:00.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Using Christmas Trees for Habitat Restoration",
@@ -48,73 +48,73 @@
       "group": "gis",
       "published": "2026-12-24T16:50:26.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Tech Review",
-      "tag": "趨勢",
-      "group": "ai",
-      "published": "2026-12-24T10:00:00.000Z",
-      "why": null,
-      "ago": "24 小時前"
-    },
-    {
-      "title": "India Asks If AI Models Need Pre-Release Tests",
-      "summary": "Editorial · CASRAI · AI and ML research outputs India’s IT ministry seeks views by 31 January on mandatory pre-release AI safety tests, open model weights and whether the country needs an AI law.",
-      "url": "https://casrai.org/news/india-ai-regulatory-framework-consultation-paper-2026",
-      "source": "CASRAI",
+      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA - bfsi.economictimes.indiatimes.com",
+      "summary": "New Delhi [India], December 25 (ANI): The forthcoming Economic Survey 2026-27 will have a dedicated chapter on artificial intelligence (AI) safety, regulation and ensuring human oversight in AI-driven decision-making, Chief Economic Adviser (CEA) V Anantha Nageswaran said on Friday.",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/economic-survey-2026-27-to-have-dedicated-chapter-on-ai-safety-and-regulation-cea/137035751",
+      "source": "AI 政策",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-24T16:31:28.000Z",
+      "published": "2026-12-25T18:55:23.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "10 分鐘前"
     },
     {
-      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA",
-      "summary": "Responding to a question on whether India should adopt a common AI regulatory framework or introduce different rules for individual sectors.",
-      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/economic-survey-2026-27-to-have-dedicated-chapter-on-ai-safety-and-regulation-cea/137036372?utm_source\\=latest_news\\&utm_medium\\=latestNews",
-      "source": "ET Enterprise AI",
+      "title": "Frontier Model Forum becomes White House's AI safety broker",
+      "summary": "The Frontier Model Forum, the nonprofit founded by OpenAI, Anthropic, Google and Microsoft, has retained Simpson Thacher & Bartlett at the Trump administration's request to coordinate how eight AI labs meet voluntary safety commitments signed in September.",
+      "url": "https://aiweekly.co/alerts/frontier-model-forum-becomes-white-houses-ai-safety-broker",
+      "source": "AI Weekly",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-25T09:19:48.000Z",
+      "published": "2026-12-25T13:55:55.000Z",
       "why": null,
-      "ago": "40 分鐘前"
+      "ago": "5 小時前"
+    },
+    {
+      "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
+      "summary": "* Inclement weather: Kashmir University, Cluster University postpone Dec 26 exams]( * 33.5% decline in Muslim enrolment in higher education alarming, says Mirwaiz]( * AI chatbots abandon safe medical advice when patients push back, study finds]( * ADA’s new diabetes guidelines signal shift, but metformin retains place in India]( * Japan agrees to record $10.25 billion payment for hosting US troops]( * A father younger than his son on paper: EOW files chargesheet in age certificate case]( * ‘Greed didn’t go green’: Can Islamic finance reconcile its ambitions with its oil wealth?",
+      "url": "https://freepresskashmir.news/2026/12/25/meity-proposes-ai-safety-institute-seeks-feedback-on-regulation/",
+      "source": "Free Press Kashmir",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T10:54:49.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
+    {
+      "title": "Govt seeks views on AI safety tests, liability and regulation in India",
+      "summary": "MeitY seeks feedback on safeguards and regulation for artificial intelligence systems across India during consultation.",
+      "url": "https://m.economictimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
+      "source": "The Economic Times",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T15:35:49.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Why 'neuralese' has AI safety experts so worried",
+      "summary": "AI agents are talking to each other and humans are getting scared If humans can't understand how artificial intelligence comes to conclusions, are we still in control?",
+      "url": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
+      "source": "CBC",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T09:03:13.000Z",
+      "why": null,
+      "ago": "10 小時前"
     },
     {
       "title": "Sam Altman Proposes New US Federal Agency to Regulate Frontier AI, Urges \"Caps on AI Intelligence Relative to Humans\"",
-      "summary": "* **Key Takeaway 1:** OpenAI CEO Sam Altman has called on the US federal government to establish a new regulatory agency dedicated to protecting the public from frontier AI harms while ensuring widespread access, emphasizing that models have crossed a qualitative threshold where they already surpass humans in certain areas.",
+      "summary": "💡 Key Takeaways Key Takeaway 1: OpenAI CEO Sam Altman has called on the US federal government to establish a new regulatory agency dedicated to protecting the public from frontier AI harms while ensuring widespread access, emphasizing that models have crossed a qualitative threshold where they already surpass humans in certain areas.",
       "url": "https://mashdigi.com/intl/en/sam-altman-federal-ai-regulation-agency/",
       "source": "mashdigi.com",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-24T20:38:16.000Z",
       "why": null,
-      "ago": "13 小時前"
-    },
-    {
-      "title": "Altman Calls for Federal AI Safety Agency as Worldcoin Surges Nearly 30% in a Week, Outpacing Bitcoin",
-      "summary": "The Worldcoin (WLD) token has recently outperformed Bitcoin by a wide margin, gaining roughly 27% to 29% over the past seven trading sessions, including an 8% jump at one point on Wednesday, while Bitcoin rose only about 1% over the same period.",
-      "url": "https://finance.biggo.com/news/84c8b3c1-a312-46a1-a060-7eb3a6714cd5",
-      "source": "BigGo Finance",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-24T18:15:00.000Z",
-      "why": null,
-      "ago": "16 小時前"
-    },
-    {
-      "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
-      "summary": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch?",
-      "url": "https://www.ndtvprofit.com/technology/should-india-s-ai-safety-institute-get-powers-to-test-ai-models-before-launch-govt-seeks-views-12509441",
-      "source": "NDTV Profit",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-24T14:55:34.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "22 小時前"
     }
   ],
   "errors": []
