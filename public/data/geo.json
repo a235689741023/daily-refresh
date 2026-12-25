@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-25T02:40:21.735Z",
-  "updatedLocal": "2026/12/25 10:40:21",
+  "updated": "2026-12-25T09:59:37.815Z",
+  "updatedLocal": "2026/12/25 17:59:37",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,29 +15,29 @@
       "group": "gis",
       "published": "2026-12-24T17:34:45.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
-      "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform",
-      "summary": "Esri is expanding support for Gaussian splats across the ArcGIS platform, making it easier for organizations to build and maintain realistic, geographically accurate digital twins that they can measure, connect to their operational data, and keep under their own control.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "Map of All 64 U.S. National Parks and Geography Facts",
+      "summary": "As of December 2026, the United States has 64 national parks.",
+      "url": "https://www.geographyrealm.com/map-and-geography-trivia-u-s-national-parks/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-23T19:04:46.000Z",
+      "published": "2026-12-25T05:20:34.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "5 小時前"
     },
     {
-      "title": "From Expressions to Experiences: What’s new in Arcade Assistant",
-      "summary": "The November 2026 ArcGIS Online update makes the Arcade assistant more powerful, more accurate, and better equipped to generate complex Arcade expressions.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-online/arcade/from-expressions-to-experiences-whats-new-in-arcade-assistant",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "A Guide to the Geography of U.S. National Parks",
+      "summary": "Which state has the most U.S. National Parks? Which National Park is the driest, the wettest, the hottest, the coldest?",
+      "url": "https://www.geographyrealm.com/geography-of-u-s-national-parks/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-22T03:19:59.000Z",
+      "published": "2026-12-24T17:38:00.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "16 小時前"
     },
     {
       "title": "Using Christmas Trees for Habitat Restoration",
@@ -48,18 +48,7 @@
       "group": "gis",
       "published": "2026-12-24T16:50:26.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Tools for building a golden library for all of mathematics",
-      "summary": "Like many mathematicians, I’ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation.",
-      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "source": "Anthropic",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-23T20:49:09.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "17 小時前"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -70,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-24T10:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "24 小時前"
     },
     {
       "title": "India Asks If AI Models Need Pre-Release Tests",
@@ -81,29 +70,40 @@
       "group": "ai",
       "published": "2026-12-24T16:31:28.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
+    },
+    {
+      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA",
+      "summary": "Responding to a question on whether India should adopt a common AI regulatory framework or introduce different rules for individual sectors.",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/economic-survey-2026-27-to-have-dedicated-chapter-on-ai-safety-and-regulation-cea/137036372?utm_source\\=latest_news\\&utm_medium\\=latestNews",
+      "source": "ET Enterprise AI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T09:19:48.000Z",
+      "why": null,
+      "ago": "40 分鐘前"
     },
     {
       "title": "Sam Altman Proposes New US Federal Agency to Regulate Frontier AI, Urges \"Caps on AI Intelligence Relative to Humans\"",
-      "summary": "💡 Key Takeaways Key Takeaway 1: OpenAI CEO Sam Altman has called on the US federal government to establish a new regulatory agency dedicated to protecting the public from frontier AI harms while ensuring widespread access, emphasizing that models have crossed a qualitative threshold where they already surpass humans in certain areas.",
+      "summary": "* **Key Takeaway 1:** OpenAI CEO Sam Altman has called on the US federal government to establish a new regulatory agency dedicated to protecting the public from frontier AI harms while ensuring widespread access, emphasizing that models have crossed a qualitative threshold where they already surpass humans in certain areas.",
       "url": "https://mashdigi.com/intl/en/sam-altman-federal-ai-regulation-agency/",
       "source": "mashdigi.com",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-24T20:38:16.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "13 小時前"
     },
     {
-      "title": "Sam Altman calls for new US federal agency to oversee AI safety",
-      "summary": "Altman further argued that the regulator should eventually be empowered to set limits on AI intelligence relative to human capabilities.",
-      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/sam-altman-calls-for-new-us-federal-agency-to-oversee-ai-safety/137004927",
-      "source": "ET Enterprise AI",
+      "title": "Altman Calls for Federal AI Safety Agency as Worldcoin Surges Nearly 30% in a Week, Outpacing Bitcoin",
+      "summary": "The Worldcoin (WLD) token has recently outperformed Bitcoin by a wide margin, gaining roughly 27% to 29% over the past seven trading sessions, including an 8% jump at one point on Wednesday, while Bitcoin rose only about 1% over the same period.",
+      "url": "https://finance.biggo.com/news/84c8b3c1-a312-46a1-a060-7eb3a6714cd5",
+      "source": "BigGo Finance",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-24T09:17:08.000Z",
+      "published": "2026-12-24T18:15:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
@@ -114,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-24T14:55:34.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     }
   ],
   "errors": []
