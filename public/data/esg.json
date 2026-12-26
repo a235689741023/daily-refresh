@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-26T02:27:43.144Z",
-  "updatedLocal": "2026/12/26 10:27:43",
+  "updated": "2026-12-26T09:32:24.038Z",
+  "updatedLocal": "2026/12/26 17:32:24",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "CBAM 與碳費帶動減碳需求！淨零永續、智慧能源雙展明年 10/27 登場",
+      "summary": "迎戰 AI 算力缺電與碳費夾擊，由貿協與 SEMI 旗下綠能暨永續發展聯盟（GESA）聯手主辦的「台灣國際淨零永續展（Net-Zero Taiwan）」與「台灣國際智慧能源週（Energy Taiwan）」宣布 2027 年 10 月 27 日至 29 日在台北南港展覽館一館回歸。",
+      "url": "https://technews.tw/2026/12/26/net-zero-taiwan/",
+      "source": "TechNews 科技新報",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-26T07:08:45.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
     {
       "title": "減碳不能只靠換能源：台灣2050淨零該檢討的是產業結構，不是加蓋電廠",
       "summary": null,
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-25T23:59:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "挖掉一座台北101的高度 亞泥新城山礦場開採52年首度補做環評",
@@ -40,39 +51,6 @@
       "ago": "2 天前"
     },
     {
-      "title": "台肥基隆一廠市府盼規劃AI資料中心、秘魯連日豪雨釀災逾31死、越南河內低排放區減排有成",
-      "summary": "南投沒有焚化廠，垃圾處理長期仰賴外縣市代燒，近3年雖透過外運、打包及委外篩分處理33.9萬噸垃圾，但每天仍新增約250噸，且打包的11萬噸垃圾仍堆置縣內掩埋場。目前還有7萬2078噸裸露垃圾，打包不等於真正去化，地方盼中央補助轉向實質處理。",
-      "url": "https://www.e-info.org.tw/node/244243",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T02:44:53.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "讓百年農林底蘊成為淨零建築新力量 嘉大木構校友會館榮獲近零碳建築優選獎",
-      "summary": "【本報記者范文華/嘉義報導】讓木材成為儲存碳的綠色資源，讓建築成為實踐永續的最佳場域！嘉義大學以「國立嘉義大學木構校友會館」榮獲內政部建築研究所辦理的「2026近零碳建築設計獎」產業組近零碳建築優選獎，透過木構建築技術、低碳材料應用及全生命週期設計思維，將百年農林教育底蘊轉化為永續建築的創新實踐，展現嘉大推動淨零轉型與綠色校園建設的具體成果。",
-      "url": "https://www.allnews.tw/news/98579",
-      "source": "台灣民眾電子報",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T06:35:01.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "AI加速資安威脅！從營運中斷到供應鏈風險，企業如何強化資安韌性？",
-      "summary": "隨著數位轉型與AI加速融入企業營運，各產業對資訊系統、雲端服務及數位基礎設施的依賴日益加深，一旦發生資安事件，影響恐怕不再侷限於資料外洩或系統故障，更可能波及核心業務、供應鏈運作及利害關係人權益。如何在享受數位科技帶來的效益之餘，同步建立完善的資安防護與營運復原機制，已成為企業永續經營的重要課題。",
-      "url": "https://csrone.com/topics/10278",
-      "source": "CSRone 永續智庫",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T05:20:00.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
       "title": "Brimstone Regains $189 Million DOE Award",
       "summary": "Brimstone, an Oakland, California-based maker of cement and alumina, said the U.S. Department of Energy (DOE) has reinstated its $189 million federal award.",
       "url": "https://esgnews.com/brimstone-doe-award-189-million-cement/",
@@ -80,28 +58,6 @@
       "tag": "國際",
       "group": null,
       "published": "2026-12-24T17:16:21.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "迎戰淨零與AI新時代專訪台灣建築中心董事長麥仁華- 好生活",
-      "summary": null,
-      "url": "https://news.pchome.com.tw/magazine/report/li/iDSHOW/15693/179804160086901218005.htm",
-      "source": "PChome Online 新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T03:00:47.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "AI理財助攻企業經營與留才 工策會打造人才永續競爭力",
-      "summary": "(焦點時報/記者鄒志中報導) 面對產業轉型及缺工挑戰，如何善用科技提升財務管理效率、建立具競爭力的員工福利制度，已成為企業永續經營的重要課題。台中市工商發展投資策進會2026年12月24日舉辦「讓AI管好錢，讓企業留住人才」講座，邀請阿爾發金融科技股份有限公司董事長暨阿爾發機器人理財共同創辦人楊琇惠，分享AI金融科技在企業資產配置、風險控管及員工退休福利規劃的應用，協助企業布局新年度經營策略。",
-      "url": "https://life.tw/article/ai%E7%90%86%E8%B2%A1%E5%8A%A9%E6%94%BB%E4%BC%81%E6%A5%AD%E7%B6%93%E7%87%9F%E8%88%87%E7%95%99%E6%89%8D-%E5%B7%A5%E7%AD%96%E6%9C%83%E6%89%93%E9%80%A0%E4%BA%BA%E6%89%8D%E6%B0%B8%E7%BA%8C%E7%AB%B6%E7%88%AD%E5%8A%9B-3282024",
-      "source": "LIFE 生活網",
-      "tag": "人才",
-      "group": null,
-      "published": "2026-12-24T09:46:16.000Z",
       "why": null,
       "ago": "2 天前"
     }

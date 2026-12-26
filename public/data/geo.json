@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-26T02:27:43.144Z",
-  "updatedLocal": "2026/12/26 10:27:43",
+  "updated": "2026-12-26T09:32:24.038Z",
+  "updatedLocal": "2026/12/26 17:32:24",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-24T17:34:45.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Map of All 64 U.S. National Parks and Geography Facts",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-25T05:20:34.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "A Guide to the Geography of U.S. National Parks",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-24T17:38:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Using Christmas Trees for Habitat Restoration",
@@ -48,73 +48,73 @@
       "group": "gis",
       "published": "2026-12-24T16:50:26.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
-      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation: CEA - bfsi.economictimes.indiatimes.com",
-      "summary": "New Delhi [India], December 25 (ANI): The forthcoming Economic Survey 2026-27 will have a dedicated chapter on artificial intelligence (AI) safety, regulation and ensuring human oversight in AI-driven decision-making, Chief Economic Adviser (CEA) V Anantha Nageswaran said on Friday.",
-      "url": "https://bfsi.economictimes.indiatimes.com/articles/economic-survey-2026-27-to-have-dedicated-chapter-on-ai-safety-and-regulation-cea/137035751",
-      "source": "AI 政策",
+      "title": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses",
+      "summary": "Regulation (EU) 2026/1744, known as the Digital Omnibus on AI, has been in force since 27 July 2026.",
+      "url": "https://pasqualepillitteri.it/en/news/47390/eu-ai-act-after-digital-omnibus-2026-2028-dates",
+      "source": "Pasquale Pillitteri",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-25T18:55:23.000Z",
+      "published": "2026-12-26T08:38:45.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "54 分鐘前"
     },
     {
       "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
-      "summary": "* Inclement weather: Kashmir University, Cluster University postpone Dec 26 exams]( * 33.5% decline in Muslim enrolment in higher education alarming, says Mirwaiz]( * AI chatbots abandon safe medical advice when patients push back, study finds]( * ADA’s new diabetes guidelines signal shift, but metformin retains place in India]( * Japan agrees to record $10.25 billion payment for hosting US troops]( * A father younger than his son on paper: EOW files chargesheet in age certificate case]( * ‘Greed didn’t go green’: Can Islamic finance reconcile its ambitions with its oil wealth?",
+      "summary": "* IAF officer’s bail plea rejected over alleged disobedience during Operation Sindoor]( * Eight dead in Meghalaya rat-hole mine explosion; more workers feared trapped]( * Boulder strike kills four tourists, injures four on Jammu-Srinagar highway]( * ‘Cases against him are wrong’: Wasim Akram supports jailed Imran Khan]( * Suspected cyberattack disrupts over 100 Rajasthan government websites]( * A father younger than his son on paper: EOW files chargesheet in age certificate case]( * ‘Greed didn’t go green’: Can Islamic finance reconcile its ambitions with its oil wealth?",
       "url": "https://freepresskashmir.news/2026/12/25/meity-proposes-ai-safety-institute-seeks-feedback-on-regulation/",
       "source": "Free Press Kashmir",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-25T10:54:49.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
-      "title": "Why 'neuralese' has AI safety experts so worried",
-      "summary": "AI agents are talking to each other and humans are getting scared If humans can't understand how artificial intelligence comes to conclusions, are we still in control?",
-      "url": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
-      "source": "CBC",
+      "title": "Frontier Model Forum Hires Law Firm for AI Safety Accord, Report Says",
+      "summary": "Choose Clash Report as a preferred source and see our reporting first in Top Stories.",
+      "url": "https://clashreport.com/world/articles/white-house-asks-ai-forum-to-hire-lawyers-for-safety-accord-report-says-t4wb6s62v7",
+      "source": "ClashReport",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-25T09:03:13.000Z",
-      "why": null,
-      "ago": "17 小時前"
-    },
-    {
-      "title": "Govt seeks views on AI safety tests, liability and regulation in India",
-      "summary": "MeitY seeks feedback on safeguards and regulation for artificial intelligence systems across India during consultation.",
-      "url": "https://m.economictimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
-      "source": "The Economic Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T15:35:49.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "The European AI Act in 2027: the new obligations for companies",
-      "summary": "Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error.",
-      "url": "https://www.democrata.es/en/europe/the-european-ai-act-in-2027-the-new-obligations-for-companies/",
-      "source": "Demócrata",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T15:48:46.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "Economic Survey to add chapter on AI safety and regulation: CEA | 'AI can sort, search, translate and suggest' | Inshorts",
-      "summary": "by Vinayak Nair / 04:34 pm on Friday, 25 December 2026 Chief Economic Adviser V Anantha Nageswaran on Friday said the Economic Survey 2026-27 will include a chapter on AI safety, regulation and oversight.",
-      "url": "https://inshorts.com/en/news/economic-survey-to-add-chapter-on-ai-safety-and-regulation--cea-1798196699862",
-      "source": "Inshorts",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T11:04:59.000Z",
+      "published": "2026-12-25T18:45:00.000Z",
       "why": null,
       "ago": "15 小時前"
+    },
+    {
+      "title": "The hijacking of AI regulation",
+      "summary": "We are at a crossroads for formulating artificial intelligence policies that will balance the potential for scientific and technology breakthroughs, widespread productivity gains, global leadership, and guardrails for safety .",
+      "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
+      "source": "Washington Examiner",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T16:00:00.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
+      "title": "AI decisions vs human authority: Economic Survey 2026-27 to focus on safety and oversight, says CEA",
+      "summary": null,
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ai-decisions-vs-human-authority-economic-survey-2026-27-to-focus-on-safety-and-oversight-says-cea/articleshow/137053156.cms",
+      "source": "The Times of India",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-26T04:07:00.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation",
+      "summary": "The forthcoming Economic Survey 2026-27 will have a dedicated chapter on artificial intelligence (AI) safety, regulation and ensuring human oversight in AI-driven decision-making, Chief Economic Adviser (CEA) V Anantha Nageswaran said on Friday.",
+      "url": "https://www.magzter.com/stories/newspaper/The-Business-Guardian/ECONOMIC-SURVEY-202627-TO-HAVE-DEDICATED-CHAPTER-ON-AI-SAFETY-AND-REGULATION",
+      "source": "Magzter",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T22:21:06.000Z",
+      "why": null,
+      "ago": "11 小時前"
     }
   ],
   "errors": []
