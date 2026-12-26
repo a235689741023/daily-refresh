@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-26T09:32:24.038Z",
-  "updatedLocal": "2026/12/26 17:32:24",
+  "updated": "2026-12-26T17:52:14.025Z",
+  "updatedLocal": "2026/12/27 01:52:14",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-26T07:08:45.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "減碳不能只靠換能源：台灣2050淨零該檢討的是產業結構，不是加蓋電廠",
@@ -26,7 +26,18 @@
       "group": null,
       "published": "2026-12-25T23:59:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "18 小時前"
+    },
+    {
+      "title": "氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季解析臺灣農業的淨零轉型與韌性治理藍圖- 生活",
+      "summary": "Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error.",
+      "url": "https://news.cts.com.tw/cts/life/202612/202612263114624.html",
+      "source": "華視新聞網",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-26T03:00:00.000Z",
+      "why": null,
+      "ago": "15 小時前"
     },
     {
       "title": "挖掉一座台北101的高度 亞泥新城山礦場開採52年首度補做環評",
@@ -49,6 +60,50 @@
       "published": "2026-12-24T09:43:21.000Z",
       "why": null,
       "ago": "2 天前"
+    },
+    {
+      "title": "水泥化不當工程兩年後，五溝水湧泉何去何從？",
+      "summary": "2023年底，屏東五溝水的天然湧泉源頭「泉水窟」，因一場原以改善環境為目的的工程，面臨水泥化的生態危機。事件經 後，主管機關撤回工程經費，並要求廠商進行修復。然而，兩年多過去，原本清澈見底的泉水窟，卻未能恢復昔日的生機。",
+      "url": "https://www.e-info.org.tw/node/244242",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-24T08:00:00.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "The green policies the UK Government failed to deliver in 2026",
+      "summary": "# The green policies the UK Government failed to deliver in 2026 The UK Government began 2026 with a series of commitments intended to shape the transition to a lower-carbon economy.",
+      "url": "https://www.edie.net/the-green-policies-the-uk-government-failed-to-deliver-in-2026/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-23T22:44:05.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "百年農林底蘊轉化淨零實力 嘉大木構會館獲近零碳建築獎",
+      "summary": "發布：2026/12/24 15:53（台灣時間）資料更新：2026/12/24 21:57（台灣時間） 木構建築成為淨零轉型新亮點！國立嘉義大學以「木構校友會館」參加內政部建築研究所舉辦的「2026近零碳建築設計獎」，榮獲產業組近零碳建築優選獎。",
+      "url": "https://n.yam.com/Article/20261224831175",
+      "source": "蕃新聞",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-24T07:53:32.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "AI加速資安威脅！從營運中斷到供應鏈風險，企業如何強化資安韌性？",
+      "summary": "隨著數位轉型與AI加速融入企業營運，各產業對資訊系統、雲端服務及數位基礎設施的依賴日益加深，一旦發生資安事件，影響恐怕不再侷限於資料外洩或系統故障，更可能波及核心業務、供應鏈運作及利害關係人權益。如何在享受數位科技帶來的效益之餘，同步建立完善的資安防護與營運復原機制，已成為企業永續經營的重要課題。",
+      "url": "https://csrone.com/topics/10278",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-24T05:20:00.000Z",
+      "why": null,
+      "ago": "3 天前"
     },
     {
       "title": "Brimstone Regains $189 Million DOE Award",

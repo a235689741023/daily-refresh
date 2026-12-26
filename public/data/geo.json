@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-26T09:32:24.038Z",
-  "updatedLocal": "2026/12/26 17:32:24",
+  "updated": "2026-12-26T17:52:14.025Z",
+  "updatedLocal": "2026/12/27 01:52:14",
   "digest": null,
   "watch": [],
   "items": [
@@ -18,6 +18,39 @@
       "ago": "2 天前"
     },
     {
+      "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform",
+      "summary": "Esri is expanding support for Gaussian splats across the ArcGIS platform, making it easier for organizations to build and maintain realistic, geographically accurate digital twins that they can measure, connect to their operational data, and keep under their own control.",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-23T19:04:46.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
+      "title": "Explore Voronoi Diagrams",
+      "summary": "Imagine that each point on a map represents a weather station. Which station is closest to any given location?",
+      "url": "https://www.geographyrealm.com/voronoi-diagrams/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T16:26:34.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Voronoi Diagrams and GIS",
+      "summary": "Voronoi diagrams have been used to understand spatial patterns since the 19th century, when one appeared on a map of a cholera outbreak in London.",
+      "url": "https://www.geographyrealm.com/voronoi-diagrams-and-gis/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T15:13:30.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
       "title": "Map of All 64 U.S. National Parks and Geography Facts",
       "summary": "As of December 2026, the United States has 64 national parks.",
       "url": "https://www.geographyrealm.com/map-and-geography-trivia-u-s-national-parks/",
@@ -26,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-25T05:20:34.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "A Guide to the Geography of U.S. National Parks",
@@ -40,15 +73,15 @@
       "ago": "2 天前"
     },
     {
-      "title": "Using Christmas Trees for Habitat Restoration",
-      "summary": "In the weeks after Christmas , millions of households in the United States will be setting out their Christmas trees at the curb.",
-      "url": "https://www.geographyrealm.com/using-christmas-trees-for-habitat-restoration/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-24T16:50:26.000Z",
+      "title": "A Realistic Path To AI Safety",
+      "summary": "Manage Preferences Reject All Accept All * Description Description is currently not available.* Description Description is currently not available.",
+      "url": "https://www.legal500.com/intelligence/united-states/technology/a-realistic-path-to-ai-safety",
+      "source": "Legal 500",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-26T10:39:29.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "7 小時前"
     },
     {
       "title": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses",
@@ -59,40 +92,18 @@
       "group": "ai",
       "published": "2026-12-26T08:38:45.000Z",
       "why": null,
-      "ago": "54 分鐘前"
+      "ago": "9 小時前"
     },
     {
-      "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
-      "summary": "* IAF officer’s bail plea rejected over alleged disobedience during Operation Sindoor]( * Eight dead in Meghalaya rat-hole mine explosion; more workers feared trapped]( * Boulder strike kills four tourists, injures four on Jammu-Srinagar highway]( * ‘Cases against him are wrong’: Wasim Akram supports jailed Imran Khan]( * Suspected cyberattack disrupts over 100 Rajasthan government websites]( * A father younger than his son on paper: EOW files chargesheet in age certificate case]( * ‘Greed didn’t go green’: Can Islamic finance reconcile its ambitions with its oil wealth?",
-      "url": "https://freepresskashmir.news/2026/12/25/meity-proposes-ai-safety-institute-seeks-feedback-on-regulation/",
-      "source": "Free Press Kashmir",
+      "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
+      "summary": "Safety tests for powerful models before release in India, clearer duties and liabilities for players based on their roles, and extra obligations for high-risk uses are among the key issues that are up for public discussion in the government's consultation paper on a regulatory framework for Artificial Intelligence.",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/digital/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137057581",
+      "source": "ET BrandEquity",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-25T10:54:49.000Z",
+      "published": "2026-12-26T10:28:59.000Z",
       "why": null,
-      "ago": "23 小時前"
-    },
-    {
-      "title": "Frontier Model Forum Hires Law Firm for AI Safety Accord, Report Says",
-      "summary": "Choose Clash Report as a preferred source and see our reporting first in Top Stories.",
-      "url": "https://clashreport.com/world/articles/white-house-asks-ai-forum-to-hire-lawyers-for-safety-accord-report-says-t4wb6s62v7",
-      "source": "ClashReport",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T18:45:00.000Z",
-      "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "The hijacking of AI regulation",
-      "summary": "We are at a crossroads for formulating artificial intelligence policies that will balance the potential for scientific and technology breakthroughs, widespread productivity gains, global leadership, and guardrails for safety .",
-      "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
-      "source": "Washington Examiner",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T16:00:00.000Z",
-      "why": null,
-      "ago": "18 小時前"
+      "ago": "7 小時前"
     },
     {
       "title": "AI decisions vs human authority: Economic Survey 2026-27 to focus on safety and oversight, says CEA",
@@ -103,7 +114,18 @@
       "group": "ai",
       "published": "2026-12-26T04:07:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "14 小時前"
+    },
+    {
+      "title": "Frontier Model Forum Hires Law Firm for AI Safety Accord, Report Says",
+      "summary": "Choose Clash Report as a preferred source and see our reporting first in Top Stories.",
+      "url": "https://clashreport.com/world/articles/white-house-asks-ai-forum-to-hire-lawyers-for-safety-accord-report-says-t4wb6s62v7",
+      "source": "ClashReport",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T18:45:00.000Z",
+      "why": null,
+      "ago": "23 小時前"
     },
     {
       "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation",
@@ -114,7 +136,7 @@
       "group": "ai",
       "published": "2026-12-25T22:21:06.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "20 小時前"
     }
   ],
   "errors": []
