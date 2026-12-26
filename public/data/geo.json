@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-25T19:05:39.568Z",
-  "updatedLocal": "2026/12/26 03:05:39",
+  "updated": "2026-12-26T02:27:43.144Z",
+  "updatedLocal": "2026/12/26 10:27:43",
   "digest": null,
   "watch": [],
   "items": [
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-25T05:20:34.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "A Guide to the Geography of U.S. National Parks",
@@ -59,18 +59,7 @@
       "group": "ai",
       "published": "2026-12-25T18:55:23.000Z",
       "why": null,
-      "ago": "10 分鐘前"
-    },
-    {
-      "title": "Frontier Model Forum becomes White House's AI safety broker",
-      "summary": "The Frontier Model Forum, the nonprofit founded by OpenAI, Anthropic, Google and Microsoft, has retained Simpson Thacher & Bartlett at the Trump administration's request to coordinate how eight AI labs meet voluntary safety commitments signed in September.",
-      "url": "https://aiweekly.co/alerts/frontier-model-forum-becomes-white-houses-ai-safety-broker",
-      "source": "AI Weekly",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T13:55:55.000Z",
-      "why": null,
-      "ago": "5 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
@@ -81,18 +70,7 @@
       "group": "ai",
       "published": "2026-12-25T10:54:49.000Z",
       "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "Govt seeks views on AI safety tests, liability and regulation in India",
-      "summary": "MeitY seeks feedback on safeguards and regulation for artificial intelligence systems across India during consultation.",
-      "url": "https://m.economictimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
-      "source": "The Economic Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-25T15:35:49.000Z",
-      "why": null,
-      "ago": "3 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Why 'neuralese' has AI safety experts so worried",
@@ -103,18 +81,40 @@
       "group": "ai",
       "published": "2026-12-25T09:03:13.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
-      "title": "Sam Altman Proposes New US Federal Agency to Regulate Frontier AI, Urges \"Caps on AI Intelligence Relative to Humans\"",
-      "summary": "💡 Key Takeaways Key Takeaway 1: OpenAI CEO Sam Altman has called on the US federal government to establish a new regulatory agency dedicated to protecting the public from frontier AI harms while ensuring widespread access, emphasizing that models have crossed a qualitative threshold where they already surpass humans in certain areas.",
-      "url": "https://mashdigi.com/intl/en/sam-altman-federal-ai-regulation-agency/",
-      "source": "mashdigi.com",
+      "title": "Govt seeks views on AI safety tests, liability and regulation in India",
+      "summary": "MeitY seeks feedback on safeguards and regulation for artificial intelligence systems across India during consultation.",
+      "url": "https://m.economictimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
+      "source": "The Economic Times",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-24T20:38:16.000Z",
+      "published": "2026-12-25T15:35:49.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "11 小時前"
+    },
+    {
+      "title": "The European AI Act in 2027: the new obligations for companies",
+      "summary": "Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error.",
+      "url": "https://www.democrata.es/en/europe/the-european-ai-act-in-2027-the-new-obligations-for-companies/",
+      "source": "Demócrata",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T15:48:46.000Z",
+      "why": null,
+      "ago": "11 小時前"
+    },
+    {
+      "title": "Economic Survey to add chapter on AI safety and regulation: CEA | 'AI can sort, search, translate and suggest' | Inshorts",
+      "summary": "by Vinayak Nair / 04:34 pm on Friday, 25 December 2026 Chief Economic Adviser V Anantha Nageswaran on Friday said the Economic Survey 2026-27 will include a chapter on AI safety, regulation and oversight.",
+      "url": "https://inshorts.com/en/news/economic-survey-to-add-chapter-on-ai-safety-and-regulation--cea-1798196699862",
+      "source": "Inshorts",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-25T11:04:59.000Z",
+      "why": null,
+      "ago": "15 小時前"
     }
   ],
   "errors": []

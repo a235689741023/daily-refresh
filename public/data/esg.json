@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-25T19:05:39.568Z",
-  "updatedLocal": "2026/12/26 03:05:39",
+  "updated": "2026-12-26T02:27:43.144Z",
+  "updatedLocal": "2026/12/26 10:27:43",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "減碳不能只靠換能源：台灣2050淨零該檢討的是產業結構，不是加蓋電廠",
+      "summary": null,
+      "url": "https://www.thenewslens.com/article/271894",
+      "source": "TNL The News Lens 關鍵評論網",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-25T23:59:00.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
     {
       "title": "挖掉一座台北101的高度 亞泥新城山礦場開採52年首度補做環評",
       "summary": "開採逾半世紀、長年引發部落土地與環境爭議的亞泥花蓮新城山礦場，在2023年《礦業法》修法後三年，本月22日首次進行環評初審，長期關注該地的地球公民基金會、在地居民皆到場陳述意見。地公指出，新城山礦場從776公尺一路採至135公尺，高程落差已超過一座台北101；但亞泥仍預估，礦場還能開採10年以上。",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2026-12-24T10:41:23.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Seeing it from the supplier’s side: from Scope 3 reporting to real change",
@@ -26,7 +37,7 @@
       "group": null,
       "published": "2026-12-24T09:43:21.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "台肥基隆一廠市府盼規劃AI資料中心、秘魯連日豪雨釀災逾31死、越南河內低排放區減排有成",
@@ -36,17 +47,6 @@
       "tag": "台灣",
       "group": null,
       "published": "2026-12-24T02:44:53.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "The green policies the UK Government failed to deliver in 2026",
-      "summary": "# The green policies the UK Government failed to deliver in 2026 The UK Government began 2026 with a series of commitments intended to shape the transition to a lower-carbon economy.",
-      "url": "https://www.edie.net/the-green-policies-the-uk-government-failed-to-deliver-in-2026/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-23T22:44:05.000Z",
       "why": null,
       "ago": "2 天前"
     },
@@ -95,24 +95,13 @@
       "ago": "2 天前"
     },
     {
-      "title": "Carbon Desk Daily: WCI Cuts Auction Supply 14%, RWE Sued Again",
-      "summary": "California and Quebec will offer 42,742,064 current allowances at their February 17, 2027 joint auction, a December 18 notice shows.",
-      "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/",
-      "source": "ESG News",
-      "tag": "國際",
+      "title": "AI理財助攻企業經營與留才 工策會打造人才永續競爭力",
+      "summary": "(焦點時報/記者鄒志中報導) 面對產業轉型及缺工挑戰，如何善用科技提升財務管理效率、建立具競爭力的員工福利制度，已成為企業永續經營的重要課題。台中市工商發展投資策進會2026年12月24日舉辦「讓AI管好錢，讓企業留住人才」講座，邀請阿爾發金融科技股份有限公司董事長暨阿爾發機器人理財共同創辦人楊琇惠，分享AI金融科技在企業資產配置、風險控管及員工退休福利規劃的應用，協助企業布局新年度經營策略。",
+      "url": "https://life.tw/article/ai%E7%90%86%E8%B2%A1%E5%8A%A9%E6%94%BB%E4%BC%81%E6%A5%AD%E7%B6%93%E7%87%9F%E8%88%87%E7%95%99%E6%89%8D-%E5%B7%A5%E7%AD%96%E6%9C%83%E6%89%93%E9%80%A0%E4%BA%BA%E6%89%8D%E6%B0%B8%E7%BA%8C%E7%AB%B6%E7%88%AD%E5%8A%9B-3282024",
+      "source": "LIFE 生活網",
+      "tag": "人才",
       "group": null,
-      "published": "2026-12-23T21:29:17.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "SDG Desk Daily: UNEP FI’s $170B Ocean Plan, $107M for Burkina Faso Farmers",
-      "summary": "The UN Environment Programme Finance Initiative (UNEP FI) is inviting private financial institutions to help design One Ocean Finance.",
-      "url": "https://esgnews.com/sdg-desk-daily-december-23-2026/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-23T21:16:18.000Z",
+      "published": "2026-12-24T09:46:16.000Z",
       "why": null,
       "ago": "2 天前"
     }

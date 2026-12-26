@@ -1,32 +1,54 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-25T19:05:39.568Z",
-  "updatedLocal": "2026/12/26 03:05:39",
+  "updated": "2026-12-26T02:27:43.144Z",
+  "updatedLocal": "2026/12/26 10:27:43",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "summary": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC Markets",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-24T16:34:28.000Z",
+      "published": "2026-12-25T20:30:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "6 小時前"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-25T20:12:00.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-25T19:15:00.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "summary": "## ‘I participate in a 12-step program and enabling is something we don’t do’ Choose MarketWatch as a favorite source of financial news If this woman gives her brother $2,000, it’s called “enabling” ( ).",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-25T18:33:00.000Z",
       "why": null,
-      "ago": "33 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -37,29 +59,18 @@
       "group": null,
       "published": "2026-12-25T13:30:00.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "summary": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-25T12:30:00.000Z",
-      "why": null,
-      "ago": "7 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "summary": "## The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart ## Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy Choose MarketWatch as a favorite source of financial news If there was one common thread in the Moneyist letters during 2026, it was that other people cause as much consternation as inflation, interest-rate hikes, federal debt, gas prices, geopolitical unrest, tariffs or an economy that appears to be increasingly dependent on AI.",
+      "summary": null,
       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
       "published": "2026-12-25T11:30:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
@@ -70,51 +81,40 @@
       "group": null,
       "published": "2026-12-25T10:05:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     },
     {
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "summary": "## OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together ‘FOREVER’ Choose MarketWatch as a favorite source of financial news OpenAI just offered a raw glimpse into the way artificial-intelligence agents interact and converse, as it released a comprehensive investigation into a viral episode in which some of its agents started writing poetry and attending a virtual wedding while nominally completing chip-optimization work.",
-      "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "summary": null,
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+      "source": "Reuters",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-24T21:03:00.000Z",
+      "published": "2026-12-25T05:04:15.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "21 小時前"
     },
     {
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "summary": "Is the stock market open on Christmas? Will the post office deliver mail? Choose MarketWatch as a favorite source of financial news # Is the stock market open on Christmas?",
-      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
+      "title": "UAE markets subdued as US interest rate expectations weigh",
+      "summary": null,
+      "url": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/",
+      "source": "Reuters",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-24T21:00:00.000Z",
+      "published": "2026-12-25T12:46:58.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "14 小時前"
     },
     {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "summary": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
+      "title": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027",
+      "summary": null,
+      "url": "https://www.reuters.com/business/energy/india-extends-order-tata-powers-mundra-plant-run-full-capacity-until-may-2027-2026-12-25/",
+      "source": "Reuters",
+      "tag": "總經",
       "group": null,
-      "published": "2026-12-24T20:30:00.000Z",
+      "published": "2026-12-25T07:14:35.000Z",
       "why": null,
-      "ago": "23 小時前"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "summary": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-24T19:30:00.000Z",
-      "why": null,
-      "ago": "24 小時前"
+      "ago": "19 小時前"
     }
   ],
   "errors": [
