@@ -1,32 +1,54 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-26T17:52:14.025Z",
-  "updatedLocal": "2026/12/27 01:52:14",
+  "updated": "2026-12-27T01:44:32.285Z",
+  "updatedLocal": "2026/12/27 09:44:32",
   "digest": null,
   "watch": [],
   "items": [
     {
-      "title": "Resolving network topology errors",
-      "summary": "In the Analyzing topology errors article, we showed you how you can use the new Analyze Network Data tool to identify topology errors in your utility network data.",
-      "url": "https://www.esri.com/arcgis-blog/products/utility-network/data-management/resolve-topology-errors",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "Explore Spatial Interpolation",
+      "summary": "If a weather station records a temperature of 28°C and another station several kilometers away records 20°C, how can the temperature at a location between them be estimated?",
+      "url": "https://www.geographyrealm.com/explore-spatial-interpolation/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-24T17:34:45.000Z",
+      "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "41 分鐘前"
     },
     {
-      "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform",
-      "summary": "Esri is expanding support for Gaussian splats across the ArcGIS platform, making it easier for organizations to build and maintain realistic, geographically accurate digital twins that they can measure, connect to their operational data, and keep under their own control.",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
-      "source": "Esri",
-      "tag": "平台",
+      "title": "GIS and Spatial Interpolation Methods",
+      "summary": "Most geographic data is collected at specific locations.",
+      "url": "https://www.geographyrealm.com/gis-spatial-interpolation-methods/",
+      "source": "GIS Lounge",
+      "tag": "應用",
       "group": "gis",
-      "published": "2026-12-23T19:04:46.000Z",
+      "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Explore Buffers",
+      "summary": "How many buildings are within 100 meters of a river? A buffer in a geographic information system (GIS) creates an area within a specified distance of a geographic feature.",
+      "url": "https://www.geographyrealm.com/explore-buffers/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T21:21:42.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Buffers in GIS",
+      "summary": "One common spatial analysis in GIS is to buffer data. Buffers are widely used in various industries, including urban planning , environmental management, transportation, and public health.",
+      "url": "https://www.geographyrealm.com/buffers-in-gis/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T20:43:58.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "Explore Voronoi Diagrams",
@@ -37,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-26T16:26:34.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Voronoi Diagrams and GIS",
@@ -48,29 +70,7 @@
       "group": "gis",
       "published": "2026-12-26T15:13:30.000Z",
       "why": null,
-      "ago": "3 小時前"
-    },
-    {
-      "title": "Map of All 64 U.S. National Parks and Geography Facts",
-      "summary": "As of December 2026, the United States has 64 national parks.",
-      "url": "https://www.geographyrealm.com/map-and-geography-trivia-u-s-national-parks/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-25T05:20:34.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "A Guide to the Geography of U.S. National Parks",
-      "summary": "Which state has the most U.S. National Parks? Which National Park is the driest, the wettest, the hottest, the coldest?",
-      "url": "https://www.geographyrealm.com/geography-of-u-s-national-parks/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-24T17:38:00.000Z",
-      "why": null,
-      "ago": "2 天前"
+      "ago": "11 小時前"
     },
     {
       "title": "A Realistic Path To AI Safety",
@@ -81,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-26T10:39:29.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses",
@@ -92,7 +92,7 @@
       "group": "ai",
       "published": "2026-12-26T08:38:45.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
@@ -103,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-26T10:28:59.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "AI decisions vs human authority: Economic Survey 2026-27 to focus on safety and oversight, says CEA",
@@ -114,18 +114,18 @@
       "group": "ai",
       "published": "2026-12-26T04:07:00.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "22 小時前"
     },
     {
-      "title": "Frontier Model Forum Hires Law Firm for AI Safety Accord, Report Says",
-      "summary": "Choose Clash Report as a preferred source and see our reporting first in Top Stories.",
-      "url": "https://clashreport.com/world/articles/white-house-asks-ai-forum-to-hire-lawyers-for-safety-accord-report-says-t4wb6s62v7",
-      "source": "ClashReport",
+      "title": "India's Economic Survey 2026-27 to Add AI Safety Chapter",
+      "summary": "India's upcoming Economic Survey 2026-27 will include a dedicated chapter on artificial intelligence safety, regulation and human oversight of AI-driven decisions, Chief Economic Adviser V.",
+      "url": "https://emergent.sh/news/india-economic-survey-2026-27-ai-safety-chapter",
+      "source": "Emergent",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-25T18:45:00.000Z",
+      "published": "2026-12-26T07:54:43.000Z",
       "why": null,
-      "ago": "23 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation",
@@ -136,7 +136,7 @@
       "group": "ai",
       "published": "2026-12-25T22:21:06.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []

@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-26T17:52:14.025Z",
-  "updatedLocal": "2026/12/27 01:52:14",
+  "updated": "2026-12-27T01:44:32.285Z",
+  "updatedLocal": "2026/12/27 09:44:32",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,18 @@
       "group": null,
       "published": "2026-12-26T07:08:45.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "19 小時前"
+    },
+    {
+      "title": "氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季解析臺灣農業的淨零轉型與韌性治理藍圖- 生活",
+      "summary": "# 氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季 解析臺灣農業的淨零轉型與韌性治理藍圖 面對全球氣候變遷加劇與淨零浪潮，臺灣農業如何兼顧糧食安全、農民生計與環境永續？由陳雅琳主持的知名節目《台灣引路人》特別邀請農業部長陳駿季親臨專訪，深入解析臺灣農業超前部署的淨零策略，並展現如何透過科技創新、循環經濟與公私協力，將減碳挑戰轉化為產業升級的新契機。",
+      "url": "https://news.cts.com.tw/cts/life/202612/202612263114624.html",
+      "source": "華視新聞網",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-26T03:00:00.000Z",
+      "why": null,
+      "ago": "23 小時前"
     },
     {
       "title": "減碳不能只靠換能源：台灣2050淨零該檢討的是產業結構，不是加蓋電廠",
@@ -26,95 +37,62 @@
       "group": null,
       "published": "2026-12-25T23:59:00.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季解析臺灣農業的淨零轉型與韌性治理藍圖- 生活",
-      "summary": "Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error.",
-      "url": "https://news.cts.com.tw/cts/life/202612/202612263114624.html",
-      "source": "華視新聞網",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-26T03:00:00.000Z",
-      "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "挖掉一座台北101的高度 亞泥新城山礦場開採52年首度補做環評",
-      "summary": "開採逾半世紀、長年引發部落土地與環境爭議的亞泥花蓮新城山礦場，在2023年《礦業法》修法後三年，本月22日首次進行環評初審，長期關注該地的地球公民基金會、在地居民皆到場陳述意見。地公指出，新城山礦場從776公尺一路採至135公尺，高程落差已超過一座台北101；但亞泥仍預估，礦場還能開採10年以上。",
-      "url": "https://www.e-info.org.tw/node/244245",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T10:41:23.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "Seeing it from the supplier’s side: from Scope 3 reporting to real change",
-      "summary": "# Seeing it from the supplier’s side: from Scope 3 reporting to real change Event Date: **21/01/2027** | **1:00 pm UK** | 8:00 am US East Coast ET | 5:00 am US West Coast PT | 2:00 pm Central Europe CET/CEST Join edie’s masterclass to explore Scope 3 reporting from a supplier perspective and drive real change.",
-      "url": "https://www.edie.net/seeing-it-from-the-suppliers-side-from-scope-3-reporting-to-real-change/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-24T09:43:21.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "水泥化不當工程兩年後，五溝水湧泉何去何從？",
-      "summary": "2023年底，屏東五溝水的天然湧泉源頭「泉水窟」，因一場原以改善環境為目的的工程，面臨水泥化的生態危機。事件經 後，主管機關撤回工程經費，並要求廠商進行修復。然而，兩年多過去，原本清澈見底的泉水窟，卻未能恢復昔日的生機。",
-      "url": "https://www.e-info.org.tw/node/244242",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T08:00:00.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "The green policies the UK Government failed to deliver in 2026",
-      "summary": "# The green policies the UK Government failed to deliver in 2026 The UK Government began 2026 with a series of commitments intended to shape the transition to a lower-carbon economy.",
-      "url": "https://www.edie.net/the-green-policies-the-uk-government-failed-to-deliver-in-2026/",
-      "source": "edie",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-23T22:44:05.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "百年農林底蘊轉化淨零實力 嘉大木構會館獲近零碳建築獎",
-      "summary": "發布：2026/12/24 15:53（台灣時間）資料更新：2026/12/24 21:57（台灣時間） 木構建築成為淨零轉型新亮點！國立嘉義大學以「木構校友會館」參加內政部建築研究所舉辦的「2026近零碳建築設計獎」，榮獲產業組近零碳建築優選獎。",
-      "url": "https://n.yam.com/Article/20261224831175",
-      "source": "蕃新聞",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T07:53:32.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
-      "title": "AI加速資安威脅！從營運中斷到供應鏈風險，企業如何強化資安韌性？",
-      "summary": "隨著數位轉型與AI加速融入企業營運，各產業對資訊系統、雲端服務及數位基礎設施的依賴日益加深，一旦發生資安事件，影響恐怕不再侷限於資料外洩或系統故障，更可能波及核心業務、供應鏈運作及利害關係人權益。如何在享受數位科技帶來的效益之餘，同步建立完善的資安防護與營運復原機制，已成為企業永續經營的重要課題。",
-      "url": "https://csrone.com/topics/10278",
-      "source": "CSRone 永續智庫",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-24T05:20:00.000Z",
-      "why": null,
-      "ago": "3 天前"
-    },
-    {
-      "title": "Brimstone Regains $189 Million DOE Award",
-      "summary": "Brimstone, an Oakland, California-based maker of cement and alumina, said the U.S. Department of Energy (DOE) has reinstated its $189 million federal award.",
-      "url": "https://esgnews.com/brimstone-doe-award-189-million-cement/",
+      "title": "Ampol Cleared to Buy Evie Networks for $145 Million",
+      "summary": "Ampol Limited has won approval from the Australian Competition and Consumer Commission (ACCC) to buy Evie Networks.",
+      "url": "https://esgnews.com/ampol-evie-networks-accc-approval/",
       "source": "ESG News",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-24T17:16:21.000Z",
+      "published": "2026-12-26T22:17:24.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 小時前"
+    },
+    {
+      "title": "Petrobras Takes 50% of $213 Million Wind Farm",
+      "summary": "Petrobras has agreed to take a 50% stake in a 167.4 MW wind farm in the Brazilian state of Bahia, developed by EDF power solutions.",
+      "url": "https://esgnews.com/petrobras-edf-wind-farm-bahia/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-26T22:06:24.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "ArcLight Buys Into $3.4 Billion US Hydro Portfolio",
+      "summary": "A vehicle managed by ArcLight Capital Partners on behalf of the North Carolina Investment Authority (NCIA) has acquired a 65% interest in a hydroelectric portfolio owned by New York-headquartered Brookfield Asset Management.",
+      "url": "https://esgnews.com/brookfield-hydro-portfolio-arclight-ncia/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-26T21:54:24.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Masdar Inaugurates 445 MW Solar Plant in Azerbaijan",
+      "summary": "Masdar and SOCAR Green have inaugurated the 445 MW Bilasuvar solar photovoltaic (PV) plant in Azerbaijan.",
+      "url": "https://esgnews.com/masdar-bilasuvar-solar-plant-azerbaijan/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-26T21:37:24.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "DHL Doubles SAF Deal to 500,000 Tons",
+      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF One to 500,000 metric tons.",
+      "url": "https://esgnews.com/dhl-saf-one-agreement-india/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-26T21:24:06.000Z",
+      "why": null,
+      "ago": "4 小時前"
     }
   ],
   "errors": []
