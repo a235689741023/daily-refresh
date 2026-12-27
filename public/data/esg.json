@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-27T01:44:32.285Z",
-  "updatedLocal": "2026/12/27 09:44:32",
+  "updated": "2026-12-27T09:56:24.488Z",
+  "updatedLocal": "2026/12/27 17:56:24",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,29 +15,62 @@
       "group": null,
       "published": "2026-12-26T07:08:45.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季解析臺灣農業的淨零轉型與韌性治理藍圖- 生活",
-      "summary": "# 氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季 解析臺灣農業的淨零轉型與韌性治理藍圖 面對全球氣候變遷加劇與淨零浪潮，臺灣農業如何兼顧糧食安全、農民生計與環境永續？由陳雅琳主持的知名節目《台灣引路人》特別邀請農業部長陳駿季親臨專訪，深入解析臺灣農業超前部署的淨零策略，並展現如何透過科技創新、循環經濟與公私協力，將減碳挑戰轉化為產業升級的新契機。",
-      "url": "https://news.cts.com.tw/cts/life/202612/202612263114624.html",
-      "source": "華視新聞網",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-26T03:00:00.000Z",
-      "why": null,
-      "ago": "23 小時前"
-    },
-    {
-      "title": "減碳不能只靠換能源：台灣2050淨零該檢討的是產業結構，不是加蓋電廠",
-      "summary": null,
-      "url": "https://www.thenewslens.com/article/271894",
-      "source": "TNL The News Lens 關鍵評論網",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-25T23:59:00.000Z",
-      "why": null,
       "ago": "昨日"
+    },
+    {
+      "title": "Schneider Electric Sustainability Tracker (2021–2026): Progress on Its 2030 Goals",
+      "summary": "Editor’s note: The Schneider Electric Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map Schneider Electric’s progress on its 2030 sustainability goals since 2021.",
+      "url": "https://esgnews.com/schneider-electric-sustainability-tracker/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-27T05:11:45.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "TotalEnergies Sustainability Tracker (2021–2026): Progress on Its 2030 Emissions Targets",
+      "summary": "Editor’s note: The TotalEnergies Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map TotalEnergies’s progress on its 2030 emissions targets since 2021.",
+      "url": "https://esgnews.com/totalenergies-sustainability-tracker/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-27T04:58:45.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "PepsiCo Sustainability Tracker (2021–2026): Progress Toward Its 2030 pep+ Goals",
+      "summary": "Editor’s note: The PepsiCo Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map PepsiCo’s progress toward its 2030 pep+ goals since 2021.",
+      "url": "https://esgnews.com/pepsico-sustainability-tracker/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-27T04:46:41.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Iberdrola Sustainability Tracker (2021–2026): Progress Toward Net Zero by 2040",
+      "summary": "Editor’s note: The Iberdrola Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map Iberdrola’s progress toward net zero emissions by 2040 since 2021.",
+      "url": "https://esgnews.com/iberdrola-sustainability-tracker/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-27T04:33:04.000Z",
+      "why": null,
+      "ago": "5 小時前"
+    },
+    {
+      "title": "Meta Sustainability Tracker (2021–2026): Progress Toward Its 2030 Net Zero Goal",
+      "summary": "Editor’s note: The Meta Sustainability Tracker is a living tracker that brings together ESG News’ coverage with primary sources to map Meta’s progress toward net zero and water positive goals set for 2030 since 2021.",
+      "url": "https://esgnews.com/meta-sustainability-tracker/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-27T04:20:57.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Ampol Cleared to Buy Evie Networks for $145 Million",
@@ -48,7 +81,7 @@
       "group": null,
       "published": "2026-12-26T22:17:24.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Petrobras Takes 50% of $213 Million Wind Farm",
@@ -59,7 +92,7 @@
       "group": null,
       "published": "2026-12-26T22:06:24.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "ArcLight Buys Into $3.4 Billion US Hydro Portfolio",
@@ -70,7 +103,7 @@
       "group": null,
       "published": "2026-12-26T21:54:24.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Masdar Inaugurates 445 MW Solar Plant in Azerbaijan",
@@ -81,18 +114,7 @@
       "group": null,
       "published": "2026-12-26T21:37:24.000Z",
       "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "DHL Doubles SAF Deal to 500,000 Tons",
-      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF One to 500,000 metric tons.",
-      "url": "https://esgnews.com/dhl-saf-one-agreement-india/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-26T21:24:06.000Z",
-      "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     }
   ],
   "errors": []
