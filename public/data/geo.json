@@ -1,14 +1,14 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-28T02:15:34.540Z",
-  "updatedLocal": "2026/12/28 10:15:34",
+  "updated": "2026-12-28T10:58:54.678Z",
+  "updatedLocal": "2026/12/28 18:58:54",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "Explore Spatial Interpolation",
-      "summary": null,
+      "summary": "If a weather station records a temperature of 28°C and another station several kilometers away records 20°C, how can the temperature at a location between them be estimated?",
       "url": "https://www.geographyrealm.com/explore-spatial-interpolation/",
       "source": "GIS Lounge",
       "tag": "應用",
@@ -19,7 +19,7 @@
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
-      "summary": null,
+      "summary": "Most geographic data is collected at specific locations.",
       "url": "https://www.geographyrealm.com/gis-spatial-interpolation-methods/",
       "source": "GIS Lounge",
       "tag": "應用",
@@ -30,25 +30,47 @@
     },
     {
       "title": "Explore Buffers",
-      "summary": null,
+      "summary": "How many buildings are within 100 meters of a river? A buffer in a geographic information system (GIS) creates an area within a specified distance of a geographic feature.",
       "url": "https://www.geographyrealm.com/explore-buffers/",
       "source": "GIS Lounge",
       "tag": "應用",
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Buffers in GIS",
-      "summary": null,
+      "summary": "One common spatial analysis in GIS is to buffer data. Buffers are widely used in various industries, including urban planning , environmental management, transportation, and public health.",
       "url": "https://www.geographyrealm.com/buffers-in-gis/",
       "source": "GIS Lounge",
       "tag": "應用",
       "group": "gis",
       "published": "2026-12-26T20:43:58.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
+    },
+    {
+      "title": "Explore Voronoi Diagrams",
+      "summary": "Imagine that each point on a map represents a weather station. Which station is closest to any given location?",
+      "url": "https://www.geographyrealm.com/voronoi-diagrams/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T16:26:34.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
+    {
+      "title": "Voronoi Diagrams and GIS",
+      "summary": "Voronoi diagrams have been used to understand spatial patterns since the 19th century, when one appeared on a map of a cholera outbreak in London.",
+      "url": "https://www.geographyrealm.com/voronoi-diagrams-and-gis/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T15:13:30.000Z",
+      "why": null,
+      "ago": "2 天前"
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -59,29 +81,62 @@
       "group": "ai",
       "published": "2026-12-27T14:50:31.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "20 小時前"
     },
     {
-      "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
-      "summary": "You've gifted this article. Sharing again is free. Anyone with this link can read this article. You've used all of your gifts this month !",
-      "url": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
-      "source": "Los Angeles Times",
+      "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+      "summary": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass an immediate AI guardrail regulation, stressing that lawmakers needed to meet the urgency of the moment.",
+      "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
+      "source": "The Hill",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-27T11:00:00.000Z",
+      "published": "2026-12-28T02:43:00.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "8 小時前"
     },
     {
-      "title": "EU AI Act 2027 Deadlines: 2 Dec 2027 and 2 Aug 2028",
-      "summary": "The EU AI Act's main high-risk dates are now 2 December 2027 for stand-alone high-risk systems and 2 August 2028 for AI built into regulated products.",
-      "url": "https://explainx.ai/blog/eu-ai-act-2027-deadlines-what-applies-december-2027-august-2028",
-      "source": "explainx.ai",
+      "title": "China Submits Comprehensive AI Bill for First Review",
+      "summary": "# China Submits Comprehensive AI Bill for First Review The 81-article draft would create tiers of oversight and spell out legal liability for failing to meet AI safety obligations.",
+      "url": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
+      "source": "The Defiant",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-27T00:00:00.000Z",
+      "published": "2026-12-28T06:18:03.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "5 小時前"
+    },
+    {
+      "title": "India asks whether frontier AI models need safety tests before release",
+      "summary": "* MeitY's consultation paper, dated Dec. 24, 2026, asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India [[1]]( * It poses 26 questions in six segments, from risk classes to the mandate of a proposed IndiaAI Safety Institute (AISI) [[1]]( * Options run from enforcing existing laws to \"a comprehensive AI-specific law or a combination\" [[1]]( * Proposed safeguards for AI agents include verifiable identity, scoped and revocable permissions, action logs and human confirmation for specified actions [[1]]( * Comments are due by Jan. 31, 2027, via ai.",
+      "url": "https://mlq.ai/news/india-asks-whether-frontier-ai-models-need-safety-tests-before-release/",
+      "source": "MLQ.ai",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-28T08:30:29.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "MeitY weighs AI law, mandatory safety tests for frontier models",
+      "summary": "* MeitY consultation paper proposes mandatory safety evaluations for frontier AI models * Stakeholders invited to comment by 15 January 2027 on potential dedicated AI law * Framework would allocate liability across AI value chain including developers and deployers The Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on whether India needs a dedicated artificial intelligence law, inviting stakeholder views on regulating AI developers, autonomous systems and organisations deploying AI in critical sectors.",
+      "url": "https://techobserver.in/news/egov/meity-consultation-ai-law-frontier-model-safety-330947/",
+      "source": "Tech Observer Magazine",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-28T07:18:51.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "China has submitted a comprehensive draft law on artificial intelligen",
+      "summary": "**The proposed legislation could make companies legally accountable for risks linked to artificial intelligence.",
+      "url": "https://www.newsofbahrain.com/en/article/china-proposes-tougher-ai-safety-laws",
+      "source": "News of Bahrain",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-28T07:19:31.000Z",
+      "why": null,
+      "ago": "4 小時前"
     }
   ],
   "errors": []
