@@ -1,74 +1,52 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-27T18:16:15.872Z",
-  "updatedLocal": "2026/12/28 02:16:15",
+  "updated": "2026-12-28T02:15:34.540Z",
+  "updatedLocal": "2026/12/28 10:15:34",
   "digest": null,
   "watch": [],
   "items": [
     {
       "title": "Explore Spatial Interpolation",
-      "summary": "If a weather station records a temperature of 28°C and another station several kilometers away records 20°C, how can the temperature at a location between them be estimated?",
+      "summary": null,
       "url": "https://www.geographyrealm.com/explore-spatial-interpolation/",
       "source": "GIS Lounge",
       "tag": "應用",
       "group": "gis",
       "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
-      "summary": "Most geographic data is collected at specific locations.",
+      "summary": null,
       "url": "https://www.geographyrealm.com/gis-spatial-interpolation-methods/",
       "source": "GIS Lounge",
       "tag": "應用",
       "group": "gis",
       "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Explore Buffers",
-      "summary": "How many buildings are within 100 meters of a river? A buffer in a geographic information system (GIS) creates an area within a specified distance of a geographic feature.",
+      "summary": null,
       "url": "https://www.geographyrealm.com/explore-buffers/",
       "source": "GIS Lounge",
       "tag": "應用",
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Buffers in GIS",
-      "summary": "One common spatial analysis in GIS is to buffer data. Buffers are widely used in various industries, including urban planning , environmental management, transportation, and public health.",
+      "summary": null,
       "url": "https://www.geographyrealm.com/buffers-in-gis/",
       "source": "GIS Lounge",
       "tag": "應用",
       "group": "gis",
       "published": "2026-12-26T20:43:58.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Explore Voronoi Diagrams",
-      "summary": "Imagine that each point on a map represents a weather station. Which station is closest to any given location?",
-      "url": "https://www.geographyrealm.com/voronoi-diagrams/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-26T16:26:34.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "Voronoi Diagrams and GIS",
-      "summary": "Voronoi diagrams have been used to understand spatial patterns since the 19th century, when one appeared on a map of a cholera outbreak in London.",
-      "url": "https://www.geographyrealm.com/voronoi-diagrams-and-gis/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-26T15:13:30.000Z",
       "why": null,
       "ago": "昨日"
     },
@@ -81,7 +59,7 @@
       "group": "ai",
       "published": "2026-12-27T14:50:31.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
@@ -92,7 +70,7 @@
       "group": "ai",
       "published": "2026-12-27T11:00:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "EU AI Act 2027 Deadlines: 2 Dec 2027 and 2 Aug 2028",
@@ -103,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-27T00:00:00.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []
