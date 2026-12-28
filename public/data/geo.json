@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-28T10:58:54.678Z",
-  "updatedLocal": "2026/12/28 18:58:54",
+  "updated": "2026-12-28T23:04:13.533Z",
+  "updatedLocal": "2026/12/29 07:04:13",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     },
     {
       "title": "Explore Buffers",
@@ -73,26 +73,26 @@
       "ago": "2 天前"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure.",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
       "tag": "模型",
       "group": "ai",
-      "published": "2026-12-27T14:50:31.000Z",
+      "published": "2026-12-28T16:00:00.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "7 小時前"
     },
     {
       "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
-      "summary": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass an immediate AI guardrail regulation, stressing that lawmakers needed to meet the urgency of the moment.",
+      "summary": null,
       "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
       "source": "The Hill",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-28T02:43:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "China Submits Comprehensive AI Bill for First Review",
@@ -101,9 +101,9 @@
       "source": "The Defiant",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-28T06:18:03.000Z",
+      "published": "2026-12-28T04:18:04.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "India asks whether frontier AI models need safety tests before release",
@@ -112,20 +112,20 @@
       "source": "MLQ.ai",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-28T08:30:29.000Z",
+      "published": "2026-12-28T08:40:25.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "14 小時前"
     },
     {
-      "title": "MeitY weighs AI law, mandatory safety tests for frontier models",
-      "summary": "* MeitY consultation paper proposes mandatory safety evaluations for frontier AI models * Stakeholders invited to comment by 15 January 2027 on potential dedicated AI law * Framework would allocate liability across AI value chain including developers and deployers The Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on whether India needs a dedicated artificial intelligence law, inviting stakeholder views on regulating AI developers, autonomous systems and organisations deploying AI in critical sectors.",
+      "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
+      "summary": "* MeitY consultation paper proposes mandatory safety evaluations for frontier AI models * Stakeholders invited to comment by 15 January 2027 on potential dedicated AI law * Framework would allocate liability across AI value chain including developers and deployers The Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on whether needs a dedicated artificial intelligence law, inviting stakeholder views on regulating AI developers, autonomous systems and organisations deploying AI in critical sectors.",
       "url": "https://techobserver.in/news/egov/meity-consultation-ai-law-frontier-model-safety-330947/",
       "source": "Tech Observer Magazine",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-28T07:18:51.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "China has submitted a comprehensive draft law on artificial intelligen",
@@ -136,7 +136,7 @@
       "group": "ai",
       "published": "2026-12-28T07:19:31.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "16 小時前"
     }
   ],
   "errors": []

@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-28T10:58:54.678Z",
-  "updatedLocal": "2026/12/28 18:58:54",
+  "updated": "2026-12-28T23:04:13.533Z",
+  "updatedLocal": "2026/12/29 07:04:13",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,18 +15,18 @@
       "group": null,
       "published": "2026-12-28T07:00:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "曾被當家貓 蒂爾卡約虎貓成逾百年來首見野生貓科新物種",
-      "summary": null,
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xSnUwUzFMaGhzRUlFbV9ZcDZyaWlEMjlXZjhnanFuVWwwQk5iV1g1RE02VzhfeFJNYTNJbVZCVmVrcVFuenpGZ015d0hTdw?oc=5",
+      "summary": "今年貓科動物喜迎新物種——蒂爾卡約虎貓（Leopardus tilcayo），這是逾百年來首次正式命名並描述的全新野生貓科物種。這隻蒂爾卡約虎貓原先由玻利維亞當地民眾撿到，當成普通家貓飼養在家。但隨著逐漸發育長大，飼主發現有點不對勁，2017年把牠送進野生動物保育中心。",
+      "url": "https://www.e-info.org.tw/node/244235",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
       "published": "2026-12-28T01:26:10.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "2026年世界關注什麼？年度熱門詞彙看AI擴張與氣候危機",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-28T01:14:05.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "環團控中油七接工程違法填海、民主剛果首都暴雨釀115人死亡、玻利維亞南部3天熱浪奪13命",
@@ -48,71 +48,71 @@
       "group": null,
       "published": "2026-12-28T02:43:29.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "20 小時前"
     },
     {
-      "title": "Japan Sets 10-Year Wait Before State Takes Over CO2 Storage Sites",
-      "summary": "Japan’s industry ministry (METI) and environment ministry published guidelines on December 25 for carbon capture and storage (CCS) projects.",
-      "url": "https://esgnews.com/japan-ccs-guidelines-jogmec-handover/",
+      "title": "Policy and Regulation Brief: China, Japan, Chile, Severn Trent",
+      "summary": "China’s Ministry of Ecology and Environment approved nine industrial water discharge standards in principle on December 24.",
+      "url": "https://esgnews.com/policy-regulation-brief-december-25-2026/",
       "source": "ESG News",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-28T10:07:53.000Z",
-      "why": null,
-      "ago": "51 分鐘前"
-    },
-    {
-      "title": "Germany to Charge Power Plants Up to $7.50 per kW for Grid Use From 2029",
-      "summary": "Germany’s Federal Network Agency (Bundesnetzagentur) has finalised AgNes , a new system for setting electricity grid fees across the country.",
-      "url": "https://esgnews.com/agnes-grid-fees-germany-generators-2029/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-28T10:00:43.000Z",
-      "why": null,
-      "ago": "58 分鐘前"
-    },
-    {
-      "title": "Ontario Awards $129 Million in Contracts for G7’s First Small Modular Reactor",
-      "summary": "Ontario has awarded 10 contracts worth about $129.1 million (C$185.5 million) to nine southwestern Ontario manufacturers for the Darlington New Nuclear Project.",
-      "url": "https://esgnews.com/darlington-smr-contracts-ontario-manufacturers/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-28T09:52:22.000Z",
+      "published": "2026-12-28T21:52:06.000Z",
       "why": null,
       "ago": "1 小時前"
     },
     {
-      "title": "Brazil’s Car Efficiency Ratings Now Cover 208 Electric Models",
-      "summary": "Brazil’s National Institute of Metrology, Quality and Technology (Inmetro) has updated its vehicle energy-efficiency table to cover 1,116 light-vehicle models and versions from 43 brands.",
-      "url": "https://esgnews.com/inmetro-vehicle-efficiency-table-2026/",
+      "title": "Corporate Sustainability Brief: Fortaco, Marti, Lunit, Petrobras",
+      "summary": "Finnish manufacturer Fortaco Group aims to cut absolute greenhouse gas emissions by 63% by 2035 and 90% by 2050.",
+      "url": "https://esgnews.com/corporate-sustainability-brief-december-24-2026/",
       "source": "ESG News",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-28T09:42:07.000Z",
+      "published": "2026-12-28T21:39:23.000Z",
       "why": null,
       "ago": "1 小時前"
     },
     {
-      "title": "Mexico Awards 46 Renewable Projects Worth $13.8 Billion",
-      "summary": "Four Mexican agencies have assigned 46 renewable power projects under the country’s mixed development scheme.",
-      "url": "https://esgnews.com/mexico-46-mixed-renewable-projects/",
+      "title": "Policy and Regulation Brief: Victoria, Canada, Denmark, Sweden",
+      "summary": "The Australian state of Victoria said on December 22 that its planning minister has signed a regulation revoking incoming gas bans.",
+      "url": "https://esgnews.com/policy-regulation-brief-december-24-2026/",
       "source": "ESG News",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-28T09:34:13.000Z",
+      "published": "2026-12-28T21:28:04.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "2 小時前"
     },
     {
-      "title": "Montreal Swaps Pavement for Parks in $5.3 Million Project",
-      "summary": "Montreal has removed pavement from streets in its east end to expand and reconnect parks, with help from Ottawa.",
-      "url": "https://esgnews.com/montreal-depaving-parks-federal-funding/",
+      "title": "Sustainable Supply Chain Brief: DHL, Minas Gerais, Japan, UK Grant",
+      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) contract with Dubai-based SAF One to 500,000 metric tons.",
+      "url": "https://esgnews.com/supply-chain-brief-december-24-2026/",
       "source": "ESG News",
       "tag": "國際",
       "group": null,
-      "published": "2026-12-28T09:24:39.000Z",
+      "published": "2026-12-28T21:14:46.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Sustainable Finance Brief: AGL, MIGA, CAF, NW, IDB Invest",
+      "summary": "AGL Energy said on December 24 it will set up a renewables platform with Morrison and Australian Retirement Trust (ART).",
+      "url": "https://esgnews.com/sustainable-finance-brief-december-24-2026/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-28T21:02:36.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "SDG News Brief: Indonesia, Senegal, West Africa, Nigeria, Sweden",
+      "summary": "The Asian Development Bank announced a $500 million loan on December 16 to improve waste collection in Indonesia and keep plastic out of rivers and seas.",
+      "url": "https://esgnews.com/sdg-news-brief-december-28-2026/",
+      "source": "ESG News",
+      "tag": "國際",
+      "group": null,
+      "published": "2026-12-28T20:51:23.000Z",
       "why": null,
       "ago": "2 小時前"
     }
