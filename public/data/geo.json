@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-29T10:36:09.108Z",
-  "updatedLocal": "2026/12/29 18:36:09",
+  "updated": "2026-12-29T20:31:19.154Z",
+  "updatedLocal": "2026/12/30 04:31:19",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-27T08:00:00.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Explore Spatial Interpolation",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Explore Buffers",
@@ -62,15 +62,26 @@
       "ago": "3 天前"
     },
     {
-      "title": "Explore Voronoi Diagrams",
-      "summary": "Imagine that each point on a map represents a weather station. Which station is closest to any given location?",
-      "url": "https://www.geographyrealm.com/voronoi-diagrams/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-26T16:26:34.000Z",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Catch up on our 2026 highlights month by month. January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "6 小時前"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "tag": "模型",
+      "group": "ai",
+      "published": "2026-12-29T15:00:00.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -81,62 +92,40 @@
       "group": "ai",
       "published": "2026-12-28T16:00:00.000Z",
       "why": null,
-      "ago": "19 小時前"
-    },
-    {
-      "title": "China unveils draft of its first artificial intelligence law",
-      "summary": "On December 28, 2026, China unveiled the draft of its first framework law on artificial intelligence, **81 articles in 6 chapters**.",
-      "url": "https://pasqualepillitteri.it/en/news/49352/china-unveils-draft-of-its-first-artificial-intelligence-law",
-      "source": "Pasquale Pillitteri",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-29T09:44:51.000Z",
-      "why": null,
-      "ago": "51 分鐘前"
-    },
-    {
-      "title": "China Submits Comprehensive AI Bill for First Review",
-      "summary": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "url": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
-      "source": "The Defiant",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-28T12:18:04.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "India asks whether frontier AI models need safety tests before release",
-      "summary": "* MeitY's consultation paper, dated Dec. 24, 2026, asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India [\\[1\\]]( * It poses 26 questions in six segments, from risk classes to the mandate of a proposed IndiaAI Safety Institute (AISI) [\\[1\\]]( * Options run from enforcing existing laws to \"a comprehensive AI-specific law or a combination\" [\\[1\\]]( * Proposed safeguards for AI agents include verifiable identity, scoped and revocable permissions, action logs and human confirmation for specified actions [\\[1\\]]( * Comments are due by Jan. 31, 2027, via ai.",
-      "url": "https://mlq.ai/news/india-asks-whether-frontier-ai-models-need-safety-tests-before-release/",
-      "source": "MLQ.ai",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-28T08:40:25.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "China has submitted a comprehensive draft law on artificial intelligen",
-      "summary": "**The proposed legislation could make companies legally accountable for risks linked to artificial intelligence.",
-      "url": "https://www.newsofbahrain.com/en/article/china-proposes-tougher-ai-safety-laws",
-      "source": "News of Bahrain",
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "summary": "Search & Section Navigation Section Navigation |Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I.",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "source": "The New York Times",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-28T07:19:31.000Z",
+      "published": "2026-12-29T15:00:03.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "6 小時前"
     },
     {
-      "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
-      "summary": "* MeitY consultation paper proposes mandatory safety evaluations for frontier AI models * Stakeholders invited to comment by 15 January 2027 on potential dedicated AI law * Framework would allocate liability across AI value chain including developers and deployers The Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on whether needs a dedicated artificial intelligence law, inviting stakeholder views on regulating AI developers, autonomous systems and organisations deploying AI in critical sectors.",
-      "url": "https://techobserver.in/news/egov/meity-consultation-ai-law-frontier-model-safety-330947/",
-      "source": "Tech Observer Magazine",
+      "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+      "summary": "On December 2, 2026, Representatives Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA) released the text of a discussion draft of the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (the SAFE AI Act ).",
+      "url": "https://www.insideglobaltech.com/2026/12/29/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
+      "source": "Inside Global Tech",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-28T07:18:51.000Z",
+      "published": "2026-12-29T19:21:36.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "1 小時前"
+    },
+    {
+      "title": "Musk, Altman and Zuckerberg to Testify Before Congress on AI Safety",
+      "summary": "SpaceX CEO Elon Musk, OpenAI CEO Sam Altman and Meta CEO Mark Zuckerberg are scheduled to testify before Congress on February 9, 2027, as incoming Democratic lawmakers prepare to establish stronger federal safety requirements for artificial intelligence.",
+      "url": "https://www.lawcommentary.com/articles/musk-altman-zuckerberg-congress-ai-safety-hearing",
+      "source": "Law Commentary",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-29T17:16:00.000Z",
+      "why": null,
+      "ago": "3 小時前"
     }
   ],
   "errors": []

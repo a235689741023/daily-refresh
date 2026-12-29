@@ -1,22 +1,11 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-29T10:36:09.108Z",
-  "updatedLocal": "2026/12/29 18:36:09",
+  "updated": "2026-12-29T20:31:19.154Z",
+  "updatedLocal": "2026/12/30 04:31:19",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "Lessons from IKEA’s product take-back program",
-      "summary": "IKEA’s program to collect and resell pre-owned furniture, housewares and other merchandise started as a test in Pennsylvania five years ago.",
-      "url": "https://trellis.net/article/lessons-from-ikeas-product-take-back-program/",
-      "source": "Trellis",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-28T07:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
     {
       "title": "苦等17年彰化海岸濕地評定啟動、日本北海道-32.1°C創12月新低、喬治亞修法放寬流浪犬安樂死",
       "summary": "屏東縣恆春鎮龍鑾潭北堤26日有民眾目擊一頭梅花鹿在龍鑾潭水域，墾丁國家公園管理處表示，初步研判，梅花鹿疑在岸上遭遊蕩犬追逐攻擊，受到驚嚇後逃入水中，卻因過度驚恐、體力耗盡釀成憾事。相關單位已派員沿龍鑾潭堤岸搜尋鹿隻遺體，釐清死因。",
@@ -26,7 +15,7 @@
       "group": null,
       "published": "2026-12-29T02:30:19.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "台灣獼猴回山林 收容獼猴如何重返自然？",
@@ -37,7 +26,7 @@
       "group": null,
       "published": "2026-12-29T02:20:10.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "18 小時前"
     },
     {
       "title": "一公升酒產生15公升廢液 龍舌蘭全球暢飲的環境危機",
@@ -48,7 +37,7 @@
       "group": null,
       "published": "2026-12-29T08:10:22.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "洪災過後——重見馬太鞍Fata'an水文化",
@@ -59,7 +48,18 @@
       "group": null,
       "published": "2026-12-29T02:20:08.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "18 小時前"
+    },
+    {
+      "title": "Danish Large Cap CSRD Benchmarking",
+      "summary": "In FY25, Danish Large Cap companies show growing CSRD maturity, with more focused reporting, stronger sustainability integration, and improving data quality.",
+      "url": "https://www.deloitte.com/dk/en/services/audit/perspectives/Danish-Large-Cap-CSRD-Benchmarking",
+      "source": "Deloitte",
+      "tag": "法規",
+      "group": null,
+      "published": "2026-12-28T22:53:09.000Z",
+      "why": null,
+      "ago": "22 小時前"
     },
     {
       "title": "What Is the CSRD? EU Rules, Scope & Dates",
@@ -70,18 +70,7 @@
       "group": null,
       "published": "2026-12-29T03:03:43.000Z",
       "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "2035年封鎖下化石燃料可撐200多天 TCAN能源兵推：關鍵在綠電不是核電",
-      "summary": "列出2027經濟八大風險，台海衝突為重大威脅之一。台灣氣候行動網絡研究中心（TCAN）發表報告，模擬2035年台灣能源情境，以及燃料進口中斷後的供電能力。報告指出，若核電重啟，即使在封鎖中夏季用電需求減半，天然氣僅可使用29天；反之若積極發展綠能與節能，則可撐81天。",
-      "url": "https://www.e-info.org.tw/node/244250",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-28T10:17:26.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "17 小時前"
     },
     {
       "title": "美國空襲古巴軍事設施，能源危機下逾230萬人面臨供水中斷",
@@ -92,7 +81,7 @@
       "group": null,
       "published": "2026-12-29T08:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "13 小時前"
     },
     {
       "title": "歐盟反毀林法（EUDR）12月30日起適用，哪些台灣企業須留意？",
@@ -103,7 +92,7 @@
       "group": null,
       "published": "2026-12-29T09:30:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "買手鍊就能追蹤野生動物？ Fahlo「結合保育的時尚」與捐款疑慮",
@@ -112,9 +101,20 @@
       "source": "CSRone 永續智庫",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-29T08:12:25.000Z",
+      "published": "2026-12-29T04:00:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "17 小時前"
+    },
+    {
+      "title": "「濁藕荷色」成極端高溫新色階 WMO：聖嬰可能影響至2027年5月",
+      "summary": "2027年度代表色，Pantone選了「水漾藍」（aqua splash），一種揉合藍色與綠色的水漾色調。但對氣候科學家來說，更現實的選擇是「濁藕荷色」（muddy mauve）：一種帶白色調的紅色。因為暖化疊加史上最強聖嬰，原本的紅色色階已經用完！",
+      "url": "https://csrone.com/news/10288",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-29T04:00:00.000Z",
+      "why": null,
+      "ago": "17 小時前"
     }
   ],
   "errors": []
