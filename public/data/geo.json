@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-28T23:04:13.533Z",
-  "updatedLocal": "2026/12/29 07:04:13",
+  "updated": "2026-12-29T04:17:42.158Z",
+  "updatedLocal": "2026/12/29 12:17:42",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Brotli / Node.js Vulnerabilities",
+      "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
+      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
+      "source": "Esri",
+      "tag": "平台",
+      "group": "gis",
+      "published": "2026-12-27T08:00:00.000Z",
+      "why": null,
+      "ago": "2 天前"
+    },
     {
       "title": "Explore Spatial Interpolation",
       "summary": "If a weather station records a temperature of 28°C and another station several kilometers away records 20°C, how can the temperature at a location between them be estimated?",
@@ -62,17 +73,6 @@
       "ago": "2 天前"
     },
     {
-      "title": "Voronoi Diagrams and GIS",
-      "summary": "Voronoi diagrams have been used to understand spatial patterns since the 19th century, when one appeared on a map of a cholera outbreak in London.",
-      "url": "https://www.geographyrealm.com/voronoi-diagrams-and-gis/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-26T15:13:30.000Z",
-      "why": null,
-      "ago": "2 天前"
-    },
-    {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals.",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -81,18 +81,7 @@
       "group": "ai",
       "published": "2026-12-28T16:00:00.000Z",
       "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
-      "summary": null,
-      "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
-      "source": "The Hill",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-28T02:43:00.000Z",
-      "why": null,
-      "ago": "20 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "China Submits Comprehensive AI Bill for First Review",
@@ -101,9 +90,9 @@
       "source": "The Defiant",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-28T04:18:04.000Z",
+      "published": "2026-12-28T12:18:04.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "India asks whether frontier AI models need safety tests before release",
@@ -114,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-28T08:40:25.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "20 小時前"
     },
     {
       "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
@@ -125,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-28T07:18:51.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "21 小時前"
     },
     {
       "title": "China has submitted a comprehensive draft law on artificial intelligen",
@@ -136,7 +125,18 @@
       "group": "ai",
       "published": "2026-12-28T07:19:31.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "21 小時前"
+    },
+    {
+      "title": "Public Invited to Shape AI Safety Rules as Vaishnaw Tells Tech Firms to Own Up",
+      "summary": "Public Invited to Shape AI Safety Rules as Vaishnaw Tells Tech Firms to Own Up SHIMLA/NEW DELHI: Parents, teachers, students, experts, and the public are urged to share their views on India’s draft online safety rules, as Union Minister Ashwini Vaishnaw insisted that Artificial Intelligence (AI) companies must take direct responsibility for keeping their products safe.",
+      "url": "https://himbumail.com/business/innovation-achievers/public-invited-to-shape-ai-safety-rules",
+      "source": "HimbuMail",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-28T11:06:39.000Z",
+      "why": null,
+      "ago": "17 小時前"
     }
   ],
   "errors": []
