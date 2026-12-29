@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-29T04:17:42.158Z",
-  "updatedLocal": "2026/12/29 12:17:42",
+  "updated": "2026-12-29T10:36:09.108Z",
+  "updatedLocal": "2026/12/29 18:36:09",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-28T07:00:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "苦等17年彰化海岸濕地評定啟動、日本北海道-32.1°C創12月新低、喬治亞修法放寬流浪犬安樂死",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-29T02:30:19.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "台灣獼猴回山林 收容獼猴如何重返自然？",
@@ -36,6 +36,17 @@
       "tag": "台灣",
       "group": null,
       "published": "2026-12-29T02:20:10.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
+    {
+      "title": "一公升酒產生15公升廢液 龍舌蘭全球暢飲的環境危機",
+      "summary": "歲末年終，親友聚會舉杯慶祝，從杯口沾滿鹽巴的瑪格麗特，到有著橘黃漸層的龍舌蘭日出，這些經典調酒都少不了龍舌蘭酒（Tequila）。但佳釀的背後，卻隱藏環境危機。龍舌蘭酒調製的雞尾酒風靡全球，其中以瑪格麗特（Margarita）最為經典。",
+      "url": "https://e-info.org.tw/node/244252",
+      "source": "環境資訊中心",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-29T08:10:22.000Z",
       "why": null,
       "ago": "2 小時前"
     },
@@ -48,73 +59,62 @@
       "group": null,
       "published": "2026-12-29T02:20:08.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
     },
     {
-      "title": "曾被當家貓 蒂爾卡約虎貓成逾百年來首見野生貓科新物種",
-      "summary": "今年貓科動物喜迎新物種——蒂爾卡約虎貓（Leopardus tilcayo），這是逾百年來首次正式命名並描述的全新野生貓科物種。這隻蒂爾卡約虎貓原先由玻利維亞當地民眾撿到，當成普通家貓飼養在家。但隨著逐漸發育長大，飼主發現有點不對勁，2017年把牠送進野生動物保育中心。",
-      "url": "https://www.e-info.org.tw/node/244235",
+      "title": "What Is the CSRD? EU Rules, Scope & Dates",
+      "summary": "The CSRD is the European Union law that makes large companies report on their environmental and social impact, and on how they are run.",
+      "url": "https://esgnews.com/esg/csrd/",
+      "source": "ESG News",
+      "tag": "法規",
+      "group": null,
+      "published": "2026-12-29T03:03:43.000Z",
+      "why": null,
+      "ago": "8 小時前"
+    },
+    {
+      "title": "2035年封鎖下化石燃料可撐200多天 TCAN能源兵推：關鍵在綠電不是核電",
+      "summary": "列出2027經濟八大風險，台海衝突為重大威脅之一。台灣氣候行動網絡研究中心（TCAN）發表報告，模擬2035年台灣能源情境，以及燃料進口中斷後的供電能力。報告指出，若核電重啟，即使在封鎖中夏季用電需求減半，天然氣僅可使用29天；反之若積極發展綠能與節能，則可撐81天。",
+      "url": "https://www.e-info.org.tw/node/244250",
       "source": "環境資訊中心",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-28T01:26:10.000Z",
+      "published": "2026-12-28T10:17:26.000Z",
       "why": null,
       "ago": "昨日"
     },
     {
-      "title": "歐盟《循環經濟法》草案加速資源再利用，台廠迎危機還是轉機？",
-      "summary": "過去企業談循環經濟，多半聚焦於廢棄物分類、回收率與減少包裝，如今國際市場更進一步關注回收材料能否重新進入製造流程，成為具有品質標準與交易價值的工業原料。歐盟執委會12月15日提出《循環經濟法》草案，預估相關措施每年可為企業減少38億歐元成本，並額外回收28萬噸關鍵原料。",
-      "url": "https://csrone.com/topics/10280",
+      "title": "美國空襲古巴軍事設施，能源危機下逾230萬人面臨供水中斷",
+      "summary": "美國於昨（28）日對古巴首都哈瓦那發動空襲，古巴隨後宣布與美國斷交。在軍事衝突升溫前，古巴已因燃料短缺及長時間停電，面臨供水、醫療與糧食配送困境。根據聯合國最新資料，當地近百萬人仰賴糧食援助，能源安全與人道危機再度受到國際關注。",
+      "url": "https://csrone.com/news/10287",
       "source": "CSRone 永續智庫",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-29T03:10:00.000Z",
+      "published": "2026-12-29T08:00:00.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "歐盟反毀林法（EUDR）12月30日起適用，哪些台灣企業須留意？",
+      "summary": "歐盟反毀林法（EUDR）歷經兩次延期，主要義務將於明（30）日起適用。隨著列管商品範圍調整及盡職調查義務簡化，哪些台灣企業仍須面對原料溯源及市場准入的挑戰？歐盟反毀林法（EU Deforestation Regulation, EUDR）自 2023 年 6 月生效以來，因資訊系統建置及企業行政負擔等問題歷經兩次延期。",
+      "url": "https://csrone.com/news/10286",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-29T09:30:00.000Z",
       "why": null,
       "ago": "1 小時前"
     },
     {
-      "title": "永續會展怎麼做？12家業者組產業聯盟，發布台灣首份循環會展指南、2030年循環率拚70%",
-      "summary": "台灣每年平均舉辦超過200場大型會展，2025年產值更達新台幣517億元，但展覽結束後，大量展場裝潢與展示材料往往只能焚化或掩埋，成為會展產業推動永續的一大挑戰。國內會展產業鏈業者今天（12/23）共同成立「re:MICE循環會展聯盟」，以2030年會展活動有形物料循環率達70%為目標，推動會議與展覽從一次性消耗走向資源循環。",
-      "url": "https://csrone.com/news/10281",
+      "title": "買手鍊就能追蹤野生動物？ Fahlo「結合保育的時尚」與捐款疑慮",
+      "summary": "又到聖誕交換禮物季，你選好對地球友善的禮品了嗎？美國品牌有款不到20美元的手鍊，標榜購買後就能「追蹤」一隻野生動物，看到牠在野外移動的軌跡。這款「結合保育的時尚選擇」吸引大批消費者，卻也掀起疑問——定位是真實的嗎？消費者付的錢又有多少交到保育團體手上？",
+      "url": "https://csrone.com/news/10285",
       "source": "CSRone 永續智庫",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-29T04:00:00.000Z",
+      "published": "2026-12-29T08:12:25.000Z",
       "why": null,
-      "ago": "18 分鐘前"
-    },
-    {
-      "title": "Policy and Regulation Brief: China, Japan, Chile, Severn Trent",
-      "summary": "China’s Ministry of Ecology and Environment approved nine industrial water discharge standards in principle on December 24.",
-      "url": "https://esgnews.com/policy-regulation-brief-december-25-2026/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-28T21:52:06.000Z",
-      "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "Corporate Sustainability Brief: Fortaco, Marti, Lunit, Petrobras",
-      "summary": "Finnish manufacturer Fortaco Group aims to cut absolute greenhouse gas emissions by 63% by 2035 and 90% by 2050.",
-      "url": "https://esgnews.com/corporate-sustainability-brief-december-24-2026/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-28T21:39:23.000Z",
-      "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "Policy and Regulation Brief: Victoria, Canada, Denmark, Sweden",
-      "summary": "The Australian state of Victoria said on December 22 that its planning minister has signed a regulation revoking incoming gas bans.",
-      "url": "https://esgnews.com/policy-regulation-brief-december-24-2026/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-28T21:28:04.000Z",
-      "why": null,
-      "ago": "7 小時前"
+      "ago": "2 小時前"
     }
   ],
   "errors": []

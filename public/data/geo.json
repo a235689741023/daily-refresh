@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-29T04:17:42.158Z",
-  "updatedLocal": "2026/12/29 12:17:42",
+  "updated": "2026-12-29T10:36:09.108Z",
+  "updatedLocal": "2026/12/29 18:36:09",
   "digest": null,
   "watch": [],
   "items": [
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Buffers in GIS",
@@ -59,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-26T20:43:58.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "Explore Voronoi Diagrams",
@@ -70,7 +70,7 @@
       "group": "gis",
       "published": "2026-12-26T16:26:34.000Z",
       "why": null,
-      "ago": "2 天前"
+      "ago": "3 天前"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -81,40 +81,40 @@
       "group": "ai",
       "published": "2026-12-28T16:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
+    },
+    {
+      "title": "China unveils draft of its first artificial intelligence law",
+      "summary": "On December 28, 2026, China unveiled the draft of its first framework law on artificial intelligence, **81 articles in 6 chapters**.",
+      "url": "https://pasqualepillitteri.it/en/news/49352/china-unveils-draft-of-its-first-artificial-intelligence-law",
+      "source": "Pasquale Pillitteri",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-29T09:44:51.000Z",
+      "why": null,
+      "ago": "51 分鐘前"
     },
     {
       "title": "China Submits Comprehensive AI Bill for First Review",
-      "summary": "# China Submits Comprehensive AI Bill for First Review The 81-article draft would create tiers of oversight and spell out legal liability for failing to meet AI safety obligations.",
+      "summary": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
       "url": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
       "source": "The Defiant",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-28T12:18:04.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "India asks whether frontier AI models need safety tests before release",
-      "summary": "* MeitY's consultation paper, dated Dec. 24, 2026, asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India [[1]]( * It poses 26 questions in six segments, from risk classes to the mandate of a proposed IndiaAI Safety Institute (AISI) [[1]]( * Options run from enforcing existing laws to \"a comprehensive AI-specific law or a combination\" [[1]]( * Proposed safeguards for AI agents include verifiable identity, scoped and revocable permissions, action logs and human confirmation for specified actions [[1]]( * Comments are due by Jan. 31, 2027, via ai.",
+      "summary": "* MeitY's consultation paper, dated Dec. 24, 2026, asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India [\\[1\\]]( * It poses 26 questions in six segments, from risk classes to the mandate of a proposed IndiaAI Safety Institute (AISI) [\\[1\\]]( * Options run from enforcing existing laws to \"a comprehensive AI-specific law or a combination\" [\\[1\\]]( * Proposed safeguards for AI agents include verifiable identity, scoped and revocable permissions, action logs and human confirmation for specified actions [\\[1\\]]( * Comments are due by Jan. 31, 2027, via ai.",
       "url": "https://mlq.ai/news/india-asks-whether-frontier-ai-models-need-safety-tests-before-release/",
       "source": "MLQ.ai",
       "tag": "政策",
       "group": "ai",
       "published": "2026-12-28T08:40:25.000Z",
       "why": null,
-      "ago": "20 小時前"
-    },
-    {
-      "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
-      "summary": "* MeitY consultation paper proposes mandatory safety evaluations for frontier AI models * Stakeholders invited to comment by 15 January 2027 on potential dedicated AI law * Framework would allocate liability across AI value chain including developers and deployers The Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on whether needs a dedicated artificial intelligence law, inviting stakeholder views on regulating AI developers, autonomous systems and organisations deploying AI in critical sectors.",
-      "url": "https://techobserver.in/news/egov/meity-consultation-ai-law-frontier-model-safety-330947/",
-      "source": "Tech Observer Magazine",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-28T07:18:51.000Z",
-      "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "China has submitted a comprehensive draft law on artificial intelligen",
@@ -125,18 +125,18 @@
       "group": "ai",
       "published": "2026-12-28T07:19:31.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Public Invited to Shape AI Safety Rules as Vaishnaw Tells Tech Firms to Own Up",
-      "summary": "Public Invited to Shape AI Safety Rules as Vaishnaw Tells Tech Firms to Own Up SHIMLA/NEW DELHI: Parents, teachers, students, experts, and the public are urged to share their views on India’s draft online safety rules, as Union Minister Ashwini Vaishnaw insisted that Artificial Intelligence (AI) companies must take direct responsibility for keeping their products safe.",
-      "url": "https://himbumail.com/business/innovation-achievers/public-invited-to-shape-ai-safety-rules",
-      "source": "HimbuMail",
+      "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
+      "summary": "* MeitY consultation paper proposes mandatory safety evaluations for frontier AI models * Stakeholders invited to comment by 15 January 2027 on potential dedicated AI law * Framework would allocate liability across AI value chain including developers and deployers The Ministry of Electronics and Information Technology (MeitY) has opened a public consultation on whether needs a dedicated artificial intelligence law, inviting stakeholder views on regulating AI developers, autonomous systems and organisations deploying AI in critical sectors.",
+      "url": "https://techobserver.in/news/egov/meity-consultation-ai-law-frontier-model-safety-330947/",
+      "source": "Tech Observer Magazine",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-28T11:06:39.000Z",
+      "published": "2026-12-28T07:18:51.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []
