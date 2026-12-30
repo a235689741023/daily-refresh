@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-30T02:51:22.882Z",
-  "updatedLocal": "2026/12/30 10:51:22",
+  "updated": "2026-12-30T10:25:31.697Z",
+  "updatedLocal": "2026/12/30 18:25:31",
   "digest": null,
   "watch": [],
   "items": [
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Buffers in GIS",
@@ -59,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-26T20:43:58.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Explore Voronoi Diagrams",
@@ -70,7 +70,7 @@
       "group": "gis",
       "published": "2026-12-26T16:26:34.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -81,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -92,18 +92,7 @@
       "group": "ai",
       "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "summary": "Search & Section Navigation Section Navigation |Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I.",
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "source": "The New York Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-29T21:31:26.000Z",
-      "why": null,
-      "ago": "5 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
@@ -114,7 +103,29 @@
       "group": "ai",
       "published": "2026-12-29T19:21:36.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "summary": null,
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "source": "The New York Times",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-29T15:00:03.000Z",
+      "why": null,
+      "ago": "19 小時前"
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand",
+      "summary": "Elon Musk , Sam Altman and Mark Zuckerberg are among the tech executives who will face congressional questioning over artificial intelligence safety in February, as Democrats prepare to push for tougher regulations on an industry whose own leaders have repeatedly warned about the dangers of the technology.",
+      "url": "https://www.newsweek.com/ai-politics/musk-altman-zuckerberg-to-face-congress-on-ai-safety-where-they-stand-12892765",
+      "source": "Newsweek",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T02:47:00.000Z",
+      "why": null,
+      "ago": "8 小時前"
     },
     {
       "title": "Musk, Altman and Zuckerberg to Testify Before Congress on AI Safety",
@@ -125,18 +136,7 @@
       "group": "ai",
       "published": "2026-12-29T17:16:00.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Tech Titans Called Before Congress to Discuss Fears and Dangers of AI",
-      "summary": "The incoming, Democratic-led House of Representatives has already set a date, in February, when it plans to do some grilling of AI company CEOs about AI safety and regulation.",
-      "url": "https://sfist.com/2026/12/29/tech-titans-called-before-congress-to-discuss-fears-and-dangers-of-ai/",
-      "source": "SFist",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-29T20:26:58.000Z",
-      "why": null,
-      "ago": "6 小時前"
+      "ago": "17 小時前"
     }
   ],
   "errors": [

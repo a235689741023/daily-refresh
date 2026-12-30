@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-30T02:51:22.882Z",
-  "updatedLocal": "2026/12/30 10:51:22",
+  "updated": "2026-12-30T10:25:31.697Z",
+  "updatedLocal": "2026/12/30 18:25:31",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,29 @@
       "group": null,
       "published": "2026-12-29T14:51:07.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "20 小時前"
+    },
+    {
+      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-30T10:15:00.000Z",
+      "why": null,
+      "ago": "11 分鐘前"
+    },
+    {
+      "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-30T10:03:00.000Z",
+      "why": null,
+      "ago": "23 分鐘前"
     },
     {
       "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
@@ -26,7 +48,7 @@
       "group": null,
       "published": "2026-12-30T01:45:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
@@ -37,7 +59,7 @@
       "group": null,
       "published": "2026-12-30T01:33:00.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
@@ -48,7 +70,7 @@
       "group": null,
       "published": "2026-12-30T00:00:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -59,7 +81,7 @@
       "group": null,
       "published": "2026-12-29T23:45:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-29T23:11:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-29T19:33:00.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-29T18:43:00.000Z",
       "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-29T18:05:00.000Z",
-      "why": null,
-      "ago": "9 小時前"
-    },
-    {
-      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-29T17:52:00.000Z",
-      "why": null,
-      "ago": "9 小時前"
+      "ago": "16 小時前"
     }
   ],
   "errors": [
