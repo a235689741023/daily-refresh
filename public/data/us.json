@@ -1,11 +1,22 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-30T10:25:31.697Z",
-  "updatedLocal": "2026/12/30 18:25:31",
+  "updated": "2026-12-30T19:57:35.150Z",
+  "updatedLocal": "2026/12/31 03:57:35",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "summary": "Federal Reserve officials at their last meeting voiced concern over the persistence of inflation and indicated additional interest rate hikes will be needed, with some suggesting more aggressive action could be necessary, according to minutes released Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC Markets",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-30T19:43:41.000Z",
+      "why": null,
+      "ago": "14 分鐘前"
+    },
     {
       "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
       "summary": "Prediction markets expanded their reach in 2026 through sporting events like the FIFA World Cup and increased attention around their forecasts for the midterm elections , though it wasn't without turbulence.",
@@ -15,51 +26,62 @@
       "group": null,
       "published": "2026-12-29T14:51:07.000Z",
       "why": null,
-      "ago": "20 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-30T10:15:00.000Z",
+      "published": "2026-12-30T19:42:00.000Z",
       "why": null,
-      "ago": "11 分鐘前"
+      "ago": "16 分鐘前"
     },
     {
-      "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-30T10:03:00.000Z",
+      "published": "2026-12-30T19:41:00.000Z",
       "why": null,
-      "ago": "23 分鐘前"
+      "ago": "17 分鐘前"
     },
     {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-30T01:45:00.000Z",
+      "published": "2026-12-30T19:30:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "28 分鐘前"
     },
     {
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
       "summary": null,
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-30T01:33:00.000Z",
+      "published": "2026-12-30T19:28:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "30 分鐘前"
+    },
+    {
+      "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-30T19:01:00.000Z",
+      "why": null,
+      "ago": "57 分鐘前"
     },
     {
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
@@ -68,9 +90,20 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-30T00:00:00.000Z",
+      "published": "2026-12-30T19:00:00.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "58 分鐘前"
+    },
+    {
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-30T18:54:00.000Z",
+      "why": null,
+      "ago": "1 小時前"
     },
     {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -79,42 +112,9 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-29T23:45:00.000Z",
+      "published": "2026-12-30T18:15:00.000Z",
       "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-29T23:11:00.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-29T19:33:00.000Z",
-      "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-29T18:43:00.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "2 小時前"
     }
   ],
   "errors": [

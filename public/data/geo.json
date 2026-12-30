@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-30T10:25:31.697Z",
-  "updatedLocal": "2026/12/30 18:25:31",
+  "updated": "2026-12-30T19:57:35.150Z",
+  "updatedLocal": "2026/12/31 03:57:35",
   "digest": null,
   "watch": [],
   "items": [
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Explore Buffers",
@@ -81,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -92,29 +92,18 @@
       "group": "ai",
       "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "昨日"
     },
     {
-      "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
-      "summary": "On December 2, 2026, Representatives Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA) released the text of a discussion draft of the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (the SAFE AI Act ).",
-      "url": "https://www.insideglobaltech.com/2026/12/29/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
-      "source": "Inside Global Tech",
+      "title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development",
+      "summary": "Following a wave of AI-assisted cyberattacks targeting state systems , five Democratic governors are calling for tougher oversight of advanced AI development, arguing the federal government is failing to adequately address the technology s growing risks.",
+      "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/",
+      "source": "StateScoop",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-29T19:21:36.000Z",
+      "published": "2026-12-30T19:00:15.000Z",
       "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "summary": null,
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "source": "The New York Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-29T15:00:03.000Z",
-      "why": null,
-      "ago": "19 小時前"
+      "ago": "57 分鐘前"
     },
     {
       "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand",
@@ -125,18 +114,29 @@
       "group": "ai",
       "published": "2026-12-30T02:47:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "17 小時前"
     },
     {
-      "title": "Musk, Altman and Zuckerberg to Testify Before Congress on AI Safety",
-      "summary": "SpaceX CEO Elon Musk, OpenAI CEO Sam Altman and Meta CEO Mark Zuckerberg are scheduled to testify before Congress on February 9, 2027, as incoming Democratic lawmakers prepare to establish stronger federal safety requirements for artificial intelligence.",
-      "url": "https://www.lawcommentary.com/articles/musk-altman-zuckerberg-congress-ai-safety-hearing",
-      "source": "Law Commentary",
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d",
+      "source": "MarketWatch",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-29T17:16:00.000Z",
+      "published": "2026-12-30T11:27:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "9 小時前"
+    },
+    {
+      "title": "💡 Understand the real motives behind AI safety limits",
+      "summary": "Discover how frontier labs use regulation to choke open innovation and retain control. AI frontier labs are restricting model capabilities to prevent users from building competing technologies.",
+      "url": "https://buttondown.com/downstream/archive/u1f4a1-understand-the-real-motives-behind-ai/",
+      "source": "Buttondown",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T04:54:19.000Z",
+      "why": null,
+      "ago": "15 小時前"
     }
   ],
   "errors": [
