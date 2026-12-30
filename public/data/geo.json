@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-29T20:31:19.154Z",
-  "updatedLocal": "2026/12/30 04:31:19",
+  "updated": "2026-12-30T02:51:22.882Z",
+  "updatedLocal": "2026/12/30 10:51:22",
   "digest": null,
   "watch": [],
   "items": [
@@ -62,6 +62,17 @@
       "ago": "3 天前"
     },
     {
+      "title": "Explore Voronoi Diagrams",
+      "summary": "Imagine that each point on a map represents a weather station. Which station is closest to any given location?",
+      "url": "https://www.geographyrealm.com/voronoi-diagrams/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-26T16:26:34.000Z",
+      "why": null,
+      "ago": "3 天前"
+    },
+    {
       "title": "60 of our biggest announcements in 2026",
       "summary": "Catch up on our 2026 highlights month by month. January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -70,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -81,18 +92,7 @@
       "group": "ai",
       "published": "2026-12-29T15:00:00.000Z",
       "why": null,
-      "ago": "6 小時前"
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "summary": "Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals.",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-28T16:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "12 小時前"
     },
     {
       "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
@@ -101,9 +101,9 @@
       "source": "The New York Times",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-29T15:00:03.000Z",
+      "published": "2026-12-29T21:31:26.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "5 小時前"
     },
     {
       "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
@@ -114,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-29T19:21:36.000Z",
       "why": null,
-      "ago": "1 小時前"
+      "ago": "7 小時前"
     },
     {
       "title": "Musk, Altman and Zuckerberg to Testify Before Congress on AI Safety",
@@ -125,8 +125,25 @@
       "group": "ai",
       "published": "2026-12-29T17:16:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
+    },
+    {
+      "title": "Tech Titans Called Before Congress to Discuss Fears and Dangers of AI",
+      "summary": "The incoming, Democratic-led House of Representatives has already set a date, in February, when it plans to do some grilling of AI company CEOs about AI safety and regulation.",
+      "url": "https://sfist.com/2026/12/29/tech-titans-called-before-congress-to-discuss-fears-and-dangers-of-ai/",
+      "source": "SFist",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-29T20:26:58.000Z",
+      "why": null,
+      "ago": "6 小時前"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Geospatial World",
+      "url": "https://geospatialworld.net/feed/",
+      "message": "HTTP 500 Internal Server Error"
+    }
+  ]
 }

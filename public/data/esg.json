@@ -1,33 +1,11 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-29T20:31:19.154Z",
-  "updatedLocal": "2026/12/30 04:31:19",
+  "updated": "2026-12-30T02:51:22.882Z",
+  "updatedLocal": "2026/12/30 10:51:22",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "苦等17年彰化海岸濕地評定啟動、日本北海道-32.1°C創12月新低、喬治亞修法放寬流浪犬安樂死",
-      "summary": "屏東縣恆春鎮龍鑾潭北堤26日有民眾目擊一頭梅花鹿在龍鑾潭水域，墾丁國家公園管理處表示，初步研判，梅花鹿疑在岸上遭遊蕩犬追逐攻擊，受到驚嚇後逃入水中，卻因過度驚恐、體力耗盡釀成憾事。相關單位已派員沿龍鑾潭堤岸搜尋鹿隻遺體，釐清死因。",
-      "url": "https://e-info.org.tw/node/244251",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-29T02:30:19.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "台灣獼猴回山林 收容獼猴如何重返自然？",
-      "summary": "一群生活在收容中心的台灣獼猴，原本註定老死在籠舍內，不可能再回到自然山林。屏東科技大學的專家學者，展開一場獼猴野放計畫，透過種種訓練，要讓獼猴脫離鐵籠，重歸自由的山林。國立屏東科技大學保育類野生動物收容中心，猿獼猴組照養員在廚房，忙碌準備動物的早餐。",
-      "url": "https://e-info.org.tw/node/244189",
-      "source": "環境資訊中心",
-      "tag": "台灣",
-      "group": null,
-      "published": "2026-12-29T02:20:10.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
     {
       "title": "一公升酒產生15公升廢液 龍舌蘭全球暢飲的環境危機",
       "summary": "歲末年終，親友聚會舉杯慶祝，從杯口沾滿鹽巴的瑪格麗特，到有著橘黃漸層的龍舌蘭日出，這些經典調酒都少不了龍舌蘭酒（Tequila）。但佳釀的背後，卻隱藏環境危機。龍舌蘭酒調製的雞尾酒風靡全球，其中以瑪格麗特（Margarita）最為經典。",
@@ -37,16 +15,16 @@
       "group": null,
       "published": "2026-12-29T08:10:22.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
-      "title": "洪災過後——重見馬太鞍Fata'an水文化",
-      "summary": "自古以來阿美族部落Fata'an的文化跟水密不可分。現代化的水泥工程改變了河相，也改變了族人與河流的關係。馬太鞍洪災過後，部落耆老帶領青年，重新實踐與水共生的技藝。Pamasi是Fata'an族人最古老的一種治水方式。青年們將竹製堤堰一個個橫放在河中，用沙包壓住底部，上面放上芒草，讓河流改道。",
-      "url": "https://e-info.org.tw/node/244190",
-      "source": "環境資訊中心",
-      "tag": "台灣",
+      "title": "CSRD vs. ISSB: Differences, Overlap and 2027 Rules",
+      "summary": "The CSRD is a European law that makes the largest companies report on sustainability. The ISSB writes global standards for investors, and each country decides whether to use them.",
+      "url": "https://esgnews.com/esg/csrd-vs-issb/",
+      "source": "ESG News",
+      "tag": "法規",
       "group": null,
-      "published": "2026-12-29T02:20:08.000Z",
+      "published": "2026-12-29T09:02:38.000Z",
       "why": null,
       "ago": "18 小時前"
     },
@@ -59,18 +37,7 @@
       "group": null,
       "published": "2026-12-28T22:53:09.000Z",
       "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "What Is the CSRD? EU Rules, Scope & Dates",
-      "summary": "The CSRD is the European Union law that makes large companies report on their environmental and social impact, and on how they are run.",
-      "url": "https://esgnews.com/esg/csrd/",
-      "source": "ESG News",
-      "tag": "法規",
-      "group": null,
-      "published": "2026-12-29T03:03:43.000Z",
-      "why": null,
-      "ago": "17 小時前"
+      "ago": "昨日"
     },
     {
       "title": "美國空襲古巴軍事設施，能源危機下逾230萬人面臨供水中斷",
@@ -81,7 +48,7 @@
       "group": null,
       "published": "2026-12-29T08:00:00.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "19 小時前"
     },
     {
       "title": "歐盟反毀林法（EUDR）12月30日起適用，哪些台灣企業須留意？",
@@ -92,7 +59,7 @@
       "group": null,
       "published": "2026-12-29T09:30:00.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "買手鍊就能追蹤野生動物？ Fahlo「結合保育的時尚」與捐款疑慮",
@@ -103,7 +70,7 @@
       "group": null,
       "published": "2026-12-29T04:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "23 小時前"
     },
     {
       "title": "「濁藕荷色」成極端高溫新色階 WMO：聖嬰可能影響至2027年5月",
@@ -114,7 +81,40 @@
       "group": null,
       "published": "2026-12-29T04:00:00.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "綠領職缺創10年新高！非本科系轉職紅利浮現，AI跨領域人才高薪漲近15%",
+      "summary": "隨著台灣碳費正式徵收、國際碳管制及永續揭露要求日益嚴格，企業對綠領人才的需求持續攀升。根據環境部國家環境研究院與104人力銀行今（21日）發布的最新報告，今年下半年台灣平均每月釋出綠領職缺超過3.3萬個，創近10年新高，其中AI綠領職缺更較去年同期成長逾7成。",
+      "url": "https://csrone.com/news/10283",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-29T04:00:00.000Z",
+      "why": null,
+      "ago": "23 小時前"
+    },
+    {
+      "title": "企業永續宣稱再添規範，環境部發布永續獎項與標章反漂綠指引",
+      "summary": "環境部發布《企業使用永續獎項與永續標章反漂綠指引》，提出八項反漂綠原則，並從資訊揭露、自我檢核、佐證資料保存及永續行動等面向，引導企業避免不當或誤導性的永續宣稱。此次指引亦呼應金管會防漂綠政策，強化企業永續資訊的透明度與可信度，協助消費者及投資人作出合理判斷。",
+      "url": "https://csrone.com/news/10282",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-29T07:00:00.000Z",
+      "why": null,
+      "ago": "20 小時前"
+    },
+    {
+      "title": "歐盟《循環經濟法》草案加速資源再利用，台廠迎危機還是轉機？",
+      "summary": "過去企業談循環經濟，多半聚焦於廢棄物分類、回收率與減少包裝，如今國際市場更進一步關注回收材料能否重新進入製造流程，成為具有品質標準與交易價值的工業原料。歐盟執委會12月15日提出《循環經濟法》草案，預估相關措施每年可為企業減少38億歐元成本，並額外回收28萬噸關鍵原料。",
+      "url": "https://csrone.com/topics/10280",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
+      "group": null,
+      "published": "2026-12-29T03:10:00.000Z",
+      "why": null,
+      "ago": "24 小時前"
     }
   ],
   "errors": []
