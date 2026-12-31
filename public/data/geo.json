@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-31T02:51:46.635Z",
-  "updatedLocal": "2026/12/31 10:51:46",
+  "updated": "2026-12-31T10:22:54.426Z",
+  "updatedLocal": "2026/12/31 18:22:54",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Explore the Coastline Paradox",
+      "summary": "How long is a coastline? The answer depends on the scale of measurement.",
+      "url": "https://www.geographyrealm.com/explore-the-coastline-paradox/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-31T04:30:39.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
     {
       "title": "Brotli / Node.js Vulnerabilities",
       "summary": "On October 22, 2026, Open AI security researchers announced a critical severity vulnerability in Google’s Brotli decoder, identified as CVE-2026-111497.",
@@ -48,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Buffers in GIS",
@@ -59,18 +70,18 @@
       "group": "gis",
       "published": "2026-12-26T20:43:58.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
-      "title": "Explore Voronoi Diagrams",
-      "summary": "Imagine that each point on a map represents a weather station. Which station is closest to any given location?",
-      "url": "https://www.geographyrealm.com/voronoi-diagrams/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-26T16:26:34.000Z",
+      "title": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation",
+      "summary": "NPR's A Martínez speaks to Maryland Gov. Wes Moore on what he, and four other Democratic governors, want for AI safety regulation.",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6096212/maryland-governor-discusses-call-from-5-democratic-governors-for-ai-safety-regulation",
+      "source": "NPR",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-31T09:47:34.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "35 分鐘前"
     },
     {
       "title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development",
@@ -81,7 +92,29 @@
       "group": "ai",
       "published": "2026-12-30T19:00:15.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
+    },
+    {
+      "title": "Five governors seek AI shutdown power",
+      "summary": "New Jersey’s own plan left safety standards to regulators and evaluators. The joint text of 30 December has government and industry devise them together.",
+      "url": "https://casrai.org/news/five-governors-joint-ai-safety-framework-shutdown-power-2026",
+      "source": "CASRAI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T18:21:21.000Z",
+      "why": null,
+      "ago": "16 小時前"
+    },
+    {
+      "title": "Massachusetts AI regulations draw lobbying from Google, Microsoft",
+      "summary": null,
+      "url": "https://www.metrowestdailynews.com/story/news/politics/state/2026/12/31/massachusetts-ai-regulations-google-microsoft-anthropic-lobby-pacs-spending/93388489007/",
+      "source": "MetroWest Daily News",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-31T09:46:00.000Z",
+      "why": null,
+      "ago": "37 分鐘前"
     },
     {
       "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -92,51 +125,18 @@
       "group": "ai",
       "published": "2026-12-30T11:27:00.000Z",
       "why": null,
+      "ago": "23 小時前"
+    },
+    {
+      "title": "Five Democratic governors propose state AI safety rules, citing AI-assisted cyberattacks",
+      "summary": "Governors from five eastern states argue Washington is falling short on frontier AI risks and lay out a framework for states to step in.",
+      "url": "https://cryptobriefing.com/governors-propose-state-ai-safety-framework/",
+      "source": "Crypto Briefing",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T19:22:34.000Z",
+      "why": null,
       "ago": "15 小時前"
-    },
-    {
-      "title": "South Korea Approves Frontier AI Plan for Private-Led Company",
-      "summary": "South Korea plans to invest KRW 4.645 trillion of public money in a privately controlled Frontier AI company in 2027, under a plan approved on December 30, 2026 .",
-      "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
-      "source": "Unite.AI",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T09:02:04.000Z",
-      "why": null,
-      "ago": "18 小時前"
-    },
-    {
-      "title": "Responsible AI at Work: MeetYu Explains the EU AI Act for Employers and Builds Human Approval Into Enterprise AI - The Courier-Journal",
-      "summary": "_MeetYu shares a clear EU AI Act guide for employers with dates, roles and a checklist, and designs its own AI platform around human approval and full records.",
-      "url": "https://www.courier-journal.com/press-release/story/270234/responsible-ai-at-work-meetyu-explains-the-eu-ai-act-for-employers-and-builds-human-approval-into-enterprise-ai/",
-      "source": "AI 政策",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T06:12:09.000Z",
-      "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "💡 Understand the real motives behind AI safety limits",
-      "summary": "Discover how frontier labs use regulation to choke open innovation and retain control. AI frontier labs are restricting model capabilities to prevent users from building competing technologies.",
-      "url": "https://buttondown.com/downstream/archive/u1f4a1-understand-the-real-motives-behind-ai/",
-      "source": "Buttondown",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T04:54:19.000Z",
-      "why": null,
-      "ago": "22 小時前"
-    },
-    {
-      "title": "Illinois AI Safety Law Starts Friday: Injury-Free Hacks May Go Unreported",
-      "summary": "An artificial intelligence system that breaks into another company's computers without injuring anyone may not have to be reported to Illinois, even after the state's new safety law takes effect Friday, January 1.",
-      "url": "https://www.techtimes.com/articles/333161/20261230/illinois-ai-safety-law-starts-friday-injury-free-hacks-may-go-unreported.htm",
-      "source": "Tech Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T09:45:13.000Z",
-      "why": null,
-      "ago": "17 小時前"
     }
   ],
   "errors": [

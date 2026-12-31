@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-31T02:51:46.635Z",
-  "updatedLocal": "2026/12/31 10:51:46",
+  "updated": "2026-12-31T10:22:54.426Z",
+  "updatedLocal": "2026/12/31 18:22:54",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": null,
       "published": "2026-12-30T23:13:14.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Prediction market traders are split on rate outlook for 2027",
@@ -26,7 +26,7 @@
       "group": null,
       "published": "2026-12-30T19:47:49.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -37,7 +37,7 @@
       "group": null,
       "published": "2026-12-30T19:43:41.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "China's factory activity contracts for a third straight month",
@@ -48,7 +48,40 @@
       "group": null,
       "published": "2026-12-31T02:42:53.000Z",
       "why": null,
-      "ago": "9 分鐘前"
+      "ago": "8 小時前"
+    },
+    {
+      "title": "7 celebrities who celebrated their success by buying homes for their parents",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T10:02:00.000Z",
+      "why": null,
+      "ago": "21 分鐘前"
+    },
+    {
+      "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T09:59:00.000Z",
+      "why": null,
+      "ago": "24 分鐘前"
+    },
+    {
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T05:01:00.000Z",
+      "why": null,
+      "ago": "5 小時前"
     },
     {
       "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
@@ -59,7 +92,7 @@
       "group": null,
       "published": "2026-12-31T02:15:00.000Z",
       "why": null,
-      "ago": "37 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
@@ -70,7 +103,7 @@
       "group": null,
       "published": "2026-12-31T02:00:00.000Z",
       "why": null,
-      "ago": "52 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
@@ -81,40 +114,7 @@
       "group": null,
       "published": "2026-12-31T01:45:00.000Z",
       "why": null,
-      "ago": "1 小時前"
-    },
-    {
-      "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-31T00:22:00.000Z",
-      "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-30T22:42:00.000Z",
-      "why": null,
-      "ago": "4 小時前"
-    },
-    {
-      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-30T20:21:00.000Z",
-      "why": null,
-      "ago": "7 小時前"
+      "ago": "9 小時前"
     }
   ],
   "errors": [
