@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-31T10:22:54.426Z",
-  "updatedLocal": "2026/12/31 18:22:54",
+  "updated": "2026-12-31T20:17:16.059Z",
+  "updatedLocal": "2027/1/1 04:17:16",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-31T04:30:39.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-27T08:00:00.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Explore Spatial Interpolation",
@@ -37,7 +37,7 @@
       "group": "gis",
       "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "4 天前"
+      "ago": "5 天前"
     },
     {
       "title": "Explore Buffers",
@@ -81,29 +81,51 @@
       "group": "ai",
       "published": "2026-12-31T09:47:34.000Z",
       "why": null,
-      "ago": "35 分鐘前"
+      "ago": "10 小時前"
     },
     {
-      "title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development",
-      "summary": "Following a wave of AI-assisted cyberattacks targeting state systems , five Democratic governors are calling for tougher oversight of advanced AI development, arguing the federal government is failing to adequately address the technology s growing risks.",
-      "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/",
-      "source": "StateScoop",
+      "title": "Five Governors Outline Policy Blueprint for AI Safety",
+      "summary": "Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut down dangerous systems.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
+      "source": "PYMNTS.com",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-30T19:00:15.000Z",
+      "published": "2026-12-31T19:31:09.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "46 分鐘前"
     },
     {
-      "title": "Five governors seek AI shutdown power",
-      "summary": "New Jersey’s own plan left safety standards to regulators and evaluators. The joint text of 30 December has government and industry devise them together.",
-      "url": "https://casrai.org/news/five-governors-joint-ai-safety-framework-shutdown-power-2026",
-      "source": "CASRAI",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "summary": "AI safety concerns spiked in 2026 in response to several high-profile cybersecurity incidents, including OpenAI’s breach of Hugging Face .",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "source": "ZDNET",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-30T18:21:21.000Z",
+      "published": "2026-12-31T18:05:08.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "2 小時前"
+    },
+    {
+      "title": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189)",
+      "summary": "Colorado's AI law is no longer the one most guides describe.",
+      "url": "https://explainx.ai/blog/colorado-ai-act-sb26-189-effective-date-january-1-2027-who-it-covers-what-changed",
+      "source": "explainx.ai",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-31T19:43:23.000Z",
+      "why": null,
+      "ago": "34 分鐘前"
+    },
+    {
+      "title": "South Korea Plans Physical AI Push and Frontier AI Development",
+      "summary": "South Korea plans to localize core physical AI technologies and expand demonstrations at industrial sites in 2027, with Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon setting a goal of making the country a world leader in the field.",
+      "url": "https://www.unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development/",
+      "source": "Unite.AI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-31T16:50:02.000Z",
+      "why": null,
+      "ago": "3 小時前"
     },
     {
       "title": "Massachusetts AI regulations draw lobbying from Google, Microsoft",
@@ -114,29 +136,7 @@
       "group": "ai",
       "published": "2026-12-31T09:46:00.000Z",
       "why": null,
-      "ago": "37 分鐘前"
-    },
-    {
-      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d",
-      "source": "MarketWatch",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T11:27:00.000Z",
-      "why": null,
-      "ago": "23 小時前"
-    },
-    {
-      "title": "Five Democratic governors propose state AI safety rules, citing AI-assisted cyberattacks",
-      "summary": "Governors from five eastern states argue Washington is falling short on frontier AI risks and lay out a framework for states to step in.",
-      "url": "https://cryptobriefing.com/governors-propose-state-ai-safety-framework/",
-      "source": "Crypto Briefing",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T19:22:34.000Z",
-      "why": null,
-      "ago": "15 小時前"
+      "ago": "11 小時前"
     }
   ],
   "errors": [
