@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-30T19:57:35.150Z",
-  "updatedLocal": "2026/12/31 03:57:35",
+  "updated": "2026-12-31T02:51:46.635Z",
+  "updatedLocal": "2026/12/31 10:51:46",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-27T08:00:00.000Z",
       "why": null,
-      "ago": "3 天前"
+      "ago": "4 天前"
     },
     {
       "title": "Explore Spatial Interpolation",
@@ -73,28 +73,6 @@
       "ago": "4 天前"
     },
     {
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "Catch up on our 2026 highlights month by month. January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-29T15:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI Blog",
-      "tag": "模型",
-      "group": "ai",
-      "published": "2026-12-29T15:00:00.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
-    {
       "title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development",
       "summary": "Following a wave of AI-assisted cyberattacks targeting state systems , five Democratic governors are calling for tougher oversight of advanced AI development, arguing the federal government is failing to adequately address the technology s growing risks.",
       "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/",
@@ -103,18 +81,7 @@
       "group": "ai",
       "published": "2026-12-30T19:00:15.000Z",
       "why": null,
-      "ago": "57 分鐘前"
-    },
-    {
-      "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand",
-      "summary": "Elon Musk , Sam Altman and Mark Zuckerberg are among the tech executives who will face congressional questioning over artificial intelligence safety in February, as Democrats prepare to push for tougher regulations on an industry whose own leaders have repeatedly warned about the dangers of the technology.",
-      "url": "https://www.newsweek.com/ai-politics/musk-altman-zuckerberg-to-face-congress-on-ai-safety-where-they-stand-12892765",
-      "source": "Newsweek",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-30T02:47:00.000Z",
-      "why": null,
-      "ago": "17 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -125,7 +92,29 @@
       "group": "ai",
       "published": "2026-12-30T11:27:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "15 小時前"
+    },
+    {
+      "title": "South Korea Approves Frontier AI Plan for Private-Led Company",
+      "summary": "South Korea plans to invest KRW 4.645 trillion of public money in a privately controlled Frontier AI company in 2027, under a plan approved on December 30, 2026 .",
+      "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
+      "source": "Unite.AI",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T09:02:04.000Z",
+      "why": null,
+      "ago": "18 小時前"
+    },
+    {
+      "title": "Responsible AI at Work: MeetYu Explains the EU AI Act for Employers and Builds Human Approval Into Enterprise AI - The Courier-Journal",
+      "summary": "_MeetYu shares a clear EU AI Act guide for employers with dates, roles and a checklist, and designs its own AI platform around human approval and full records.",
+      "url": "https://www.courier-journal.com/press-release/story/270234/responsible-ai-at-work-meetyu-explains-the-eu-ai-act-for-employers-and-builds-human-approval-into-enterprise-ai/",
+      "source": "AI 政策",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T06:12:09.000Z",
+      "why": null,
+      "ago": "21 小時前"
     },
     {
       "title": "💡 Understand the real motives behind AI safety limits",
@@ -136,7 +125,18 @@
       "group": "ai",
       "published": "2026-12-30T04:54:19.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "22 小時前"
+    },
+    {
+      "title": "Illinois AI Safety Law Starts Friday: Injury-Free Hacks May Go Unreported",
+      "summary": "An artificial intelligence system that breaks into another company's computers without injuring anyone may not have to be reported to Illinois, even after the state's new safety law takes effect Friday, January 1.",
+      "url": "https://www.techtimes.com/articles/333161/20261230/illinois-ai-safety-law-starts-friday-injury-free-hacks-may-go-unreported.htm",
+      "source": "Tech Times",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2026-12-30T09:45:13.000Z",
+      "why": null,
+      "ago": "17 小時前"
     }
   ],
   "errors": [
