@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2027-01-01T02:58:15.232Z",
-  "updatedLocal": "2027/1/1 10:58:15",
+  "updated": "2027-01-01T10:48:25.435Z",
+  "updatedLocal": "2027/1/1 18:48:25",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-31T23:57:23.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "Explore the Coastline Paradox",
@@ -26,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-31T04:30:39.000Z",
       "why": null,
-      "ago": "22 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -70,18 +70,7 @@
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "5 天前"
-    },
-    {
-      "title": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation",
-      "summary": "NPR's A Martínez speaks to Maryland Gov. Wes Moore on what he, and four other Democratic governors, want for AI safety regulation.",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6096212/maryland-governor-discusses-call-from-5-democratic-governors-for-ai-safety-regulation",
-      "source": "NPR",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-31T09:47:34.000Z",
-      "why": null,
-      "ago": "17 小時前"
+      "ago": "6 天前"
     },
     {
       "title": "Five Governors Outline Policy Blueprint for AI Safety",
@@ -92,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-31T19:44:45.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
@@ -103,7 +92,29 @@
       "group": "ai",
       "published": "2026-12-31T18:05:08.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "17 小時前"
+    },
+    {
+      "title": "China proposes legal liability for AI safety failures in comprehensive draft law",
+      "summary": "The proposal combines support for AI development with safety obligations and legal liability. It is open for comment, not yet binding law.",
+      "url": "https://superpowerdaily.com/posts/china-proposes-legal-liability-for-ai-safety-failures-in-comprehensive-draft-law",
+      "source": "Superpower Daily",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2027-01-01T07:26:00.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
+    {
+      "title": "New York AI Safety Law Takes Effect With Incident Reports Exempt From Records Requests",
+      "summary": "As of Friday, Jan. 1, developers of the most powerful AI models must tell New York about critical safety incidents, usually within 72 hours, but those reports are exempt from records requests .",
+      "url": "https://www.techtimes.com/articles/333230/20270101/new-york-ai-safety-law-takes-effect-incident-reports-exempt-records-requests.htm",
+      "source": "Tech Times",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2027-01-01T09:15:30.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189)",
@@ -114,7 +125,7 @@
       "group": "ai",
       "published": "2026-12-31T19:43:23.000Z",
       "why": null,
-      "ago": "7 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "South Korea Plans Physical AI Push and Frontier AI Development",
@@ -125,18 +136,7 @@
       "group": "ai",
       "published": "2026-12-31T16:50:02.000Z",
       "why": null,
-      "ago": "10 小時前"
-    },
-    {
-      "title": "Massachusetts AI regulations draw lobbying from Google, Microsoft",
-      "summary": null,
-      "url": "https://www.metrowestdailynews.com/story/news/politics/state/2026/12/31/massachusetts-ai-regulations-google-microsoft-anthropic-lobby-pacs-spending/93388489007/",
-      "source": "MetroWest Daily News",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-31T16:57:00.000Z",
-      "why": null,
-      "ago": "10 小時前"
+      "ago": "18 小時前"
     }
   ],
   "errors": [

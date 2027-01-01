@@ -1,22 +1,11 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2027-01-01T02:58:15.232Z",
-  "updatedLocal": "2027/1/1 10:58:15",
+  "updated": "2027-01-01T10:48:25.435Z",
+  "updatedLocal": "2027/1/1 18:48:25",
   "digest": null,
   "watch": [],
   "items": [
-    {
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "summary": "BEIJING — Sri Lanka, which just broke its own tourism record , is set to become the first country to allow sightseeing in autonomous air taxis.",
-      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-30T23:13:14.000Z",
-      "why": null,
-      "ago": "昨日"
-    },
     {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "summary": null,
@@ -26,7 +15,7 @@
       "group": null,
       "published": "2026-12-31T23:45:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
@@ -37,7 +26,7 @@
       "group": null,
       "published": "2026-12-31T23:31:00.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "11 小時前"
     },
     {
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
@@ -48,7 +37,7 @@
       "group": null,
       "published": "2026-12-31T23:15:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
@@ -59,7 +48,7 @@
       "group": null,
       "published": "2026-12-31T23:07:00.000Z",
       "why": null,
-      "ago": "4 小時前"
+      "ago": "12 小時前"
     },
     {
       "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
@@ -70,7 +59,7 @@
       "group": null,
       "published": "2026-12-31T20:59:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
@@ -81,7 +70,7 @@
       "group": null,
       "published": "2026-12-31T20:35:00.000Z",
       "why": null,
-      "ago": "6 小時前"
+      "ago": "14 小時前"
     },
     {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
@@ -92,7 +81,7 @@
       "group": null,
       "published": "2026-12-31T19:21:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -103,7 +92,7 @@
       "group": null,
       "published": "2026-12-31T18:43:00.000Z",
       "why": null,
-      "ago": "8 小時前"
+      "ago": "16 小時前"
     },
     {
       "title": "How the stock market has been transformed heading into 2027",
@@ -114,7 +103,18 @@
       "group": null,
       "published": "2026-12-31T18:16:00.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "17 小時前"
+    },
+    {
+      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T18:01:00.000Z",
+      "why": null,
+      "ago": "17 小時前"
     }
   ],
   "errors": [
