@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2027-01-01T10:48:25.435Z",
-  "updatedLocal": "2027/1/1 18:48:25",
+  "updated": "2027-01-01T20:35:36.201Z",
+  "updatedLocal": "2027/1/2 04:35:36",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,18 +15,7 @@
       "group": "gis",
       "published": "2026-12-31T23:57:23.000Z",
       "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "Explore the Coastline Paradox",
-      "summary": "How long is a coastline? The answer depends on the scale of measurement.",
-      "url": "https://www.geographyrealm.com/explore-the-coastline-paradox/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-31T04:30:39.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "21 小時前"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -37,7 +26,18 @@
       "group": "gis",
       "published": "2026-12-27T08:00:00.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
+    },
+    {
+      "title": "Explore the Coastline Paradox",
+      "summary": "How long is a coastline? The answer depends on the scale of measurement.",
+      "url": "https://www.geographyrealm.com/explore-the-coastline-paradox/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-31T04:30:39.000Z",
+      "why": null,
+      "ago": "2 天前"
     },
     {
       "title": "Explore Spatial Interpolation",
@@ -48,7 +48,7 @@
       "group": "gis",
       "published": "2026-12-27T01:03:36.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "GIS and Spatial Interpolation Methods",
@@ -59,7 +59,7 @@
       "group": "gis",
       "published": "2026-12-27T00:12:12.000Z",
       "why": null,
-      "ago": "5 天前"
+      "ago": "6 天前"
     },
     {
       "title": "Explore Buffers",
@@ -73,37 +73,48 @@
       "ago": "6 天前"
     },
     {
-      "title": "Five Governors Outline Policy Blueprint for AI Safety",
-      "summary": "Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut down dangerous systems.",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
-      "source": "PYMNTS.com",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-31T19:44:45.000Z",
+      "published": "2027-01-01T11:00:01.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "10 小時前"
     },
     {
-      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
-      "summary": "AI safety concerns spiked in 2026 in response to several high-profile cybersecurity incidents, including OpenAI’s breach of Hugging Face .",
-      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
-      "source": "ZDNET",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "summary": null,
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "source": "Reuters",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-31T18:05:08.000Z",
+      "published": "2027-01-01T11:43:52.000Z",
       "why": null,
-      "ago": "17 小時前"
+      "ago": "9 小時前"
     },
     {
-      "title": "China proposes legal liability for AI safety failures in comprehensive draft law",
-      "summary": "The proposal combines support for AI development with safety obligations and legal liability. It is open for comment, not yet binding law.",
-      "url": "https://superpowerdaily.com/posts/china-proposes-legal-liability-for-ai-safety-failures-in-comprehensive-draft-law",
-      "source": "Superpower Daily",
+      "title": "Governor Hochul Holds AI Developers Accountable As New York’s Nation-Leading Raise Act Now In Effect",
+      "summary": "Governor Kathy Hochul today announced that New York’s landmark Responsible AI Safety and Education (RAISE) Act is now in effect, putting developers of the world’s most powerful AI systems under nation-leading safety rules that hold them accountable.",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "source": "DFS.NY.gov",
       "tag": "政策",
       "group": "ai",
-      "published": "2027-01-01T07:26:00.000Z",
+      "published": "2027-01-01T15:40:55.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "5 小時前"
+    },
+    {
+      "title": "A Chinese New Year - did Beijing’s audacious NYE proposal just set 2027 on a more promising AI safety track?",
+      "summary": "The argument against pausing the pace of AI development bandied around most by critics is that even if the US was willing to do so, China would not be and would race on with its own unfettered innovation to catch up and potentially overtake in the global AI arms race.",
+      "url": "https://diginomica.com/chinese-new-year-did-beijings-audacious-nye-proposal-just-set-2027-more-promising-ai-safety-track",
+      "source": "Diginomica",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2027-01-01T13:43:18.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "New York AI Safety Law Takes Effect With Incident Reports Exempt From Records Requests",
@@ -114,29 +125,18 @@
       "group": "ai",
       "published": "2027-01-01T09:15:30.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "11 小時前"
     },
     {
-      "title": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189)",
-      "summary": "Colorado's AI law is no longer the one most guides describe.",
-      "url": "https://explainx.ai/blog/colorado-ai-act-sb26-189-effective-date-january-1-2027-who-it-covers-what-changed",
-      "source": "explainx.ai",
+      "title": "China proposes legal liability for AI safety failures in comprehensive draft law",
+      "summary": "The proposal combines support for AI development with safety obligations and legal liability. It is open for comment, not yet binding law.",
+      "url": "https://superpowerdaily.com/posts/china-proposes-legal-liability-for-ai-safety-failures-in-comprehensive-draft-law",
+      "source": "Superpower Daily",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-31T19:43:23.000Z",
+      "published": "2027-01-01T07:26:00.000Z",
       "why": null,
-      "ago": "15 小時前"
-    },
-    {
-      "title": "South Korea Plans Physical AI Push and Frontier AI Development",
-      "summary": "South Korea plans to localize core physical AI technologies and expand demonstrations at industrial sites in 2027, with Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon setting a goal of making the country a world leader in the field.",
-      "url": "https://www.unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development/",
-      "source": "Unite.AI",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2026-12-31T16:50:02.000Z",
-      "why": null,
-      "ago": "18 小時前"
+      "ago": "13 小時前"
     }
   ],
   "errors": [
