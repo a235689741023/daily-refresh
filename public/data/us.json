@@ -1,8 +1,8 @@
 {
   "domain": "us",
   "title": "美股",
-  "updated": "2026-12-31T20:17:16.059Z",
-  "updatedLocal": "2027/1/1 04:17:16",
+  "updated": "2027-01-01T02:58:15.232Z",
+  "updatedLocal": "2027/1/1 10:58:15",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,40 +15,29 @@
       "group": null,
       "published": "2026-12-30T23:13:14.000Z",
       "why": null,
-      "ago": "21 小時前"
-    },
-    {
-      "title": "Prediction market traders are split on rate outlook for 2027",
-      "summary": "Traders on prediction markets are undecided on what is the most likely path for the Federal Reserve to take interest rates next year.",
-      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "source": "CNBC Markets",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-30T19:47:49.000Z",
-      "why": null,
       "ago": "昨日"
     },
     {
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "summary": "Federal Reserve officials at their last meeting voiced concern over the persistence of inflation and indicated additional interest rate hikes will be needed, with some suggesting more aggressive action could be necessary, according to minutes released Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "source": "CNBC Markets",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-30T19:43:41.000Z",
+      "published": "2026-12-31T23:45:00.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "3 小時前"
     },
     {
-      "title": "China's factory activity contracts for a third straight month",
-      "summary": "China's factory activity contracted for a third straight month in December, the latest reading on the health of the world's second largest economy.",
-      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "source": "CNBC Economy",
-      "tag": "總經",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
       "group": null,
-      "published": "2026-12-31T02:42:53.000Z",
+      "published": "2026-12-31T23:31:00.000Z",
       "why": null,
-      "ago": "18 小時前"
+      "ago": "3 小時前"
     },
     {
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
@@ -57,9 +46,42 @@
       "source": "MarketWatch",
       "tag": "大盤",
       "group": null,
-      "published": "2026-12-31T20:00:00.000Z",
+      "published": "2026-12-31T23:15:00.000Z",
       "why": null,
-      "ago": "17 分鐘前"
+      "ago": "4 小時前"
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T23:07:00.000Z",
+      "why": null,
+      "ago": "4 小時前"
+    },
+    {
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T20:59:00.000Z",
+      "why": null,
+      "ago": "6 小時前"
+    },
+    {
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "summary": null,
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "tag": "大盤",
+      "group": null,
+      "published": "2026-12-31T20:35:00.000Z",
+      "why": null,
+      "ago": "6 小時前"
     },
     {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
@@ -70,7 +92,7 @@
       "group": null,
       "published": "2026-12-31T19:21:00.000Z",
       "why": null,
-      "ago": "56 分鐘前"
+      "ago": "8 小時前"
     },
     {
       "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -81,7 +103,7 @@
       "group": null,
       "published": "2026-12-31T18:43:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "8 小時前"
     },
     {
       "title": "How the stock market has been transformed heading into 2027",
@@ -92,29 +114,7 @@
       "group": null,
       "published": "2026-12-31T18:16:00.000Z",
       "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-31T18:15:00.000Z",
-      "why": null,
-      "ago": "2 小時前"
-    },
-    {
-      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-      "summary": null,
-      "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "tag": "大盤",
-      "group": null,
-      "published": "2026-12-31T18:01:00.000Z",
-      "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     }
   ],
   "errors": [

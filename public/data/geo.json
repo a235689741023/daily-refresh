@@ -1,11 +1,22 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2026-12-31T20:17:16.059Z",
-  "updatedLocal": "2027/1/1 04:17:16",
+  "updated": "2027-01-01T02:58:15.232Z",
+  "updatedLocal": "2027/1/1 10:58:15",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "Explore Nearest Neighbor Analysis",
+      "summary": "Nearest neighbor analysis (NNA) is a method of point pattern analysis used by geographers to statistically determine whether locations of features such as trees or buildings are clustered, evenly spread out, or randomly dispersed.",
+      "url": "https://www.geographyrealm.com/explore-nearest-neighbor-analysis/",
+      "source": "GIS Lounge",
+      "tag": "應用",
+      "group": "gis",
+      "published": "2026-12-31T23:57:23.000Z",
+      "why": null,
+      "ago": "3 小時前"
+    },
     {
       "title": "Explore the Coastline Paradox",
       "summary": "How long is a coastline? The answer depends on the scale of measurement.",
@@ -15,7 +26,7 @@
       "group": "gis",
       "published": "2026-12-31T04:30:39.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "22 小時前"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -62,17 +73,6 @@
       "ago": "5 天前"
     },
     {
-      "title": "Buffers in GIS",
-      "summary": "One common spatial analysis in GIS is to buffer data. Buffers are widely used in various industries, including urban planning , environmental management, transportation, and public health.",
-      "url": "https://www.geographyrealm.com/buffers-in-gis/",
-      "source": "GIS Lounge",
-      "tag": "應用",
-      "group": "gis",
-      "published": "2026-12-26T20:43:58.000Z",
-      "why": null,
-      "ago": "5 天前"
-    },
-    {
       "title": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation",
       "summary": "NPR's A Martínez speaks to Maryland Gov. Wes Moore on what he, and four other Democratic governors, want for AI safety regulation.",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6096212/maryland-governor-discusses-call-from-5-democratic-governors-for-ai-safety-regulation",
@@ -81,7 +81,7 @@
       "group": "ai",
       "published": "2026-12-31T09:47:34.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "17 小時前"
     },
     {
       "title": "Five Governors Outline Policy Blueprint for AI Safety",
@@ -90,9 +90,9 @@
       "source": "PYMNTS.com",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-31T19:31:09.000Z",
+      "published": "2026-12-31T19:44:45.000Z",
       "why": null,
-      "ago": "46 分鐘前"
+      "ago": "7 小時前"
     },
     {
       "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
@@ -103,7 +103,7 @@
       "group": "ai",
       "published": "2026-12-31T18:05:08.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189)",
@@ -114,7 +114,7 @@
       "group": "ai",
       "published": "2026-12-31T19:43:23.000Z",
       "why": null,
-      "ago": "34 分鐘前"
+      "ago": "7 小時前"
     },
     {
       "title": "South Korea Plans Physical AI Push and Frontier AI Development",
@@ -125,7 +125,7 @@
       "group": "ai",
       "published": "2026-12-31T16:50:02.000Z",
       "why": null,
-      "ago": "3 小時前"
+      "ago": "10 小時前"
     },
     {
       "title": "Massachusetts AI regulations draw lobbying from Google, Microsoft",
@@ -134,9 +134,9 @@
       "source": "MetroWest Daily News",
       "tag": "政策",
       "group": "ai",
-      "published": "2026-12-31T09:46:00.000Z",
+      "published": "2026-12-31T16:57:00.000Z",
       "why": null,
-      "ago": "11 小時前"
+      "ago": "10 小時前"
     }
   ],
   "errors": [

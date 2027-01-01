@@ -1,8 +1,8 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2026-12-31T20:17:16.059Z",
-  "updatedLocal": "2027/1/1 04:17:16",
+  "updated": "2027-01-01T02:58:15.232Z",
+  "updatedLocal": "2027/1/1 10:58:15",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,18 +15,7 @@
       "group": null,
       "published": "2026-12-31T08:32:10.000Z",
       "why": null,
-      "ago": "12 小時前"
-    },
-    {
-      "title": "Environmental Sustainability Disclosures: 2026 in Review and What to Watch in 2027",
-      "summary": "As businesses prepare for 2027, they should reassess which reporting requirements apply to their operations and watch evolving voluntary standards that may shape future binding obligations.",
-      "url": "https://natlawreview.com/article/environmental-sustainability-disclosures-2026-review-and-what-watch-2027",
-      "source": "The National Law Review",
-      "tag": "法規",
-      "group": null,
-      "published": "2026-12-30T17:33:51.000Z",
-      "why": null,
-      "ago": "昨日"
+      "ago": "18 小時前"
     },
     {
       "title": "在永續成為顯學之前，他已先行半世紀——悼念台達創辦人鄭崇華",
@@ -37,18 +26,40 @@
       "group": null,
       "published": "2026-12-31T08:00:00.000Z",
       "why": null,
-      "ago": "12 小時前"
+      "ago": "19 小時前"
     },
     {
-      "title": "永續專案如何創造長期價值？資誠從影響力管理到跨界合作探索實踐路徑",
-      "summary": "社會影響力評估正逐漸從成果衡量發展為組織決策、資源配置與專案優化的管理工具。資誠永續影響力獎十週年國際論壇透過國內外企業、非營利組織及政府部門的實踐案例，從企業核心營運、偏鄉教育到自然保育，探討如何運用影響力管理、在地人才培力及跨界合作，擴大永續專案效益，建立可長期運作的影響力機制。",
-      "url": "https://csrone.com/news/10291",
-      "source": "CSRone 永續智庫",
+      "title": "賴總統：2050淨零轉型堅定不移重新檢視能源轉型| 政治",
+      "summary": "（中央社記者 葉素萍 台北1日電）總統賴清德今天發表2027新年談話指出，2050淨零轉型是台灣堅定不移的國家方向，新的一年，政府將從減碳、氣候調適與自然保育3個方向同步努力，重新檢視能源轉型、加強綠能建設與產業低碳發展路徑，推動循環經濟，從源頭減少廢棄物。",
+      "url": "https://www.cna.com.tw/news/aipl/202701010053.aspx",
+      "source": "中央社 CNA",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-31T01:00:00.000Z",
+      "published": "2027-01-01T02:00:00.000Z",
       "why": null,
-      "ago": "19 小時前"
+      "ago": "58 分鐘前"
+    },
+    {
+      "title": "2027新年談話賴總統：推動淨零永續政府將重新檢視能源轉型| 政治 | 要聞",
+      "summary": "今天是中華民國116年 元旦 ， 賴清德 總統上午發表「以實力守護和平，以繁榮照顧人民」新年談話。賴總統表示，要推動「 淨零 永續 」的美麗台灣。2050淨零轉型，是台灣堅定不移的國家方向。他強調，政府將重新檢視 能源 轉型、加強綠能建設，與產業低碳發展路徑，推動循環經濟，從源頭減少廢棄物。",
+      "url": "https://udn.com/news/story/6656/9974411",
+      "source": "UDN",
+      "tag": "台灣",
+      "group": null,
+      "published": "2027-01-01T01:08:58.000Z",
+      "why": null,
+      "ago": "2 小時前"
+    },
+    {
+      "title": "賴清德新年談話：2050淨零轉型方向堅定不移 重新檢視能源轉型",
+      "summary": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。總統賴清德今發表2027年新年談話，強調2050淨零轉型是台灣堅定不移的國家方向。",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689532",
+      "source": "自由時報",
+      "tag": "台灣",
+      "group": null,
+      "published": "2027-01-01T01:08:11.000Z",
+      "why": null,
+      "ago": "2 小時前"
     },
     {
       "title": "碳稅、碳交易是什麼？台灣與全球最新發展 by chat",
@@ -59,62 +70,51 @@
       "group": null,
       "published": "2026-12-31T03:52:27.000Z",
       "why": null,
-      "ago": "16 小時前"
+      "ago": "23 小時前"
     },
     {
-      "title": "2027年「台灣國際淨零永續展」與「台灣國際智慧能源週」熱烈徵展中打造企業淨零轉型一站式供給平臺",
-      "summary": "# 2027年「台灣國際淨零永續展」與「台灣國際智慧能源週」熱烈徵展中 打造企業淨零轉型一站式供給平臺 發布：2026/12/31 13:47（台灣時間）資料更新：2026/12/31 14:23（台灣時間） 2027年淨零永續展與智慧能源週10月27日至29日於台北南港展覽館1館盛大登場，現在報名享早鳥優惠。",
-      "url": "https://n.yam.com/Article/20261231617373",
-      "source": "蕃新聞",
+      "title": "【新年談話】不提非核賴清德重申「淨零永續」：將重新檢視能源轉型| 太報",
+      "summary": "您使用的瀏覽器版本較舊，已不再受支援。建議您更新瀏覽器版本，以獲得最佳使用體驗。總統賴清德今（1/1）發表新年談話，能源政策部分，賴清德未提非核家園，僅重申2050淨零轉型是台灣堅定不移的國家方向，政府將重新檢視能源轉型、加強綠能建設與產業低碳發展路徑，讓產業發展與環境保護一起前進。",
+      "url": "https://today.line.me/tw/v3/article/BE5WaYn",
+      "source": "LINE TODAY",
       "tag": "台灣",
       "group": null,
-      "published": "2026-12-31T05:47:41.000Z",
+      "published": "2027-01-01T01:12:11.000Z",
       "why": null,
-      "ago": "14 小時前"
+      "ago": "2 小時前"
     },
     {
-      "title": "Saudi Coasts Pass 99% of Pollution Tests in Two-Year Survey",
-      "summary": "More than 99% of water and seabed sediment tests along Saudi Arabia’s coasts met national environmental standards.",
-      "url": "https://esgnews.com/saudi-coastal-survey-ncec-water-quality/",
-      "source": "ESG News",
-      "tag": "國際",
+      "title": "賴清德新年談話喊「種對樹」，能源轉型重新檢視、淨零不變",
+      "summary": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "url": "https://www.teepr.com/1977218/teepr/%E8%B3%B4%E7%B8%BD%E7%B5%B1%EF%BC%9A2050%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B%E5%A0%85%E5%AE%9A%E4%B8%8D%E7%A7%BB%E9%87%8D%E6%96%B0%E6%AA%A2%E8%A6%96%E8%83%BD%E6%BA%90%E8%BD%89%E5%9E%8B/",
+      "source": "TEEPR 亮新聞",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-31T19:53:55.000Z",
+      "published": "2027-01-01T02:31:22.000Z",
       "why": null,
-      "ago": "23 分鐘前"
+      "ago": "27 分鐘前"
     },
     {
-      "title": "China Offers Up to $3,000 to Swap Old Cars for EVs in 2027",
-      "summary": "China’s EV trade-in program will pay individuals up to $3,000 (20,000 yuan) in 2027 to scrap an old car for a new energy vehicle (NEV).",
-      "url": "https://esgnews.com/china-ev-trade-in-2027/",
-      "source": "ESG News",
-      "tag": "國際",
+      "title": "告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行",
+      "summary": "賴清德總統1日發表2027新年談話。他表示， 淨零 永續是新年六大方向之一，2050淨零轉型是台灣堅定不移的國家方向，政府將重新檢視能源轉型、加強綠能建設，與產業低碳發展路徑，也將引導資金投入永續產業。將修法用溫室氣體淨零轉型來取代 非核家園 ， 核三 重啟也依法定程序進行中。",
+      "url": "https://udn.com/news/story/7238/9974576",
+      "source": "UDN",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-31T19:39:56.000Z",
+      "published": "2027-01-01T02:42:03.000Z",
       "why": null,
-      "ago": "37 分鐘前"
+      "ago": "16 分鐘前"
     },
     {
-      "title": "Kuwait Fund Lends Bahrain $79 Million for 400-kV Grid Upgrade",
-      "summary": "The Kuwait Fund for Arab Economic Development (KFAED) has signed two loans with Bahrain worth $99.4 million (KD 30.93 million), Kuwait News Agency (KUNA) reported .",
-      "url": "https://esgnews.com/kuwait-fund-bahrain-loan-power-grid/",
-      "source": "ESG News",
-      "tag": "國際",
+      "title": "永續專案如何創造長期價值？資誠從影響力管理到跨界合作探索實踐路徑",
+      "summary": "社會影響力評估正逐漸從成果衡量發展為組織決策、資源配置與專案優化的管理工具。資誠永續影響力獎十週年國際論壇透過國內外企業、非營利組織及政府部門的實踐案例，從企業核心營運、偏鄉教育到自然保育，探討如何運用影響力管理、在地人才培力及跨界合作，擴大永續專案效益，建立可長期運作的影響力機制。",
+      "url": "https://csrone.com/news/10291",
+      "source": "CSRone 永續智庫",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-31T19:11:19.000Z",
+      "published": "2026-12-31T01:00:00.000Z",
       "why": null,
-      "ago": "1 小時前"
-    },
-    {
-      "title": "Saudi Arabia Lists 3,270 Hectares of Mangroves for Carbon Credits",
-      "summary": "Saudi Arabia’s National Center for Vegetation Cover Development and Combating Desertification (NCVC) has listed two mangrove projects in the International Carbon Registry (ICR).",
-      "url": "https://esgnews.com/saudi-mangrove-carbon-credits-icr-listing/",
-      "source": "ESG News",
-      "tag": "國際",
-      "group": null,
-      "published": "2026-12-31T18:57:01.000Z",
-      "why": null,
-      "ago": "1 小時前"
+      "ago": "昨日"
     }
   ],
   "errors": []
