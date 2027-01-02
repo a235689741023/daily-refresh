@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2027-01-02T02:46:38.639Z",
-  "updatedLocal": "2027/1/2 10:46:38",
+  "updated": "2027-01-02T09:59:37.263Z",
+  "updatedLocal": "2027/1/2 17:59:37",
   "digest": null,
   "watch": [],
   "items": [
@@ -70,7 +70,7 @@
       "group": "gis",
       "published": "2026-12-26T21:21:42.000Z",
       "why": null,
-      "ago": "6 天前"
+      "ago": "7 天前"
     },
     {
       "title": "New York Finalizes RAISE Act For Frontier AI Models; Law Takes Effect January 1, 2027",
@@ -81,18 +81,7 @@
       "group": "ai",
       "published": "2027-01-02T01:18:45.000Z",
       "why": null,
-      "ago": "1 小時前"
-    },
-    {
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "summary": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday.",
-      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "source": "CNBC",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2027-01-01T11:00:01.000Z",
-      "why": null,
-      "ago": "16 小時前"
+      "ago": "9 小時前"
     },
     {
       "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
@@ -103,18 +92,29 @@
       "group": "ai",
       "published": "2027-01-02T02:45:34.000Z",
       "why": null,
-      "ago": "剛剛"
+      "ago": "7 小時前"
     },
     {
-      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-      "summary": null,
-      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
-      "source": "Reuters",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC",
       "tag": "政策",
       "group": "ai",
-      "published": "2027-01-01T11:43:52.000Z",
+      "published": "2027-01-01T11:00:01.000Z",
       "why": null,
-      "ago": "15 小時前"
+      "ago": "23 小時前"
+    },
+    {
+      "title": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations",
+      "summary": "The biggest builders of artificial intelligence now answer to New York on safety.",
+      "url": "https://www.latintimes.com/new-york-raise-act-ai-safety-rules-fines-603797",
+      "source": "Latin Times",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2027-01-02T03:24:25.000Z",
+      "why": null,
+      "ago": "7 小時前"
     },
     {
       "title": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’",
@@ -125,18 +125,18 @@
       "group": "ai",
       "published": "2027-01-02T00:30:00.000Z",
       "why": null,
-      "ago": "2 小時前"
+      "ago": "9 小時前"
     },
     {
-      "title": "A Chinese New Year - did Beijing’s audacious NYE proposal just set 2027 on a more promising AI safety track?",
-      "summary": "The argument against pausing the pace of AI development bandied around most by critics is that even if the US was willing to do so, China would not be and would race on with its own unfettered innovation to catch up and potentially overtake in the global AI arms race.",
-      "url": "https://diginomica.com/chinese-new-year-did-beijings-audacious-nye-proposal-just-set-2027-more-promising-ai-safety-track",
-      "source": "Diginomica",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "summary": null,
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "source": "Reuters",
       "tag": "政策",
       "group": "ai",
-      "published": "2027-01-01T13:43:18.000Z",
+      "published": "2027-01-01T11:43:52.000Z",
       "why": null,
-      "ago": "13 小時前"
+      "ago": "22 小時前"
     }
   ],
   "errors": [

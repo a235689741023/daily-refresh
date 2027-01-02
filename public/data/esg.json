@@ -1,11 +1,22 @@
 {
   "domain": "esg",
   "title": "永續 ESG",
-  "updated": "2027-01-02T02:46:38.639Z",
-  "updatedLocal": "2027/1/2 10:46:38",
+  "updated": "2027-01-02T09:59:37.263Z",
+  "updatedLocal": "2027/1/2 17:59:37",
   "digest": null,
   "watch": [],
   "items": [
+    {
+      "title": "EU Deforestation Regulation takes effect: Everything you need to know",
+      "summary": "# EU Deforestation Regulation takes effect: Everything you need to know The European Union Deforestation Regulation (EUDR) takes effect for large businesses on 30 December 2026.",
+      "url": "https://www.edie.net/eu-deforestation-regulation-takes-effect-everything-you-need-to-know/",
+      "source": "edie",
+      "tag": "國際",
+      "group": null,
+      "published": "2027-01-01T06:30:53.000Z",
+      "why": null,
+      "ago": "昨日"
+    },
     {
       "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
       "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data centres expanded and cooling needs spiked in record summer heat.",
@@ -15,7 +26,7 @@
       "group": null,
       "published": "2027-01-01T06:00:00.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "賴總統：2050淨零轉型不變- 日報",
@@ -26,24 +37,13 @@
       "group": null,
       "published": "2027-01-01T19:00:00.000Z",
       "why": null,
-      "ago": "8 小時前"
-    },
-    {
-      "title": "2050淨零 學者：核2、核3須趕在明、後年重啟",
-      "summary": "賴總統元旦談話再度提到二○五○ 淨零 轉型是台灣堅定不移的國家方向，政府將重新檢視能源轉型。中央大學管理講座教授梁啟源強調，如果要維持二○五○淨零目標， 核能 一定要扮演重要角色， 核二 、 核三 一定要趕在二○二八、二○二九年重啟，不能拖延，否則 電力 會短缺，「核二、核三一上來，備轉容量率可能增加九個百分點，就可度過難關」。",
-      "url": "https://udn.com/news/story/6656/9975576",
-      "source": "UDN",
-      "tag": "台灣",
-      "group": null,
-      "published": "2027-01-01T18:05:53.000Z",
-      "why": null,
-      "ago": "9 小時前"
+      "ago": "15 小時前"
     },
     {
       "title": "告別非核家園！賴總統：邁向2050淨零轉型、核三重啟依法進行",
       "summary": "賴清德總統1日發表2027新年談話。他表示， 淨零 永續是新年六大方向之一，2050淨零轉型是台灣堅定不移的國家方向，政府將重新檢視能源轉型、加強綠能建設，與產業低碳發展路徑，也將引導資金投入永續產業。將修法用溫室氣體淨零轉型來取代 非核家園 ， 核三 重啟也依法定程序進行中。",
       "url": "https://udn.com/news/story/6656/9974576",
-      "source": "UDN",
+      "source": "udn",
       "tag": "台灣",
       "group": null,
       "published": "2027-01-01T02:42:03.000Z",
@@ -106,15 +106,15 @@
       "ago": "昨日"
     },
     {
-      "title": "Sustainable Finance Brief: Fervo, National Grid, Alcazar, Vietnam",
-      "summary": "In this brief, public lenders help carry the cost of clean power and new grids. The U.S. Energy Department offered Fervo a conditional loan of up to $4.8 billion for geothermal power.",
-      "url": "https://esgnews.com/sustainable-finance-brief-december-30-2026/",
-      "source": "ESG News",
-      "tag": "國際",
+      "title": "事業廚餘處理費爭議 環境部：多數縣市優先再利用 新北短期仍須焚化銜接",
+      "summary": "明年元旦起，餐廳、飯店、團膳業者的廚餘將全面禁止送養豬場，從過去能賣錢的「有價資材」，變成必須額外付費處理的「廢棄物」，成本明顯上升。公有再利用設施量能還沒跟上，部分民間業者已先傳出報價大漲。環境部為防止哄抬，已公布各去化管道收費區間，但立委與環團質疑，在市場機制下，廚餘仍可能因價格落差而流向焚化。",
+      "url": "https://www.e-info.org.tw/node/244265",
+      "source": "環境資訊中心",
+      "tag": "台灣",
       "group": null,
-      "published": "2026-12-31T21:27:22.000Z",
+      "published": "2026-12-31T10:34:21.000Z",
       "why": null,
-      "ago": "昨日"
+      "ago": "2 天前"
     }
   ],
   "errors": []
