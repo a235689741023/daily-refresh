@@ -1,8 +1,8 @@
 {
   "domain": "geo",
   "title": "地理資訊・AI",
-  "updated": "2027-01-01T20:35:36.201Z",
-  "updatedLocal": "2027/1/2 04:35:36",
+  "updated": "2027-01-02T02:46:38.639Z",
+  "updatedLocal": "2027/1/2 10:46:38",
   "digest": null,
   "watch": [],
   "items": [
@@ -15,7 +15,7 @@
       "group": "gis",
       "published": "2026-12-31T23:57:23.000Z",
       "why": null,
-      "ago": "21 小時前"
+      "ago": "昨日"
     },
     {
       "title": "Brotli / Node.js Vulnerabilities",
@@ -73,6 +73,17 @@
       "ago": "6 天前"
     },
     {
+      "title": "New York Finalizes RAISE Act For Frontier AI Models; Law Takes Effect January 1, 2027",
+      "summary": "On March 27, 2026, New York Governor Kathy Hochul a chapter amendment that is the of the Responsible AI Safety and Education Act (RAISE Act), New York’s new law regulating frontier AI models.",
+      "url": "https://www.legal500.com/intelligence/united-states/technology/new-york-finalizes-raise-act-for-frontier-ai-models;-law-takes-effect-january-1-2027",
+      "source": "Legal 500",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2027-01-02T01:18:45.000Z",
+      "why": null,
+      "ago": "1 小時前"
+    },
+    {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "summary": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday.",
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -81,7 +92,18 @@
       "group": "ai",
       "published": "2027-01-01T11:00:01.000Z",
       "why": null,
-      "ago": "10 小時前"
+      "ago": "16 小時前"
+    },
+    {
+      "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
+      "summary": "California Gov.-elect Xavier Becerra is preparing to take office next week, with voters and state lawmakers waiting to hear more about his policy priorities, including how his administration plans to address artificial intelligence and its potential risks.",
+      "url": "https://www.cbsnews.com/sacramento/news/becerra-pressure-ai-safety-as-ca-gov/",
+      "source": "CBS News",
+      "tag": "政策",
+      "group": "ai",
+      "published": "2027-01-02T02:45:34.000Z",
+      "why": null,
+      "ago": "剛剛"
     },
     {
       "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
@@ -92,18 +114,18 @@
       "group": "ai",
       "published": "2027-01-01T11:43:52.000Z",
       "why": null,
-      "ago": "9 小時前"
+      "ago": "15 小時前"
     },
     {
-      "title": "Governor Hochul Holds AI Developers Accountable As New York’s Nation-Leading Raise Act Now In Effect",
-      "summary": "Governor Kathy Hochul today announced that New York’s landmark Responsible AI Safety and Education (RAISE) Act is now in effect, putting developers of the world’s most powerful AI systems under nation-leading safety rules that hold them accountable.",
-      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
-      "source": "DFS.NY.gov",
+      "title": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’",
+      "summary": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+      "url": "https://www.yahoo.com/news/politics/articles/uber-co-founder-travis-kalanick-003006954.html",
+      "source": "Yahoo",
       "tag": "政策",
       "group": "ai",
-      "published": "2027-01-01T15:40:55.000Z",
+      "published": "2027-01-02T00:30:00.000Z",
       "why": null,
-      "ago": "5 小時前"
+      "ago": "2 小時前"
     },
     {
       "title": "A Chinese New Year - did Beijing’s audacious NYE proposal just set 2027 on a more promising AI safety track?",
@@ -113,28 +135,6 @@
       "tag": "政策",
       "group": "ai",
       "published": "2027-01-01T13:43:18.000Z",
-      "why": null,
-      "ago": "7 小時前"
-    },
-    {
-      "title": "New York AI Safety Law Takes Effect With Incident Reports Exempt From Records Requests",
-      "summary": "As of Friday, Jan. 1, developers of the most powerful AI models must tell New York about critical safety incidents, usually within 72 hours, but those reports are exempt from records requests .",
-      "url": "https://www.techtimes.com/articles/333230/20270101/new-york-ai-safety-law-takes-effect-incident-reports-exempt-records-requests.htm",
-      "source": "Tech Times",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2027-01-01T09:15:30.000Z",
-      "why": null,
-      "ago": "11 小時前"
-    },
-    {
-      "title": "China proposes legal liability for AI safety failures in comprehensive draft law",
-      "summary": "The proposal combines support for AI development with safety obligations and legal liability. It is open for comment, not yet binding law.",
-      "url": "https://superpowerdaily.com/posts/china-proposes-legal-liability-for-ai-safety-failures-in-comprehensive-draft-law",
-      "source": "Superpower Daily",
-      "tag": "政策",
-      "group": "ai",
-      "published": "2027-01-01T07:26:00.000Z",
       "why": null,
       "ago": "13 小時前"
     }
